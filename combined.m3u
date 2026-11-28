@@ -3,8 +3,9 @@
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
 # Last Updated: 
-2026-11-28 15:30:34 (BD Time)
+2026-11-28 23:43:29 (BD Time)
 # ==========================================
+# Channels Count: 44
 
 #EXTINF:-1 tvg-id="1090556990_ENG" tvg-name="2nd Test - Day 2 - 28 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 2 - 28 Nov 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795877319~acl=/*~id=15997512402601762959803083441372~hmac=8680fce4402c550be148296b73a64348346f30483e1090b3f62f968363c9c9ed
@@ -91,3 +92,15 @@ https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8
 https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8
 #EXTINF:-1 tvg-name="Gold Mines Bollywood" tvg-logo="https://static.wikia.nocookie.net/jhmovie/images/7/7b/Goldmines_logo.png/revision/latest/scale-to-width-down/360?cb=20240404141630" group-title="Indian Hindi",Gold Mines Bollywood
 https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8
+#EXTINF:-1 tvg-id="fancode_4250913" tvg-name="Sohar Smashers Women Vs Ghubra Giants Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" group-title="Cricket",Sohar Smashers Women Vs Ghubra Giants Women
+https://fancode.sm-monirul-islam-rs.workers.dev/4250913/index.m3u8
+#EXTINF:-1 tvg-id="fancode_4250424" tvg-name="Sydney Sixers Women Vs Sydney Thunder Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250424_53125_ST-W_SS-W_fc-web_1793352702043.jpg" group-title="Cricket",Sydney Sixers Women Vs Sydney Thunder Women
+https://fancode.sm-monirul-islam-rs.workers.dev/4250424/index.m3u8
+#EXTINF:-1 tvg-id="fancode_4251150" tvg-name="Venice Livewires Vs Napoli Knights" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Venice-Livewires-vs-Napoli-Knights_web.png" group-title="Cricket",Venice Livewires Vs Napoli Knights
+https://fancode.sm-monirul-islam-rs.workers.dev/4251150/index.m3u8
+#EXTINF:-1 tvg-id="fancode_4251057" tvg-name="Mi Emirates Vs Desert Vipers" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251057_53162_MIE_DV_FC-APP.jpg" group-title="Cricket",Mi Emirates Vs Desert Vipers
+https://fancode.sm-monirul-islam-rs.workers.dev/4251057/index.m3u8
+#EXTINF:-1 tvg-id="fancode_139988" tvg-name="Day 2" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Moto-GP-Valencia_Web.jpg" group-title="MotoGP",Day 2
+https://fancode.sm-monirul-islam-rs.workers.dev/139988/index.m3u8
+#EXTINF:-1 tvg-id="fancode_4249864" tvg-name="Central Coast Mariners Vs Auckland" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249864_53101_CCM_AFC_fc-Web_1792223292223.jpg" group-title="Football",Central Coast Mariners Vs Auckland
+https://fancode.sm-monirul-islam-rs.workers.dev/4249864/index.m3u8
