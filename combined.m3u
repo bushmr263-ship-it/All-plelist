@@ -3,9 +3,9 @@
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
 # Last Updated: 
-2026-11-28 23:43:29 (BD Time)
+2026-11-29 05:07:58 (BD Time)
 # ==========================================
-# Channels Count: 44
+# Channels Count: 47
 
 #EXTINF:-1 tvg-id="1090556990_ENG" tvg-name="2nd Test - Day 2 - 28 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 2 - 28 Nov 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795877319~acl=/*~id=15997512402601762959803083441372~hmac=8680fce4402c550be148296b73a64348346f30483e1090b3f62f968363c9c9ed
@@ -104,3 +104,9 @@ https://fancode.sm-monirul-islam-rs.workers.dev/4251057/index.m3u8
 https://fancode.sm-monirul-islam-rs.workers.dev/139988/index.m3u8
 #EXTINF:-1 tvg-id="fancode_4249864" tvg-name="Central Coast Mariners Vs Auckland" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249864_53101_CCM_AFC_fc-Web_1792223292223.jpg" group-title="Football",Central Coast Mariners Vs Auckland
 https://fancode.sm-monirul-islam-rs.workers.dev/4249864/index.m3u8
+#EXTINF:-1 tvg-id="fancode_4251058" tvg-name="Gulf Giants Vs Dubai Capitals" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251058_53162_GG_DC_FC-APP.jpg" group-title="Cricket",Gulf Giants Vs Dubai Capitals
+https://fancode.sm-monirul-islam-rs.workers.dev/4251058/index.m3u8
+#EXTINF:-1 tvg-id="fancode_4250973" tvg-name="Al Ahli Saudi Fc Vs Al Taawoun Fc" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250973_53025_AAS_ALTW_FC-App_1795077051519.png" group-title="Football",Al Ahli Saudi Fc Vs Al Taawoun Fc
+https://fancode.sm-monirul-islam-rs.workers.dev/4250973/index.m3u8
+#EXTINF:-1 tvg-id="fancode_4251118" tvg-name="Eibar Vs Burgos Cf" tvg-logo="https://images.fancode.com/aig/match/v1795678540540/4251118_CASACARDS_SPORTY_APP.png" group-title="Football",Eibar Vs Burgos Cf
+https://fancode.sm-monirul-islam-rs.workers.dev/4251118/index.m3u8
