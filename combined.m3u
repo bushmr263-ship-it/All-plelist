@@ -3,9 +3,9 @@
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
 # Last Updated: 
-2026-11-29 09:51:51 (BD Time)
+2026-11-29 18:48:29 (BD Time)
 # ==========================================
-# Channels Count: 47
+# Channels Count: 55
 
 #EXTINF:-1 tvg-id="1090556990_ENG" tvg-name="2nd Test - Day 2 - 28 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 2 - 28 Nov 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795877319~acl=/*~id=15997512402601762959803083441372~hmac=8680fce4402c550be148296b73a64348346f30483e1090b3f62f968363c9c9ed
@@ -110,3 +110,19 @@ https://fancode.sm-monirul-islam-rs.workers.dev/4251058/index.m3u8
 https://fancode.sm-monirul-islam-rs.workers.dev/4250973/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.fancode.com/aig/match/v1795678540540/4251118_CASACARDS_SPORTY_APP.png" group-title="Football",Eibar Vs Burgos Cf
 https://fancode.sm-monirul-islam-rs.workers.dev/4251118/index.m3u8
+#EXTINF:-1 tvg-id="1090557079_ENG" tvg-name="2nd Test - Day 3 - 29 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 3 - 29 Nov 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795971407~acl=/*~id=37114941780775927776080498250761~hmac=7e825b2202baacc053f86b3a128349b84c65873dbfb1ff9f2cf4be074c3115d8
+#EXTINF:-1 tvg-id="1090557079_HIN" tvg-name="2nd Test - Day 3 - 29 Nov 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 3 - 29 Nov 2026 [HIN]
+https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795971407~acl=/*~id=37114941780775927776080498250761~hmac=7e825b2202baacc053f86b3a128349b84c65873dbfb1ff9f2cf4be074c3115d8
+#EXTINF:-1 tvg-id="1090557079_TAM" tvg-name="2nd Test - Day 3 - 29 Nov 2026 [TAM]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 3 - 29 Nov 2026 [TAM]
+https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795971407~acl=/*~id=37114941780775927776080498250761~hmac=7e825b2202baacc053f86b3a128349b84c65873dbfb1ff9f2cf4be074c3115d8
+#EXTINF:-1 tvg-id="1090557079_TEL" tvg-name="2nd Test - Day 3 - 29 Nov 2026 [TEL]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 3 - 29 Nov 2026 [TEL]
+https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795971407~acl=/*~id=37114941780775927776080498250761~hmac=7e825b2202baacc053f86b3a128349b84c65873dbfb1ff9f2cf4be074c3115d8
+#EXTINF:-1 tvg-id="1090557079_KAN" tvg-name="2nd Test - Day 3 - 29 Nov 2026 [KAN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 3 - 29 Nov 2026 [KAN]
+https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795971407~acl=/*~id=37114941780775927776080498250761~hmac=7e825b2202baacc053f86b3a128349b84c65873dbfb1ff9f2cf4be074c3115d8
+#EXTINF:-1 tvg-id="1090557104_ENG" tvg-name="BMW Australian PGA Championship - Day 4 - 29 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029986/1795622273055554_DP_World_Tour_BMW_PGA_day4_landscape_thumb.jpg" group-title="Golf",BMW Australian PGA Championship - Day 4 - 29 Nov 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795971407~acl=/*~id=37114941780775927776080498250761~hmac=7e825b2202baacc053f86b3a128349b84c65873dbfb1ff9f2cf4be074c3115d8
+#EXTINF:-1 tvg-id="fancode_4250426" tvg-name="Adelaide Strikers Women Vs Hobart Hurricanes Women" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250426_53125_AS-W_HB-W_fc-web_1793352701264.jpg" group-title="Cricket",Adelaide Strikers Women Vs Hobart Hurricanes Women
+https://fancode.sm-monirul-islam-rs.workers.dev/4250426/index.m3u8
+#EXTINF:-1 tvg-id="fancode_4250958" tvg-name="South Asia Vs Sub Saharan Africa" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Test_Twenty_2026FC-WEB.jpg" group-title="Cricket",South Asia Vs Sub Saharan Africa
+https://fancode.sm-monirul-islam-rs.workers.dev/4250958/index.m3u8
