@@ -3,9 +3,9 @@
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
 # Last Updated: 
-2026-12-01 09:23:43 (BD Time)
+2026-12-02 03:42:54 (BD Time)
 # ==========================================
-# Channels Count: 66
+# Channels Count: 68
 
 #EXTINF:-1 tvg-id="1090556990_ENG" tvg-name="2nd Test - Day 2 - 28 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 2 - 28 Nov 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795877319~acl=/*~id=15997512402601762959803083441372~hmac=8680fce4402c550be148296b73a64348346f30483e1090b3f62f968363c9c9ed
@@ -25,7 +25,7 @@ https://fancode.sm-monirul-islam-rs.workers.dev/4250970/index.m3u8
 https://fancode.sm-monirul-islam-rs.workers.dev/4251117/index.m3u8
 #EXTINF:-1 tvg-id="tapmad_19066" tvg-name="New Zealand vs India" tvg-logo="" group-title="Sports",New Zealand vs India
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-20533" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795764592540x302.jpg" group-title="Racing",GT1 Race Club - Race 2 - Adelaide, Australia - Race 2 - GT World Challenge EU & Asia 2026
+#EXTINF:-1 tvg-id="tapmad-20449" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795685734540x302.jpg" group-title="Football",Beijing FC (CHN) vs Ratchaburi FC (THA) - MATCHDAY 6 - AFC Champions League Elite 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
 #EXTINF:-1 tvg-name="Colors" tvg-logo="https://i.postimg.cc/pdy3k1qZ/20251202-090150.png" group-title="Indian Hindi",Colors
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/media-udh.m3u8
@@ -146,5 +146,9 @@ https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh
 https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796061401~acl=/*~id=29145054094206092442434451145210~hmac=0d94a74909ce606be8e0b5e55fbbe59f2e2c57aa132a14fc3075bee508e51cad
 #EXTINF:-1 tvg-id="1090557402_KAN" tvg-name="2nd Test - Day 4 - 30 Nov 2026 [KAN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 4 - 30 Nov 2026 [KAN]
 https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796061401~acl=/*~id=29145054094206092442434451145210~hmac=0d94a74909ce606be8e0b5e55fbbe59f2e2c57aa132a14fc3075bee508e51cad
-#EXTINF:-1 tvg-id="fancode_4251061" tvg-name="Mi Emirates Vs Abu Dhabi Knight Riders" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251061_53162_MIE_ADKR_FC-APP.jpg" group-title="Cricket",Mi Emirates Vs Abu Dhabi Knight Riders
+#EXTINF:-1 tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251061_53162_MIE_ADKR_FC-APP.jpg" group-title="Cricket",Mi Emirates Vs Abu Dhabi Knight Riders
 https://fancode.sm-monirul-islam-rs.workers.dev/4251061/index.m3u8
+#EXTINF:-1 tvg-id="tapmad_20459" tvg-name="Buriram United (THA) vs Kyoto Sanga F.C. (JPN)" tvg-logo="" group-title="Sports",Buriram United (THA) vs Kyoto Sanga F.C. (JPN)
+https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
+#EXTINF:-1 tvg-id="tapmad_20454" tvg-name="Johor Darul Ta'zim FC (MAS) vs Daejeon Hana Citizen FC (KOR)" tvg-logo="" group-title="Sports",Johor Darul Ta'zim FC (MAS) vs Daejeon Hana Citizen FC (KOR)
+https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
