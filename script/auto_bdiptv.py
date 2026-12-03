@@ -1,134 +1,153 @@
-from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 import os
 import re
-import urllib.parse
-import urllib.request
 
-BASE_URL = "http://tv.bdiptv.net/"
 OUTPUT_M3U = "BDIPTV.m3u"
 OWNER_NAME = "Shawon"
 TELEGRAM_LINK = "https://t.me/+VqDOF_-beaQyMWY1"
 
-DEFAULT_HOST = "103.89.248.26:8082"
-DEFAULT_TOKEN = (
-    "1b25bd98586af033104fd21d4625ef74385a60d1-"
-    "bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324"
-)
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
 )
 
-CHANNELS = [
-    ("1 LIVE", "1LIVE"),
-    ("2 LIVE", "2LIVE"),
-    ("LIVE FOOTBALL", "LIVE-FOOTBALL"),
-    ("LIVE FOOTBALL 1", "LIVE-FOOTBALL-1"),
-    ("LIVE CRICKET", "LIVE-CRICKET"),
-    ("LIVE CRICKET 1", "LIVE-CRICKET-1"),
-    ("Star Sports 1", "STAR-SPORTS-1"),
-    ("Star Sports 2", "STAR-SPORTS-2"),
-    ("T SPORTS", "T-SPORTS"),
-    ("PTV SPORTS", "PTV"),
-    ("AFGAN SPORTS", "Afgan-Sports"),
-    ("SUPER SPORTS CRICKET", "SUPERSPORTS-CRICKET"),
-    ("SUPER SPORTS FOOTBALL", "SUPERSPORTS-FOOTBALL"),
-    ("SUPER SPORTS LALIGA", "SUPERSPORTS-LALIGA"),
-    ("PREMIER LEAGUE", "SUPERSPORTS-PREMIER-LEAGUE"),
-    ("SPORTV", "Sportv"),
-    ("SSC 1", "SSC1"),
-    ("GEO SPORTS", "GEO-SPORTS"),
-    ("MUTV", "MUTV"),
-    ("BEIN SPORTS 1", "Bein-hd"),
-    ("BEIN SPORTS 2", "BEIN-SPORTS-2"),
-    ("BEIN SPORTS 3", "BEIN-SPORTS-3"),
+# প্রতিটি চ্যানেলের নিজস্ব Host, Slug ও Token
+CHANNEL_ENTRIES = [
+    (
+        "BEIN SPORTS 3",
+        "103.89.248.30:8082",
+        "BEIN-SPORTS-3",
+        "5ea07ec4ce9500ef6a1baaf2e965fa127587ac35-ba6ce03132f93a647129c6c1cf169a36-1796287777-1796276977",
+    ),
+    (
+        "BEIN SPORTS 1",
+        "103.89.248.14:8082",
+        "Bein-hd",
+        "79cb987f1ad1d9f6dc8f29729d558d8f477c87a9-ff3f980572d86848ab464d5bd612b5d5-1796287954-1796277154",
+    ),
+    (
+        "Ten Cricket HD",
+        "103.89.248.14:8082",
+        "Ten-Cricket-HD",
+        "518e447f5c625edfeed5244e016115c622cbaa7a-e6182e1e6d3be76fd1cdb0d17ffb8cd1-1796287974-1796277174",
+    ),
+    (
+        "TNT Sports 1",
+        "103.89.248.26:8082",
+        "TNT-Sports-1",
+        "59fa333167d6fdcd41dd427806415c96747044dd-096951e7d952dc49f922386475d3faff-1796288469-1796277669",
+    ),
+    (
+        "TNT Sports 2",
+        "103.89.248.22:8082",
+        "TNT-Sports-2",
+        "951140efdd1c0c6673a97cb655d1153a4470cb5c-f9301f2f428a1ad33fcbeadbadbb7917-1796288285-1796277485",
+    ),
+    (
+        "UK TNT 4",
+        "103.89.248.14:8082",
+        "Uk-TNT-4",
+        "d796c9d82f6f6b208aca4d3a19c2645c596bab9a-e56e01d2786d038975afeedbdc7735bd-1796288010-1796277210",
+    ),
+    (
+        "Willow TV",
+        "103.89.248.26:8082",
+        "willow",
+        "eb2d01289648ececb8b4bf355a91d54d0d26842c-24368b87b38fed313249209da9a072bb-1796288509-1796277709",
+    ),
+    (
+        "Star Sports Select 2",
+        "103.89.248.22:8082",
+        "Star-sports-select-2",
+        "f44942ef37d1dd87f9d8734bf9faa1e1829fe88b-714b4a874ead512610b7c1f42e8d185c-1796288342-1796277542",
+    ),
+    (
+        "Sony TEN 1",
+        "103.89.248.30:8082",
+        "Sony-TEN-1",
+        "7dacc3ac4b83fc7822c5095844b724f78ace05bd-167857d84d57363426fdcac19989164e-1796288083-1796277283",
+    ),
+    (
+        "Sony TEN 3",
+        "103.89.248.14:8082",
+        "sony-ten3",
+        "e2a3b9f43d93fe489edc253fb33d40ef71d161a4-c489e69864718990b96fd0b99bfec8a3-1796288083-1796277283",
+    ),
+    (
+        "Sony TEN 5",
+        "103.89.248.26:8082",
+        "Sony-TEN-5",
+        "1cd45012cc133f92b7ea25b1fae4ad6b29ecc2cc-f4593d3bf3e605dc012c86e2cc6941fa-1796288575-1796277775",
+    ),
+    (
+        "Star Sports 3",
+        "103.89.248.22:8082",
+        "Star-sport-3",
+        "8c7965d098b8184ddc96db40d99db3d78f849560-2766d44bd9fcafe645583041cabf214e-1796288393-1796277593",
+    ),
+    (
+        "Star Gold",
+        "103.89.248.30:8082",
+        "star-gold",
+        "841c4a52c434de074119ace9d14b45539ecc8cf9-7b71ab893f52fc67d00fa2837d182f78-1796288171-1796277371",
+    ),
+    (
+        "LIVE CRICKET",
+        "103.89.248.30:8082",
+        "LIVE-CRICKET",
+        "285f2eed9842f617ccb7b547663f789ef3966dbf-532297e98a8f4c74112213f28d17ec00-1796288203-1796277403",
+    ),
+    (
+        "LIVE CRICKET 1",
+        "103.89.248.14:8082",
+        "LIVE-CRICKET-1",
+        "c00412b6669df71290b04eecaaebb213477aa2c7-89759d2cd6a2db139db599798fbad973-1796288197-1796277397",
+    ),
+    (
+        "STAR SPORTS 1",
+        "103.89.248.22:8082",
+        "STAR-SPORTS-1",
+        "c47b12b64ae974184979945d95fb795631abae89-77546ada052bf48a7bf879c696b02ac0-1796288494-1796277694",
+    ),
+    (
+        "T SPORTS",
+        "103.89.248.30:8082",
+        "T-SPORTS",
+        "47f42644bad02c3de6b40c02e26a7afe15652a31-364a80a868f4d17d1a2d9f6d2a4a8c95-1796288232-1796277432",
+    ),
+    (
+        "PTV SPORTS",
+        "103.89.248.14:8082",
+        "PTV",
+        "3ccf86ec3bc82d80a7fe3ee710c19c83c5024141-8be47a18e42342d681b72a3132f73f0c-1796288225-1796277425",
+    ),
 ]
 
-STREAM_REGEX = re.compile(
-    r"""(https?://[^\s"'<>]+/(?:index\.fmp4\.m3u8|embed\.html)\?token=[^\s"'<>]+)""",
-    re.IGNORECASE,
-)
 
-
-def clean_host_token():
-    host = (os.getenv("BDIPTV_HOST") or DEFAULT_HOST).strip()
-    token = (os.getenv("BDIPTV_TOKEN") or DEFAULT_TOKEN).strip()
-
-    m_host = re.search(r"https?://([^/\s]+)", host)
-    if m_host:
-        host = m_host.group(1)
-
-    if "token=" in token:
-        token = token.split("token=", 1)[1].split("&", 1)[0].strip()
-
-    return host, token
-
-
-def build_target_url(play_url):
-    proxy = (os.getenv("BDIPTV_PROXY") or "").strip()
-    if not proxy:
-        return play_url
-    if "{url}" in proxy:
-        return proxy.replace("{url}", urllib.parse.quote(play_url, safe=""))
-    sep = "&" if "?" in proxy else "?"
-    return f"{proxy}{sep}url={urllib.parse.quote(play_url, safe='')}"
-
-
-def fetch_channel_stream(name, slug):
-    play_url = f"{BASE_URL}play.php?stream={slug}"
-    target_url = build_target_url(play_url)
-    req = urllib.request.Request(
-        target_url,
-        headers={
-            "User-Agent": USER_AGENT,
-            "Referer": BASE_URL,
-        },
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=6) as resp:
-            html = resp.read().decode("utf-8", errors="ignore")
-    except Exception:
-        return None
-
-    matches = STREAM_REGEX.findall(html)
-    if not matches:
-        return None
-
-    raw_link = matches[0].replace("\\/", "/")
-    token_part = raw_link.split("token=", 1)[1].split("&", 1)[0]
-    host_base = re.split(r"/(?:embed\.html|index\.fmp4\.m3u8)", raw_link, maxsplit=1)[0]
-    m3u8_url = f"{host_base}/index.fmp4.m3u8?token={token_part}"
-    ref_url = f"{host_base}/embed.html?token={token_part}&remote=no_check_ip"
-    return (name, m3u8_url, ref_url)
+def parse_extra_urls():
+    raw = (os.getenv("BDIPTV_EXTRA_URLS") or "").strip()
+    if not raw:
+        return []
+    extra = []
+    for url in re.findall(r"https?://[^\s,]+", raw):
+        clean_url = re.sub(r"/tracks-[^/]+/", "/", url)
+        m = re.search(
+            r"https?://([^/]+)/([^/?#]+)/index\.fmp4\.m3u8\?token=([^&\s]+)",
+            clean_url,
+            re.IGNORECASE,
+        )
+        if m:
+            host, slug, token = m.group(1), m.group(2), m.group(3)
+            name = slug.replace("-", " ").upper()
+            extra.append((name, host, slug, token))
+    return extra
 
 
 def main():
     bd_now = datetime.now(timezone(timedelta(hours=6)))
     bd_time = bd_now.strftime("%Y-%m-%d %H:%M:%S")
 
-    fetched_map = {}
-    with ThreadPoolExecutor(max_workers=10) as pool:
-        future_to_slug = {
-            pool.submit(fetch_channel_stream, name, slug): slug
-            for name, slug in CHANNELS
-        }
-        for fut in as_completed(future_to_slug):
-            slug = future_to_slug[fut]
-            res = fut.result()
-            if res:
-                fetched_map[slug] = res
-
-    results = []
-    host, token = clean_host_token()
-
-    for name, slug in CHANNELS:
-        if slug in fetched_map:
-            results.append(fetched_map[slug])
-        elif host and token:
-            url = f"http://{host}/{slug}/index.fmp4.m3u8?token={token}"
-            ref = f"http://{host}/{slug}/embed.html?token={token}&remote=no_check_ip"
-            results.append((name, url, ref))
+    all_items = list(CHANNEL_ENTRIES) + parse_extra_urls()
 
     out_lines = [
         "#EXTM3U",
@@ -136,22 +155,24 @@ def main():
         f"# Developed by: {OWNER_NAME}",
         f"# Telegram: {TELEGRAM_LINK}",
         f"# Last Updated: {bd_time} (BD Time)",
-        f"# Channels Count: {len(results)}",
+        f"# Channels Count: {len(all_items)}",
         "# ==========================================",
         "",
     ]
 
-    for name, url, ref in results:
+    for name, host, slug, token in all_items:
+        stream_url = f"http://{host}/{slug}/index.fmp4.m3u8?token={token}"
+        ref_url = f"http://{host}/{slug}/embed.html?token={token}&remote=no_check_ip"
         out_lines.append(f"#EXTINF:-1,{name}")
-        out_lines.append(f"#EXTVLCOPT:http-referrer={ref}")
+        out_lines.append(f"#EXTVLCOPT:http-referrer={ref_url}")
         out_lines.append(f"#EXTVLCOPT:http-user-agent={USER_AGENT}")
-        out_lines.append(url)
+        out_lines.append(stream_url)
         out_lines.append("")
 
     with open(OUTPUT_M3U, "w", encoding="utf-8") as f:
         f.write("\n".join(out_lines).strip() + "\n")
 
-    print(f"[DONE] Saved {len(results)} channels to {OUTPUT_M3U}")
+    print(f"[DONE] Saved {len(all_items)} channels to {OUTPUT_M3U}")
 
 
 if __name__ == "__main__":
