@@ -1,18 +1,11 @@
-from concurrent.futures import ThreadPoolExecutor, as_completed
 import re
-from urllib.parse import urljoin
-import urllib.request
+from playwright.sync_api import sync_playwright
 
 SITE_URL = "http://tv.bdiptv.net/"
 OUTPUT_M3U = "bdiptv_playlist.m3u"
-TIMEOUT = 4
+USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
 
-HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36",
-    "Referer": SITE_URL,
-}
-
-TARGET_CHANNELS = [
+CHANNEL_NAMES = [
     "Star Sports 1",
     "Star Sports 2",
     "T SPORTS HD",
@@ -25,81 +18,58 @@ TARGET_CHANNELS = [
     "SOPRTV",
 ]
 
-M3U8_PATTERN = re.compile(
-    r"(https?://[^\s\"'<>]+\.m3u8(?:\?[^\s\"'<>]*)?)",
-    re.IGNORECASE,
-)
 
+def scrape_with_browser():
+    captured = {}  # channel_name -> (m3u8_url, referer)
 
-def fetch_text(url, referer=SITE_URL):
-    req = urllib.request.Request(
-        url,
-        headers={**HEADERS, "Referer": referer},
-    )
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-        return resp.read().decode("utf-8", errors="ignore")
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(user_agent=USER_AGENT, ignore_https_errors=True)
+        page = context.new_page()
 
+        current_channel = ["Default"]
 
-def slugify(name):
-    return re.sub(r"[^A-Z0-9]+", "-", name.upper()).strip("-")
+        def handle_request(req):
+            url = req.url
+            if ".m3u8" in url and "token=" in url:
+                # অডিও/ভিডিও আলাদা ট্র্যাক বাদ দিয়ে মাস্টার index.fmp4.m3u8 নেওয়া
+                master_url = re.sub(r"/tracks-[^/]+/", "/", url)
+                referer = req.headers.get("referer", SITE_URL)
+                ch = current_channel[0]
+                if ch not in captured:
+                    captured[ch] = (master_url, referer)
+                    print(f"[CAPTURED] {ch} -> {master_url}")
 
+        page.on("request", handle_request)
 
-def extract_from_page(label, url, referer=SITE_URL):
-    results = []
-    try:
-        html = fetch_text(url, referer=referer)
-    except Exception:
-        return results
-
-    for m in M3U8_PATTERN.findall(html):
-        results.append((label, m.replace("\\/", "/")))
-
-    for rel in re.findall(
-        r"""(?:src|href)=["']([^"']*(?:embed|player|channel|stream|live)[^"']*)["']""",
-        html,
-        re.IGNORECASE,
-    ):
-        sub_url = urljoin(url, rel)
-        if sub_url == url:
-            continue
         try:
-            sub_html = fetch_text(sub_url, referer=url)
-            for m in M3U8_PATTERN.findall(sub_html):
-                results.append((label, m.replace("\\/", "/")))
-        except Exception:
-            continue
+            page.goto(SITE_URL, wait_until="domcontentloaded", timeout=20000)
+            page.wait_for_timeout(4000)
+        except Exception as e:
+            print(f"[WARN] Initial load: {e}")
 
-    return results
+        for name in CHANNEL_NAMES:
+            current_channel[0] = name
+            try:
+                loc = page.get_by_text(name, exact=False).first
+                if loc.count() > 0:
+                    loc.click(timeout=3000)
+                    page.wait_for_timeout(3500)
+            except Exception:
+                continue
 
-
-def build_playlist():
-    tasks = [("BDIPTV Main", SITE_URL, SITE_URL)]
-    for ch_name in TARGET_CHANNELS:
-        slug = slugify(ch_name)
-        tasks.append((ch_name, f"http://103.89.248.22:8082/{slug}/embed.html", SITE_URL))
-        tasks.append((ch_name, urljoin(SITE_URL, f"?channel={slug}"), SITE_URL))
-
-    entries = []
-    seen_urls = set()
-
-    with ThreadPoolExecutor(max_workers=12) as pool:
-        futures = [pool.submit(extract_from_page, lbl, u, ref) for lbl, u, ref in tasks]
-        for fut in as_completed(futures):
-            for lbl, stream_url in fut.result():
-                if stream_url not in seen_urls:
-                    seen_urls.add(stream_url)
-                    entries.append((lbl, stream_url))
+        browser.close()
 
     with open(OUTPUT_M3U, "w", encoding="utf-8") as f:
         f.write("#EXTM3U\n")
-        for name, url in entries:
-            f.write(f"#EXTINF:-1,{name}\n")
-            f.write(f"#EXTVLCOPT:http-referrer={SITE_URL}\n")
-            f.write(f'#EXTVLCOPT:http-user-agent={HEADERS["User-Agent"]}\n')
+        for ch, (url, ref) in captured.items():
+            f.write(f"#EXTINF:-1,{ch}\n")
+            f.write(f"#EXTVLCOPT:http-referrer={ref}\n")
+            f.write(f"#EXTVLCOPT:http-user-agent={USER_AGENT}\n")
             f.write(f"{url}\n")
 
-    print(f"[DONE] Found {len(entries)} unique streams -> {OUTPUT_M3U}")
+    print(f"[DONE] Total {len(captured)} channels saved to {OUTPUT_M3U}")
 
 
 if __name__ == "__main__":
-    build_playlist()
+    scrape_with_browser()
