@@ -2,9 +2,14 @@
 # ==========================================
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
-# Last Updated: 2026-12-03 12:08:03 (BD Time)
-# Channels Count: 18
+# Last Updated: 2026-12-03 12:39:36 (BD Time)
+# Channels Count: 19
 # ==========================================
+
+#EXTINF:-1,SUPER SPORTS CRICKET
+#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/SUPERSPORTS-CRICKET/embed.html?token=66a0f336d916b4a4c48cd3eeea14594ac32190af-206d3e3422ebb06ca80fd275b5f81562-1796289922-1796279122&remote=no_check_ip
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+http://103.89.248.26:8082/SUPERSPORTS-CRICKET/index.fmp4.m3u8?token=66a0f336d916b4a4c48cd3eeea14594ac32190af-206d3e3422ebb06ca80fd275b5f81562-1796289922-1796279122
 
 #EXTINF:-1,BEIN SPORTS 3
 #EXTVLCOPT:http-referrer=http://103.89.248.30:8082/BEIN-SPORTS-3/embed.html?token=5ea07ec4ce9500ef6a1baaf2e965fa127587ac35-ba6ce03132f93a647129c6c1cf169a36-1796287777-1796276977&remote=no_check_ip
