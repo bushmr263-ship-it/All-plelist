@@ -1,75 +1,135 @@
+from datetime import datetime, timedelta, timezone
+import os
 import re
-from playwright.sync_api import sync_playwright
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
-SITE_URL = "http://tv.bdiptv.net/"
-OUTPUT_M3U = "bdiptv_playlist.m3u"
-USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+BASE_URL = "http://tv.bdiptv.net/"
+OUTPUT_M3U = "BDIPTV.m3u"
+OWNER_NAME = "Shawon"
+TELEGRAM_LINK = "https://t.me/+VqDOF_-beaQyMWY1"
 
-CHANNEL_NAMES = [
-    "Star Sports 1",
-    "Star Sports 2",
-    "T SPORTS HD",
-    "PTV sports",
-    "AFGAN SPORTS",
-    "SUPER SPORTS CRICKET",
-    "SUPER SPORTS FOOTBALL",
-    "SUPER SPORTS LALIGA",
-    "PREMIER LEAGUE",
-    "SOPRTV",
+USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+)
+
+# আপনার দেওয়া HTML থেকে পাওয়া সঠিক চ্যানেল ও স্লাগ লিস্ট
+CHANNELS = [
+    ("1 LIVE", "1LIVE"),
+    ("2 LIVE", "2LIVE"),
+    ("LIVE FOOTBALL", "LIVE-FOOTBALL"),
+    ("LIVE FOOTBALL 1", "LIVE-FOOTBALL-1"),
+    ("LIVE CRICKET", "LIVE-CRICKET"),
+    ("LIVE CRICKET 1", "LIVE-CRICKET-1"),
+    ("Star Sports 1", "STAR-SPORTS-1"),
+    ("Star Sports 2", "STAR-SPORTS-2"),
+    ("T SPORTS", "T-SPORTS"),
+    ("PTV SPORTS", "PTV"),
+    ("AFGAN SPORTS", "Afgan-Sports"),
+    ("SUPER SPORTS CRICKET", "SUPERSPORTS-CRICKET"),
+    ("SUPER SPORTS FOOTBALL", "SUPERSPORTS-FOOTBALL"),
+    ("SUPER SPORTS LALIGA", "SUPERSPORTS-LALIGA"),
+    ("PREMIER LEAGUE", "SUPERSPORTS-PREMIER-LEAGUE"),
+    ("SPORTV", "Sportv"),
+    ("SSC 1", "SSC1"),
+    ("GEO SPORTS", "GEO-SPORTS"),
+    ("MUTV", "MUTV"),
+    ("BEIN SPORTS 1", "Bein-hd"),
+    ("BEIN SPORTS 2", "BEIN-SPORTS-2"),
+    ("BEIN SPORTS 3", "BEIN-SPORTS-3"),
 ]
 
+# play.php পেজের ভেতর থেকে m3u8 বা embed লিংক ধরার প্যাটার্ন
+STREAM_REGEX = re.compile(
+    r"""(https?://[^\s"'<>]+/(?:index\.fmp4\.m3u8|embed\.html)\?token=[^\s"'<>]+)""",
+    re.IGNORECASE,
+)
 
-def scrape_with_browser():
-    captured = {}  # channel_name -> (m3u8_url, referer)
 
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        context = browser.new_context(user_agent=USER_AGENT, ignore_https_errors=True)
-        page = context.new_page()
+def fetch_channel_stream(name, slug):
+    play_url = f"{BASE_URL}play.php?stream={slug}"
+    req = urllib.request.Request(
+        play_url,
+        headers={
+            "User-Agent": USER_AGENT,
+            "Referer": BASE_URL,
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            html = resp.read().decode("utf-8", errors="ignore")
+    except Exception as e:
+        print(f"[ERR] {name} ({slug}): {e}")
+        return None
 
-        current_channel = ["Default"]
+    matches = STREAM_REGEX.findall(html)
+    if not matches:
+        return None
 
-        def handle_request(req):
-            url = req.url
-            if ".m3u8" in url and "token=" in url:
-                # অডিও/ভিডিও আলাদা ট্র্যাক বাদ দিয়ে মাস্টার index.fmp4.m3u8 নেওয়া
-                master_url = re.sub(r"/tracks-[^/]+/", "/", url)
-                referer = req.headers.get("referer", SITE_URL)
-                ch = current_channel[0]
-                if ch not in captured:
-                    captured[ch] = (master_url, referer)
-                    print(f"[CAPTURED] {ch} -> {master_url}")
+    raw_link = matches[0].replace("\\/", "/")
+    # যদি embed.html লিংক পায়, তবে সেটিকে index.fmp4.m3u8 তে রূপান্তর করা
+    if "embed.html" in raw_link:
+        token_part = raw_link.split("token=", 1)[1].split("&", 1)[0]
+        host_base = raw_link.split("/embed.html", 1)[0]
+        m3u8_url = f"{host_base}/index.fmp4.m3u8?token={token_part}"
+        ref_url = f"{host_base}/embed.html?token={token_part}&remote=no_check_ip"
+    else:
+        m3u8_url = raw_link
+        token_part = raw_link.split("token=", 1)[1].split("&", 1)[0]
+        host_base = raw_link.split("/index.fmp4.m3u8", 1)[0]
+        ref_url = f"{host_base}/embed.html?token={token_part}&remote=no_check_ip"
 
-        page.on("request", handle_request)
+    print(f"[OK] {name} -> {m3u8_url}")
+    return (name, m3u8_url, ref_url)
 
-        try:
-            page.goto(SITE_URL, wait_until="domcontentloaded", timeout=20000)
-            page.wait_for_timeout(4000)
-        except Exception as e:
-            print(f"[WARN] Initial load: {e}")
 
-        for name in CHANNEL_NAMES:
-            current_channel[0] = name
-            try:
-                loc = page.get_by_text(name, exact=False).first
-                if loc.count() > 0:
-                    loc.click(timeout=3000)
-                    page.wait_for_timeout(3500)
-            except Exception:
-                continue
+def main():
+    bd_now = datetime.now(timezone(timedelta(hours=6)))
+    bd_time = bd_now.strftime("%Y-%m-%d %H:%M:%S")
 
-        browser.close()
+    results = []
+    # কাস্টম অর্ডার ধরে রাখার জন্য dict ব্যবহার
+    fetched_map = {}
+
+    with ThreadPoolExecutor(max_workers=10) as pool:
+        future_to_slug = {
+            pool.submit(fetch_channel_stream, name, slug): slug
+            for name, slug in CHANNELS
+        }
+        for fut in as_completed(future_to_slug):
+            slug = future_to_slug[fut]
+            res = fut.result()
+            if res:
+                fetched_map[slug] = res
+
+    for name, slug in CHANNELS:
+        if slug in fetched_map:
+            results.append(fetched_map[slug])
+
+    out_lines = [
+        "#EXTM3U",
+        "# ==========================================",
+        f"# Developed by: {OWNER_NAME}",
+        f"# Telegram: {TELEGRAM_LINK}",
+        f"# Last Updated: {bd_time} (BD Time)",
+        f"# Channels Count: {len(results)}",
+        "# ==========================================",
+        "",
+    ]
+
+    for name, url, ref in results:
+        out_lines.append(f"#EXTINF:-1,{name}")
+        out_lines.append(f"#EXTVLCOPT:http-referrer={ref}")
+        out_lines.append(f"#EXTVLCOPT:http-user-agent={USER_AGENT}")
+        out_lines.append(url)
+        out_lines.append("")
 
     with open(OUTPUT_M3U, "w", encoding="utf-8") as f:
-        f.write("#EXTM3U\n")
-        for ch, (url, ref) in captured.items():
-            f.write(f"#EXTINF:-1,{ch}\n")
-            f.write(f"#EXTVLCOPT:http-referrer={ref}\n")
-            f.write(f"#EXTVLCOPT:http-user-agent={USER_AGENT}\n")
-            f.write(f"{url}\n")
+        f.write("\n".join(out_lines).strip() + "\n")
 
-    print(f"[DONE] Total {len(captured)} channels saved to {OUTPUT_M3U}")
+    print(f"[DONE] Saved {len(results)} channels to {OUTPUT_M3U}")
 
 
 if __name__ == "__main__":
-    scrape_with_browser()
+    main()
