@@ -11,8 +11,13 @@ USER_AGENT = (
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
 )
 
-# প্রতিটি চ্যানেলের নিজস্ব Host, Slug ও Token
 CHANNEL_ENTRIES = [
+    (
+        "SUPER SPORTS CRICKET",
+        "103.89.248.26:8082",
+        "SUPERSPORTS-CRICKET",
+        "66a0f336d916b4a4c48cd3eeea14594ac32190af-206d3e3422ebb06ca80fd275b5f81562-1796289922-1796279122",
+    ),
     (
         "BEIN SPORTS 3",
         "103.89.248.30:8082",
