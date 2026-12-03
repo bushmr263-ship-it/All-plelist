@@ -2,116 +2,96 @@
 # ==========================================
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
-# Last Updated: 2026-12-03 11:50:39 (BD Time)
-# Channels Count: 22
+# Last Updated: 2026-12-03 12:08:03 (BD Time)
+# Channels Count: 18
 # ==========================================
 
-#EXTINF:-1,1 LIVE
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/1LIVE/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
+#EXTINF:-1,BEIN SPORTS 3
+#EXTVLCOPT:http-referrer=http://103.89.248.30:8082/BEIN-SPORTS-3/embed.html?token=5ea07ec4ce9500ef6a1baaf2e965fa127587ac35-ba6ce03132f93a647129c6c1cf169a36-1796287777-1796276977&remote=no_check_ip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/1LIVE/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
-
-#EXTINF:-1,2 LIVE
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/2LIVE/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/2LIVE/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
-
-#EXTINF:-1,LIVE FOOTBALL
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/LIVE-FOOTBALL/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/LIVE-FOOTBALL/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
-
-#EXTINF:-1,LIVE FOOTBALL 1
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/LIVE-FOOTBALL-1/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/LIVE-FOOTBALL-1/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
-
-#EXTINF:-1,LIVE CRICKET
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/LIVE-CRICKET/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/LIVE-CRICKET/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
-
-#EXTINF:-1,LIVE CRICKET 1
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/LIVE-CRICKET-1/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/LIVE-CRICKET-1/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
-
-#EXTINF:-1,Star Sports 1
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/STAR-SPORTS-1/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/STAR-SPORTS-1/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
-
-#EXTINF:-1,Star Sports 2
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/STAR-SPORTS-2/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/STAR-SPORTS-2/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
-
-#EXTINF:-1,T SPORTS
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/T-SPORTS/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/T-SPORTS/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
-
-#EXTINF:-1,PTV SPORTS
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/PTV/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/PTV/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
-
-#EXTINF:-1,AFGAN SPORTS
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/Afgan-Sports/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/Afgan-Sports/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
-
-#EXTINF:-1,SUPER SPORTS CRICKET
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/SUPERSPORTS-CRICKET/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/SUPERSPORTS-CRICKET/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
-
-#EXTINF:-1,SUPER SPORTS FOOTBALL
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/SUPERSPORTS-FOOTBALL/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/SUPERSPORTS-FOOTBALL/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
-
-#EXTINF:-1,SUPER SPORTS LALIGA
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/SUPERSPORTS-LALIGA/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/SUPERSPORTS-LALIGA/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
-
-#EXTINF:-1,PREMIER LEAGUE
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/SUPERSPORTS-PREMIER-LEAGUE/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/SUPERSPORTS-PREMIER-LEAGUE/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
-
-#EXTINF:-1,SPORTV
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/Sportv/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/Sportv/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
-
-#EXTINF:-1,SSC 1
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/SSC1/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/SSC1/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
-
-#EXTINF:-1,GEO SPORTS
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/GEO-SPORTS/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/GEO-SPORTS/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
-
-#EXTINF:-1,MUTV
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/MUTV/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/MUTV/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
+http://103.89.248.30:8082/BEIN-SPORTS-3/index.fmp4.m3u8?token=5ea07ec4ce9500ef6a1baaf2e965fa127587ac35-ba6ce03132f93a647129c6c1cf169a36-1796287777-1796276977
 
 #EXTINF:-1,BEIN SPORTS 1
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/Bein-hd/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
+#EXTVLCOPT:http-referrer=http://103.89.248.14:8082/Bein-hd/embed.html?token=79cb987f1ad1d9f6dc8f29729d558d8f477c87a9-ff3f980572d86848ab464d5bd612b5d5-1796287954-1796277154&remote=no_check_ip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/Bein-hd/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
+http://103.89.248.14:8082/Bein-hd/index.fmp4.m3u8?token=79cb987f1ad1d9f6dc8f29729d558d8f477c87a9-ff3f980572d86848ab464d5bd612b5d5-1796287954-1796277154
 
-#EXTINF:-1,BEIN SPORTS 2
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/BEIN-SPORTS-2/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
+#EXTINF:-1,Ten Cricket HD
+#EXTVLCOPT:http-referrer=http://103.89.248.14:8082/Ten-Cricket-HD/embed.html?token=518e447f5c625edfeed5244e016115c622cbaa7a-e6182e1e6d3be76fd1cdb0d17ffb8cd1-1796287974-1796277174&remote=no_check_ip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/BEIN-SPORTS-2/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
+http://103.89.248.14:8082/Ten-Cricket-HD/index.fmp4.m3u8?token=518e447f5c625edfeed5244e016115c622cbaa7a-e6182e1e6d3be76fd1cdb0d17ffb8cd1-1796287974-1796277174
 
-#EXTINF:-1,BEIN SPORTS 3
-#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/BEIN-SPORTS-3/embed.html?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324&remote=no_check_ip
+#EXTINF:-1,TNT Sports 1
+#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/TNT-Sports-1/embed.html?token=59fa333167d6fdcd41dd427806415c96747044dd-096951e7d952dc49f922386475d3faff-1796288469-1796277669&remote=no_check_ip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
-http://103.89.248.26:8082/BEIN-SPORTS-3/index.fmp4.m3u8?token=1b25bd98586af033104fd21d4625ef74385a60d1-bb5781543584f71ba0ebc58d1269971a-1796286124-1796275324
+http://103.89.248.26:8082/TNT-Sports-1/index.fmp4.m3u8?token=59fa333167d6fdcd41dd427806415c96747044dd-096951e7d952dc49f922386475d3faff-1796288469-1796277669
+
+#EXTINF:-1,TNT Sports 2
+#EXTVLCOPT:http-referrer=http://103.89.248.22:8082/TNT-Sports-2/embed.html?token=951140efdd1c0c6673a97cb655d1153a4470cb5c-f9301f2f428a1ad33fcbeadbadbb7917-1796288285-1796277485&remote=no_check_ip
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+http://103.89.248.22:8082/TNT-Sports-2/index.fmp4.m3u8?token=951140efdd1c0c6673a97cb655d1153a4470cb5c-f9301f2f428a1ad33fcbeadbadbb7917-1796288285-1796277485
+
+#EXTINF:-1,UK TNT 4
+#EXTVLCOPT:http-referrer=http://103.89.248.14:8082/Uk-TNT-4/embed.html?token=d796c9d82f6f6b208aca4d3a19c2645c596bab9a-e56e01d2786d038975afeedbdc7735bd-1796288010-1796277210&remote=no_check_ip
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+http://103.89.248.14:8082/Uk-TNT-4/index.fmp4.m3u8?token=d796c9d82f6f6b208aca4d3a19c2645c596bab9a-e56e01d2786d038975afeedbdc7735bd-1796288010-1796277210
+
+#EXTINF:-1,Willow TV
+#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/willow/embed.html?token=eb2d01289648ececb8b4bf355a91d54d0d26842c-24368b87b38fed313249209da9a072bb-1796288509-1796277709&remote=no_check_ip
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+http://103.89.248.26:8082/willow/index.fmp4.m3u8?token=eb2d01289648ececb8b4bf355a91d54d0d26842c-24368b87b38fed313249209da9a072bb-1796288509-1796277709
+
+#EXTINF:-1,Star Sports Select 2
+#EXTVLCOPT:http-referrer=http://103.89.248.22:8082/Star-sports-select-2/embed.html?token=f44942ef37d1dd87f9d8734bf9faa1e1829fe88b-714b4a874ead512610b7c1f42e8d185c-1796288342-1796277542&remote=no_check_ip
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+http://103.89.248.22:8082/Star-sports-select-2/index.fmp4.m3u8?token=f44942ef37d1dd87f9d8734bf9faa1e1829fe88b-714b4a874ead512610b7c1f42e8d185c-1796288342-1796277542
+
+#EXTINF:-1,Sony TEN 1
+#EXTVLCOPT:http-referrer=http://103.89.248.30:8082/Sony-TEN-1/embed.html?token=7dacc3ac4b83fc7822c5095844b724f78ace05bd-167857d84d57363426fdcac19989164e-1796288083-1796277283&remote=no_check_ip
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+http://103.89.248.30:8082/Sony-TEN-1/index.fmp4.m3u8?token=7dacc3ac4b83fc7822c5095844b724f78ace05bd-167857d84d57363426fdcac19989164e-1796288083-1796277283
+
+#EXTINF:-1,Sony TEN 3
+#EXTVLCOPT:http-referrer=http://103.89.248.14:8082/sony-ten3/embed.html?token=e2a3b9f43d93fe489edc253fb33d40ef71d161a4-c489e69864718990b96fd0b99bfec8a3-1796288083-1796277283&remote=no_check_ip
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+http://103.89.248.14:8082/sony-ten3/index.fmp4.m3u8?token=e2a3b9f43d93fe489edc253fb33d40ef71d161a4-c489e69864718990b96fd0b99bfec8a3-1796288083-1796277283
+
+#EXTINF:-1,Sony TEN 5
+#EXTVLCOPT:http-referrer=http://103.89.248.26:8082/Sony-TEN-5/embed.html?token=1cd45012cc133f92b7ea25b1fae4ad6b29ecc2cc-f4593d3bf3e605dc012c86e2cc6941fa-1796288575-1796277775&remote=no_check_ip
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+http://103.89.248.26:8082/Sony-TEN-5/index.fmp4.m3u8?token=1cd45012cc133f92b7ea25b1fae4ad6b29ecc2cc-f4593d3bf3e605dc012c86e2cc6941fa-1796288575-1796277775
+
+#EXTINF:-1,Star Sports 3
+#EXTVLCOPT:http-referrer=http://103.89.248.22:8082/Star-sport-3/embed.html?token=8c7965d098b8184ddc96db40d99db3d78f849560-2766d44bd9fcafe645583041cabf214e-1796288393-1796277593&remote=no_check_ip
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+http://103.89.248.22:8082/Star-sport-3/index.fmp4.m3u8?token=8c7965d098b8184ddc96db40d99db3d78f849560-2766d44bd9fcafe645583041cabf214e-1796288393-1796277593
+
+#EXTINF:-1,Star Gold
+#EXTVLCOPT:http-referrer=http://103.89.248.30:8082/star-gold/embed.html?token=841c4a52c434de074119ace9d14b45539ecc8cf9-7b71ab893f52fc67d00fa2837d182f78-1796288171-1796277371&remote=no_check_ip
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+http://103.89.248.30:8082/star-gold/index.fmp4.m3u8?token=841c4a52c434de074119ace9d14b45539ecc8cf9-7b71ab893f52fc67d00fa2837d182f78-1796288171-1796277371
+
+#EXTINF:-1,LIVE CRICKET
+#EXTVLCOPT:http-referrer=http://103.89.248.30:8082/LIVE-CRICKET/embed.html?token=285f2eed9842f617ccb7b547663f789ef3966dbf-532297e98a8f4c74112213f28d17ec00-1796288203-1796277403&remote=no_check_ip
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+http://103.89.248.30:8082/LIVE-CRICKET/index.fmp4.m3u8?token=285f2eed9842f617ccb7b547663f789ef3966dbf-532297e98a8f4c74112213f28d17ec00-1796288203-1796277403
+
+#EXTINF:-1,LIVE CRICKET 1
+#EXTVLCOPT:http-referrer=http://103.89.248.14:8082/LIVE-CRICKET-1/embed.html?token=c00412b6669df71290b04eecaaebb213477aa2c7-89759d2cd6a2db139db599798fbad973-1796288197-1796277397&remote=no_check_ip
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+http://103.89.248.14:8082/LIVE-CRICKET-1/index.fmp4.m3u8?token=c00412b6669df71290b04eecaaebb213477aa2c7-89759d2cd6a2db139db599798fbad973-1796288197-1796277397
+
+#EXTINF:-1,STAR SPORTS 1
+#EXTVLCOPT:http-referrer=http://103.89.248.22:8082/STAR-SPORTS-1/embed.html?token=c47b12b64ae974184979945d95fb795631abae89-77546ada052bf48a7bf879c696b02ac0-1796288494-1796277694&remote=no_check_ip
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+http://103.89.248.22:8082/STAR-SPORTS-1/index.fmp4.m3u8?token=c47b12b64ae974184979945d95fb795631abae89-77546ada052bf48a7bf879c696b02ac0-1796288494-1796277694
+
+#EXTINF:-1,T SPORTS
+#EXTVLCOPT:http-referrer=http://103.89.248.30:8082/T-SPORTS/embed.html?token=47f42644bad02c3de6b40c02e26a7afe15652a31-364a80a868f4d17d1a2d9f6d2a4a8c95-1796288232-1796277432&remote=no_check_ip
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+http://103.89.248.30:8082/T-SPORTS/index.fmp4.m3u8?token=47f42644bad02c3de6b40c02e26a7afe15652a31-364a80a868f4d17d1a2d9f6d2a4a8c95-1796288232-1796277432
+
+#EXTINF:-1,PTV SPORTS
+#EXTVLCOPT:http-referrer=http://103.89.248.14:8082/PTV/embed.html?token=3ccf86ec3bc82d80a7fe3ee710c19c83c5024141-8be47a18e42342d681b72a3132f73f0c-1796288225-1796277425&remote=no_check_ip
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+http://103.89.248.14:8082/PTV/index.fmp4.m3u8?token=3ccf86ec3bc82d80a7fe3ee710c19c83c5024141-8be47a18e42342d681b72a3132f73f0c-1796288225-1796277425
