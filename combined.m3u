@@ -3,9 +3,9 @@
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
 # Last Updated: 
-2026-12-02 03:42:54 (BD Time)
+2026-12-04 00:57:45 (BD Time)
 # ==========================================
-# Channels Count: 68
+# Channels Count: 71
 
 #EXTINF:-1 tvg-id="1090556990_ENG" tvg-name="2nd Test - Day 2 - 28 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 2 - 28 Nov 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795877319~acl=/*~id=15997512402601762959803083441372~hmac=8680fce4402c550be148296b73a64348346f30483e1090b3f62f968363c9c9ed
@@ -23,7 +23,7 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120303/Golf_BMW2711/ENG/std_lrh
 https://fancode.sm-monirul-islam-rs.workers.dev/4250970/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.fancode.com/aig/match/v1795678540541/4251117_CASACARDS_SPORTY_APP.png" group-title="Football",Leganes Vs Ce Sabadell
 https://fancode.sm-monirul-islam-rs.workers.dev/4251117/index.m3u8
-#EXTINF:-1 tvg-id="tapmad_19066" tvg-name="New Zealand vs India" tvg-logo="" group-title="Sports",New Zealand vs India
+#EXTINF:-1 tvg-id="tapmad-20260" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796123533540x302.jpg" group-title="Football",Real Sociedad vs Real Madrid - MATCHDAY 23 - LaLiga 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20449" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795685734540x302.jpg" group-title="Football",Beijing FC (CHN) vs Ratchaburi FC (THA) - MATCHDAY 6 - AFC Champions League Elite 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
@@ -36,9 +36,9 @@ https://toffee.sm-monirul-islam-rs.workers.dev/tv_hd/index.m3u8
 #EXTINF:-1 tvg-name="& Picture HD" tvg-logo="https://i.postimg.cc/k5N2qtB5/20250529-133459.png" group-title="Indian Hindi",& Picture HD
 https://toffee.sm-monirul-islam-rs.workers.dev/pictures_hd/index.m3u8
 #EXTINF:-1 tvg-name="Star Gold HD" tvg-logo="https://i.postimg.cc/PqN0KF2M/20251202-090224.png" group-title="Indian Hindi",Star Gold HD
-http://103.114.11.37:8081/StarGold/index.m3u8?token=scn
+http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox
 #EXTINF:-1 tvg-name="Star Gold Select" tvg-logo="https://i.postimg.cc/4xdM5tT7/20260402-210758.png" group-title="Indian Hindi",Star Gold Select
-http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=scn
+http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox
 #EXTINF:-1 tvg-name="Star Plus" tvg-logo="https://i.postimg.cc/q7gWQZjw/20251202-090307.png" group-title="Indian Hindi",Star Plus
 https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
 #EXTINF:-1 tvg-name="Zee Tv" tvg-logo="https://i.postimg.cc/1z18kKRT/20250529-133622.png" group-title="Indian Hindi",Zee Tv
@@ -152,3 +152,9 @@ https://fancode.sm-monirul-islam-rs.workers.dev/4251061/index.m3u8
 https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
 #EXTINF:-1 tvg-id="tapmad_20454" tvg-name="Johor Darul Ta'zim FC (MAS) vs Daejeon Hana Citizen FC (KOR)" tvg-logo="" group-title="Sports",Johor Darul Ta'zim FC (MAS) vs Daejeon Hana Citizen FC (KOR)
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
+#EXTINF:-1 tvg-id="fancode_4249677" tvg-name="New South Wales Vs Western Australia" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg" group-title="Cricket",New South Wales Vs Western Australia
+https://fancode.sm-monirul-islam-rs.workers.dev/4249677/index.m3u8
+#EXTINF:-1 tvg-id="fancode_4249678" tvg-name="Victoria Vs Queensland" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249678_53087_VCT_QUN_FC-WEB.jpg" group-title="Cricket",Victoria Vs Queensland
+https://fancode.sm-monirul-islam-rs.workers.dev/4249678/index.m3u8
+#EXTINF:-1 tvg-id="fancode_4249679" tvg-name="South Australia Vs Tasmania" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249679_53087_SAU_TAS_FC-WEB.jpg" group-title="Cricket",South Australia Vs Tasmania
+https://fancode.sm-monirul-islam-rs.workers.dev/4249679/index.m3u8
