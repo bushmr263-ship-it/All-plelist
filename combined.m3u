@@ -3,9 +3,9 @@
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
 # Last Updated: 
-2026-12-05 15:33:24 (BD Time)
+2026-12-06 00:31:58 (BD Time)
 # ==========================================
-# Channels Count: 81
+# Channels Count: 84
 
 #EXTINF:-1 tvg-id="1090556990_ENG" tvg-name="2nd Test - Day 2 - 28 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 2 - 28 Nov 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795877319~acl=/*~id=15997512402601762959803083441372~hmac=8680fce4402c550be148296b73a64348346f30483e1090b3f62f968363c9c9ed
@@ -178,3 +178,9 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120303/Golf_Cap0512/ENG/std_lrh
 https://fancode.sm-monirul-islam-rs.workers.dev/4251176/index.m3u8
 #EXTINF:-1 tvg-id="fancode_4251177" tvg-name="Canada Vs Kuwait" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251177_53172_KUW_CAN_FC-App.png" group-title="Cricket",Canada Vs Kuwait
 https://fancode.sm-monirul-islam-rs.workers.dev/4251177/index.m3u8
+#EXTINF:-1 tvg-id="1090557926_ENG" tvg-name="FC Goa vs Mumbai City FC - 5 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703966827934_ISL26_FC_Goa_vs_MumbaiCity_FC_landscape_thumb.jpg" group-title="Football",FC Goa vs Mumbai City FC - 5 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796514885~acl=/*~id=96028778885611509921317604395785~hmac=8d12fc05211f26cdce0f410779003b4f1ac351ef5fe8196e03b60b480d9fcf4b
+#EXTINF:-1 tvg-id="1090557926_HIN" tvg-name="FC Goa vs Mumbai City FC - 5 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030060/1795703966827934_ISL26_FC_Goa_vs_MumbaiCity_FC_landscape_thumb.jpg" group-title="Football",FC Goa vs Mumbai City FC - 5 Dec 2026 [HIN]
+https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796514885~acl=/*~id=96028778885611509921317604395785~hmac=8d12fc05211f26cdce0f410779003b4f1ac351ef5fe8196e03b60b480d9fcf4b
+#EXTINF:-1 tvg-id="1090557919_ENG" tvg-name="Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611720506595_DP-World_27_Nedbank-Golf-Challenge_Day3_landscape_thumb.jpg" group-title="Golf",Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796514885~acl=/*~id=96028778885611509921317604395785~hmac=8d12fc05211f26cdce0f410779003b4f1ac351ef5fe8196e03b60b480d9fcf4b
