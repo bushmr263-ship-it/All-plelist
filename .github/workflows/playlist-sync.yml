@@ -1,0 +1,40 @@
+name: Auto Combine Playlist
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  combine-and-sync:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run combine.py
+        run: python combine.py
+
+      - name: Sync SportsPlay channels into playlist.m3u
+        run: python script/sync_sportsplay_to_playlist.py
+
+      - name: Commit and push changes
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --staged --quiet; then
+            git commit -m "Auto update combined and playlist.m3u"
+            git push
+          else
+            echo "No changes to commit."
+          fi
