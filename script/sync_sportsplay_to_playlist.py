@@ -45,8 +45,11 @@ def main():
     if not sources:
         raise RuntimeError(f"{SOURCES_PATH} থেকে কোনো চ্যানেল পাওয়া যায়নি।")
 
-    with open(PLAYLIST_PATH, "r", encoding="utf-8") as f:
-        playlist_text = f.read()
+    if os.path.exists(PLAYLIST_PATH):
+        with open(PLAYLIST_PATH, "r", encoding="utf-8") as f:
+            playlist_text = f.read()
+    else:
+        playlist_text = "#EXTM3U\n"
 
     block_lines = [START_MARKER]
     synced_count = 0
