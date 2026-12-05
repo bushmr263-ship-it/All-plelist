@@ -1,0 +1,41 @@
+name: Auto Update SCN Channels
+
+on:
+  schedule:
+    # প্রতি ৩০ মিনিট পরপর রান হবে
+    - cron: '*/30 * * * *'
+  workflow_dispatch: # ম্যানুয়ালি Run workflow বাটনে ক্লিক করে চালানোর জন্য
+
+permissions:
+  contents: write
+
+jobs:
+  update-playlist:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4
+
+      - name: Run update script
+        run: python update_scn.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add scn_channels.m3u scn_channels.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Auto update SCN channels"
+            git push
+          fi
