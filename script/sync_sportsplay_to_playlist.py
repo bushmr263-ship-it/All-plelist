@@ -15,23 +15,60 @@ END_MARKER = "# === SPORTSPLAY SYNC END ==="
 
 def clean_name(raw: str) -> str:
     text = re.sub(r"\s+", " ", raw or "").strip()
-    return text[:100]
+    text = re.sub(r"^(live|watch|stream)\s*[:\-–—|]*\s*", "", text, flags=re.IGNORECASE)
+    return text[:100].strip() if text else ""
 
 
 def is_stream_url(url: str) -> bool:
+    if not url:
+        return False
     u = url.lower()
-    if any(ext in u for ext in [".m3u8", ".mpd"]):
-        if not any(skip in u for skip in ["google-analytics", "doubleclick", ".js", ".css"]):
+    if ".m3u8" in u or ".mpd" in u:
+        if not any(skip in u for skip in ["google-analytics", "doubleclick", ".js", ".css", "favicon"]):
             return True
     return False
 
 
+async def get_current_match_title(page, fallback_text: str = "") -> str:
+    try:
+        titles = await page.evaluate(
+            """() => {
+                const out = [];
+                const els = document.querySelectorAll('h1, h2, h3, h4, .title, [class*="title"], [class*="match"], [class*="event"], [class*="header"]');
+                for (const el of els) {
+                    const rect = el.getBoundingClientRect();
+                    if (rect.width === 0 && rect.height === 0) continue;
+                    const txt = (el.innerText || el.textContent || '').trim();
+                    if (txt && txt.length >= 4 && txt.length <= 120) {
+                        out.push(txt);
+                    }
+                }
+                return out;
+            }"""
+        )
+        for t in titles:
+            c = clean_name(t)
+            if c and "sportsplay" not in c.lower() and "live matches" not in c.lower():
+                return c
+    except Exception:
+        pass
+
+    if fallback_text:
+        c = clean_name(fallback_text.replace("#live-", "").replace("live-", "").replace("-", " ").title())
+        if c:
+            return c
+    return ""
+
+
 async def scrape_all_sportsplay_streams() -> list:
-    channels = []
-    seen_urls = set()
+    all_captured = []  # [(label, url), ...]
+    active_title = {"val": "SportsPlay Live"}
 
     async with async_playwright() as p:
-        browser = await p.chromium.launch(headless=True)
+        browser = await p.chromium.launch(
+            headless=True,
+            args=["--disable-blink-features=AutomationControlled"],
+        )
         context = await browser.new_context(
             user_agent=(
                 "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -45,104 +82,149 @@ async def scrape_all_sportsplay_streams() -> list:
         )
         page = await context.new_page()
 
-        captured = []
+        def record_url(u: str):
+            if is_stream_url(u):
+                all_captured.append((active_title["val"], u))
 
-        def on_request(req):
-            if is_stream_url(req.url):
-                captured.append(req.url)
+        page.on("request", lambda req: record_url(req.url))
+        page.on("response", lambda res: record_url(res.url))
 
-        page.on("request", on_request)
-
+        print(f"Opening {BASE_URL} ...")
         try:
-            await page.goto(BASE_URL, wait_until="networkidle", timeout=30000)
-            await page.wait_for_timeout(3000)
+            await page.goto(BASE_URL, wait_until="domcontentloaded", timeout=35000)
+            await page.wait_for_timeout(6000)
         except Exception as e:
-            print(f"Initial load warning: {e}")
+            print(f"Home page load error: {e}")
 
-        # হোমপেজে লোড হওয়া স্ট্রিমগুলো সংগ্রহ করা
-        for u in list(dict.fromkeys(captured)):
-            if u not in seen_urls:
-                seen_urls.add(u)
-                channels.append({
-                    "name": f"SportsPlay Live {len(channels) + 1}",
-                    "group": "Sports",
-                    "url": u,
-                    "referrer": BASE_URL,
-                    "origin": "https://sportsplaybd.pages.dev",
-                })
-
-        # পেজের সব #live-... ইভেন্ট লিংক ও কার্ডের নাম বের করা
-        event_items = await page.evaluate(
+        # হোমপেজ থেকে সব ম্যাচের লিংক / hash / টেক্সট বের করা
+        matches = await page.evaluate(
             """() => {
-                const results = [];
+                const found = [];
                 const seen = new Set();
-                const anchors = Array.from(document.querySelectorAll('a[href]'));
-                for (const a of anchors) {
+
+                // ১. সব <a> ট্যাগ
+                for (const a of document.querySelectorAll('a[href]')) {
                     const href = a.getAttribute('href') || '';
-                    if (href.includes('#live-') || href.includes('live')) {
-                        const fullUrl = new URL(href, window.location.href).href;
-                        if (!seen.has(fullUrl)) {
-                            seen.add(fullUrl);
-                            const title = (a.innerText || a.textContent || '').trim();
-                            results.push({ href: fullUrl, title });
+                    const full = new URL(href, window.location.href).href;
+                    const txt = (a.innerText || a.textContent || '').trim();
+                    if (href.includes('#') || href.toLowerCase().includes('live') || href.toLowerCase().includes('match') || href.toLowerCase().includes('event')) {
+                        const key = full + '|' + txt;
+                        if (!seen.has(key)) {
+                            seen.add(key);
+                            found.push({ kind: 'link', href: full, title: txt });
                         }
                     }
                 }
-                return results;
+
+                // ২. ক্লিকেবল কার্ড বা কন্টেইনার যেখানে ম্যাচের নাম আছে
+                const clickables = document.querySelectorAll('div, article, li, section, button, [role="button"]');
+                for (const el of clickables) {
+                    if (el.children.length > 8) continue;
+                    const txt = (el.innerText || el.textContent || '').trim();
+                    const hasHref = el.querySelector('a[href]');
+                    if (!hasHref && txt && txt.length >= 5 && txt.length <= 140) {
+                        const low = txt.toLowerCase();
+                        if (low.includes(' vs ') || low.includes('live') || low.includes('cup') || low.includes('league') || low.includes('t20') || low.includes('ipl') || low.includes('bbl') || low.includes('premier')) {
+                            if (!seen.has('CLICK|' + txt)) {
+                                seen.add('CLICK|' + txt);
+                                found.push({ kind: 'text_click', href: '', title: txt });
+                            }
+                        }
+                    }
+                }
+
+                return found;
             }"""
         )
 
-        # যদি <a> ট্যাগে না পাওয়া যায়, HTML থেকে #live- স্লাগ খুঁজে বের করা
-        if not event_items:
-            html_content = await page.content()
-            for slug in dict.fromkeys(re.findall(r"#live-[a-zA-Z0-9_-]+", html_content)):
-                nice_title = slug.replace("#live-", "").replace("-", " ").title()
-                event_items.append({
-                    "href": urljoin(BASE_URL, slug),
-                    "title": nice_title,
+        # HTML থেকে #live- স্লাগ থাকলে সেটিও যোগ করা
+        html_now = await page.content()
+        for slug in dict.fromkeys(re.findall(r"#live-[a-zA-Z0-9_-]+", html_now)):
+            full_slug_url = urljoin(BASE_URL, slug)
+            if not any(m.get("href") == full_slug_url for m in matches):
+                matches.append({
+                    "kind": "link",
+                    "href": full_slug_url,
+                    "title": slug.replace("#live-", "").replace("-", " ").title(),
                 })
 
-        print(f"Found {len(event_items)} event route(s) on SportsPlay.")
+        print(f"Found {len(matches)} match/event candidates.")
 
-        for ev in event_items[:20]:
-            ev_url = ev["href"]
-            raw_title = clean_name(ev.get("title", ""))
-            if not raw_title or len(raw_title) < 3:
-                slug_part = ev_url.split("#")[-1].replace("live-", "").replace("-", " ").title()
-                raw_title = slug_part or "SportsPlay Event"
+        # প্রতিটি ম্যাচ ওপেন করে স্ট্রিম ধরা
+        for idx, m in enumerate(matches[:25], start=1):
+            kind = m.get("kind")
+            href = m.get("href", "")
+            raw_title = clean_name(m.get("title", ""))
+            slug_part = href.split("#")[-1] if "#" in href else ""
+            base_label = raw_title or clean_name(slug_part.replace("live-", "").replace("-", " ").title()) or f"SportsPlay Event {idx}"
+            active_title["val"] = base_label
 
-            captured.clear()
             try:
-                await page.goto(ev_url, wait_until="domcontentloaded", timeout=20000)
-                await page.wait_for_timeout(4000)
+                if kind == "link" and href:
+                    if href.startswith(BASE_URL + "#"):
+                        # একই পেজে hash বদলে লোড করা
+                        hash_val = href.split("#", 1)[1]
+                        await page.evaluate(f"window.location.hash = '#{hash_val}';")
+                    else:
+                        await page.goto(href, wait_until="domcontentloaded", timeout=25000)
 
-                # সার্ভার বাটন (Server 1, Server 2 ইত্যাদি) থাকলে সেগুলোতেও ক্লিক করে দেখা
-                server_btns = await page.query_selector_all("button, .server-btn, [data-stream], [data-url]")
-                for btn in server_btns[:4]:
+                    await page.wait_for_timeout(5000)
+                else:
+                    # টেক্সট ম্যাচ করে ক্লিক করা
+                    loc = page.get_by_text(m["title"], exact=False).first
+                    if await loc.count() > 0:
+                        await loc.click(timeout=3000)
+                        await page.wait_for_timeout(5000)
+
+                detected = await get_current_match_title(page, slug_part or raw_title)
+                if detected:
+                    active_title["val"] = detected
+
+                # প্লে বাটন বা সার্ভার বাটন থাকলে ক্লিক করা
+                btns = await page.query_selector_all("button, [role='button'], .play-btn, [class*='server'], [class*='play']")
+                for b_idx, btn in enumerate(btns[:5], start=1):
                     try:
-                        txt = (await btn.inner_text() or "").lower()
-                        if any(k in txt for k in ["server", "live", "hd", "stream", "1", "2", "3"]):
+                        b_txt = clean_name(await btn.inner_text() or "")
+                        if any(w in b_txt.lower() for w in ["server", "srv", "hd", "sd", "link", "play", "1", "2", "3"]):
+                            active_title["val"] = f"{detected or base_label} ({b_txt or f'Server {b_idx}'})"
                             await btn.click(timeout=1500)
                             await page.wait_for_timeout(2500)
                     except Exception:
                         continue
-            except Exception as e:
-                print(f"Event load warning ({ev_url}): {e}")
 
-            unique_ev_streams = list(dict.fromkeys(captured))
-            for idx, stream_url in enumerate(unique_ev_streams, start=1):
-                if stream_url not in seen_urls:
-                    seen_urls.add(stream_url)
-                    label = raw_title if len(unique_ev_streams) == 1 else f"{raw_title} (Server {idx})"
-                    channels.append({
-                        "name": label,
-                        "group": "Sports",
-                        "url": stream_url,
-                        "referrer": BASE_URL,
-                        "origin": "https://sportsplaybd.pages.dev",
-                    })
+            except Exception as e:
+                print(f"Match check warning ({base_label}): {e}")
 
         await browser.close()
+
+    # ইউনিক স্ট্রিম URL সংগ্রহ ও নাম ঠিক করা
+    url_names = {}
+    ordered_urls = []
+    for label, u in all_captured:
+        if not is_stream_url(u):
+            continue
+        if u not in url_names:
+            url_names[u] = []
+            ordered_urls.append(u)
+        if label and label not in url_names[u]:
+            url_names[u].append(label)
+
+    channels = []
+    for idx, u in enumerate(ordered_urls, start=1):
+        names = url_names.get(u, [])
+        good_name = next(
+            (n for n in names if n.lower() not in ["sportsplay live", "sportsplay tv"] and not n.lower().startswith("sportsplay event")),
+            None,
+        )
+        final_name = good_name or (names[0] if names else f"SportsPlay Stream {idx}")
+
+        channels.append({
+            "name": final_name,
+            "group": "Sports",
+            "url": u,
+            "referrer": BASE_URL,
+            "origin": "https://sportsplaybd.pages.dev",
+        })
 
     return channels
 
@@ -184,7 +266,7 @@ def build_channel_lines(item: dict) -> list:
 def main():
     channels = asyncio.run(scrape_all_sportsplay_streams())
     if not channels:
-        print("Playwright found 0 live streams; falling back to JSON...")
+        print("Playwright found 0 live streams; checking fallback JSON if present...")
         channels = load_fallback_sources(FALLBACK_SOURCES_PATH)
 
     if os.path.exists(PLAYLIST_PATH):
