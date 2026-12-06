@@ -3,9 +3,9 @@
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
 # Last Updated: 
-2026-12-06 00:31:58 (BD Time)
+2026-12-06 14:24:14 (BD Time)
 # ==========================================
-# Channels Count: 84
+# Channels Count: 85
 
 #EXTINF:-1 tvg-id="1090556990_ENG" tvg-name="2nd Test - Day 2 - 28 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 2 - 28 Nov 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795877319~acl=/*~id=15997512402601762959803083441372~hmac=8680fce4402c550be148296b73a64348346f30483e1090b3f62f968363c9c9ed
@@ -184,3 +184,5 @@ https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive0512/ENG/std_lrh
 https://sonyeventsglobal.akamaized.net/hls/live/2094589/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796514885~acl=/*~id=96028778885611509921317604395785~hmac=8d12fc05211f26cdce0f410779003b4f1ac351ef5fe8196e03b60b480d9fcf4b
 #EXTINF:-1 tvg-id="1090557919_ENG" tvg-name="Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611720506595_DP-World_27_Nedbank-Golf-Challenge_Day3_landscape_thumb.jpg" group-title="Golf",Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796514885~acl=/*~id=96028778885611509921317604395785~hmac=8d12fc05211f26cdce0f410779003b4f1ac351ef5fe8196e03b60b480d9fcf4b
+#EXTINF:-1 tvg-id="1090558030_ENG" tvg-name="Capital.com Australian Open - Day 4 - 6 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030430/1796113978639310_DP-World_27_Australian-Open_Day-4_landscape_thumb.jpg" group-title="Golf",Capital.com Australian Open - Day 4 - 6 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Cap0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796579729~acl=/*~id=91885366946018052317027688495091~hmac=f27a49edf4ecc0ce649ee2847d183b9a892da53f9b7dfc7cb87a8e4bdb9f7893
