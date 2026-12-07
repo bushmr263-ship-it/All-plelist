@@ -1,11 +1,11 @@
+import json
 import os
 import random
-import json
 from datetime import datetime
 import requests
 
 BENGALI_KEYWORDS = [
-    'somoy', 'jamuna', 'independent', 'dbc', 'ekattor', 'atn', 'channel i', 
+    'T sports', 'somoy', 'jamuna', 'independent', 'dbc', 'ekattor', 'atn', 'channel i',
     'ntv', 'rtv', 'bangla', 'bd', 'deepto', 'nagorik', 'btv', 'maasranga', 'channel 24'
 ]
 
@@ -16,15 +16,20 @@ USER_AGENTS = [
 ]
 
 # ডিফল্ট কুকি (এপিআই থেকে কুকি না আসলে এটি ব্যবহৃত হবে)
-DEFAULT_COOKIE = "Edge-Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vd3Jjb3ZjcnB5LmdwY2RuLm5ldC9icGstdHYvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiRWRnZVRpbWUiOjE3ODgyNTMyMzd9fX1dfQ;Edge-Signature=V3G6GBiA2N6wlM8aLqfdsv1kOW8Z1pxEZgL9GwEuiIs"
+DEFAULT_COOKIE = (
+    "Edge-Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vd3Jjb3ZjcnB5LmdwY2RuLm5ldC9icGstdHYvKiIs"
+    "IkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiRWRnZVRpbWUiOjE3ODgyNTMyMzd9fX1dfQ;"
+    "Edge-Signature=V3G6GBiA2N6wlM8aLqfdsv1kOW8Z1pxEZgL9GwEuiIs"
+)
+
 
 def get_random_user_agent():
     return random.choice(USER_AGENTS)
 
+
 def generate_playlists():
     print("Fetching channels and applying cookies...")
     raw_channels = []
-    session = requests.Session()
 
     for channel_id in range(100, 411):
         try:
@@ -39,23 +44,32 @@ def generate_playlists():
                 'x-device-id': f"web_{''.join(random.choices('abcdefghijklmnopqrstuvwxyz0123456789', k=10))}"
             }
 
-            response = session.get(api_url, headers=headers, timeout=8)
+            response = requests.get(api_url, headers=headers, timeout=8)
             if response.status_code != 200:
                 continue
 
             res_data = response.json()
-            data = res_data.get('data', {})
-            channel_meta = data.get('channelMeta') if isinstance(data, dict) and 'channelMeta' in data else data
+            data = res_data.get('data') if isinstance(res_data, dict) else {}
+            if not isinstance(data, dict):
+                continue
+
+            channel_meta = data.get('channelMeta') if 'channelMeta' in data and isinstance(data.get('channelMeta'), dict) else data
 
             if isinstance(channel_meta, dict):
-                channel_name = (channel_meta.get('channelName') or channel_meta.get('name') or channel_meta.get('title') or '').strip()
+                channel_name = (
+                    channel_meta.get('channelName')
+                    or channel_meta.get('name')
+                    or channel_meta.get('title')
+                    or ''
+                ).strip()
                 logo_url = channel_meta.get('logo') or channel_meta.get('poster') or ""
                 stream_url = (
-                    channel_meta.get('nonProtectedHlsConsumerUrl') or 
-                    channel_meta.get('protectedHlsConsumerUrl') or 
-                    channel_meta.get('streamUrl') or 
-                    channel_meta.get('url') or 
-                    data.get('streamUrl') or ""
+                    channel_meta.get('nonProtectedHlsConsumerUrl')
+                    or channel_meta.get('protectedHlsConsumerUrl')
+                    or channel_meta.get('streamUrl')
+                    or channel_meta.get('url')
+                    or data.get('streamUrl')
+                    or ""
                 )
                 category = channel_meta.get('category') or "General"
 
@@ -63,13 +77,13 @@ def generate_playlists():
                 dynamic_cookie = ""
                 set_cookie = response.headers.get('set-cookie')
                 if set_cookie:
-                    dynamic_cookie = set_cookie.split(';')[0]
+                    dynamic_cookie = set_cookie.split(';')[0].strip()
 
                 if not dynamic_cookie:
                     edge_policy = channel_meta.get('edgePolicy') or data.get('edgePolicy')
                     edge_sig = channel_meta.get('edgeSignature') or data.get('edgeSignature')
                     token = channel_meta.get('token') or data.get('token')
-                    
+
                     if edge_policy and edge_sig:
                         dynamic_cookie = f"Edge-Policy={edge_policy}; Edge-Signature={edge_sig}"
                     elif token:
@@ -77,7 +91,7 @@ def generate_playlists():
                     elif channel_meta.get('cookie'):
                         dynamic_cookie = channel_meta.get('cookie')
 
-                # ২. যদি কোনো কুকি না পাওয়া যায়, তবে বাধ্যতামূলক ডিফল্ট কুকি বসানো
+                # ২. কুকি না পাওয়া গেলে ডিফল্ট কুকি ব্যবহার
                 final_cookie = dynamic_cookie if dynamic_cookie else DEFAULT_COOKIE
 
                 if stream_url and channel_name:
@@ -88,8 +102,8 @@ def generate_playlists():
                         'cookie': final_cookie,
                         'category': category
                     })
-        except Exception:
-            pass
+        except Exception as e:
+            print(f"Error fetching channel {channel_id}: {e}")
 
     if not raw_channels:
         print("No channels fetched!")
@@ -113,7 +127,7 @@ def generate_playlists():
 
     unique_channels.sort(key=sort_key)
 
-    # ১. M3U তৈরি (বাধ্যতামূলক কুকি হেডারসহ)
+    # ১. M3U তৈরি
     m3u_content = "#EXTM3U\n\n"
     for ch in unique_channels:
         m3u_content += f'#EXTINF:-1 tvg-logo="{ch["logo"]}" group-title="{ch["category"]}",{ch["name"]}\n'
@@ -150,6 +164,7 @@ def generate_playlists():
         json.dump(json_structure, f, indent=2, ensure_ascii=False)
 
     print(f"Total {len(unique_channels)} channels saved successfully with cookies!")
+
 
 if __name__ == "__main__":
     generate_playlists()
