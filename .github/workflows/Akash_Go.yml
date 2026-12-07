@@ -3,7 +3,7 @@ name: Generate Akash Go Playlist
 on:
   schedule:
     - cron: '0 */6 * * *' # প্রতি ৬ ঘণ্টা পর পর অটোমেটিক রান হবে
-  workflow_dispatch: # ম্যানুয়ালি বোতাম চেপে চালানোর সুবিধা
+  workflow_dispatch: # ম্যানুয়ালি বোতাম চেপে চালানোর সুবিধা
 
 permissions:
   contents: write
@@ -27,14 +27,14 @@ jobs:
           pip install requests
 
       - name: Run Akash Playlist Script
-        run: python scripts/akash_sm.py
+        run: python script/akash_sm.py
 
       - name: Commit and Push Playlist
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add akash_go.m3u
+          git add akash_go.m3u playlist.m3u playlist.json
 
           if git diff --cached --quiet; then
             echo "No changes to commit."
