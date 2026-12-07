@@ -5,7 +5,7 @@ from datetime import datetime
 import requests
 
 BENGALI_KEYWORDS = [
-    'T sports', 'somoy', 'jamuna', 'independent', 'dbc', 'ekattor', 'atn', 'channel i',
+    't sports', 'somoy', 'jamuna', 'independent', 'dbc', 'ekattor', 'atn', 'channel i',
     'ntv', 'rtv', 'bangla', 'bd', 'deepto', 'nagorik', 'btv', 'maasranga', 'channel 24'
 ]
 
@@ -16,11 +16,7 @@ USER_AGENTS = [
 ]
 
 # ডিফল্ট কুকি (এপিআই থেকে কুকি না আসলে এটি ব্যবহৃত হবে)
-DEFAULT_COOKIE = (
-    "Edge-Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vd3Jjb3ZjcnB5LmdwY2RuLm5ldC9icGstdHYvKiIs"
-    "IkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiRWRnZVRpbWUiOjE3ODgyNTMyMzd9fX1dfQ;"
-    "Edge-Signature=V3G6GBiA2N6wlM8aLqfdsv1kOW8Z1pxEZgL9GwEuiIs"
-)
+DEFAULT_COOKIE = "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="
 
 
 def get_random_user_agent():
@@ -91,7 +87,7 @@ def generate_playlists():
                     elif channel_meta.get('cookie'):
                         dynamic_cookie = channel_meta.get('cookie')
 
-                # ২. কুকি না পাওয়া গেলে ডিফল্ট কুকি ব্যবহার
+                # ২. কুকি না পাওয়া গেলে ডিফল্ট কুকি ব্যবহার
                 final_cookie = dynamic_cookie if dynamic_cookie else DEFAULT_COOKIE
 
                 if stream_url and channel_name:
@@ -118,7 +114,7 @@ def generate_playlists():
             seen_names.add(lower_name)
             unique_channels.append(ch)
 
-    # বাংলা চ্যানেল সর্ট
+    # বাংলা / অগ্রাধিকার চ্যানেল সর্ট
     def sort_key(ch):
         name_lower = ch['name'].lower()
         cat_lower = ch['category'].lower()
