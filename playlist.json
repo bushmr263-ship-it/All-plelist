@@ -3,7 +3,7 @@
   "name": "Live Channels",
   "owner": "Ahammad Ali",
   "channels_amount": 49,
-  "last_update": "2026-12-07",
+  "last_update": "2026-12-08",
   "response": [
     {
       "id": 1,
@@ -302,7 +302,7 @@
     {
       "id": 43,
       "name": "Sony Sports TEN 5",
-      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1796257669433.png",
+      "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1796639806776.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1717/output/index.m3u8",
       "cookie": "wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="
     },
