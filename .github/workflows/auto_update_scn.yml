@@ -2,9 +2,9 @@ name: Auto Update SCN Channels
 
 on:
   schedule:
-    # প্রতি ২ ঘণ্টা পরপর স্বয়ংক্রিয়ভাবে চলবে
+    # প্রতি ২ ঘণ্টা পরপর স্বয়ংক্রিয়ভাবে চলবে
     - cron: '0 */2 * * *'
-  workflow_dispatch: # ম্যানুয়ালি Run workflow বাটনে ক্লিক করে চালানোর জন্য
+  workflow_dispatch: # ম্যানুয়ালি Run workflow বাটনে ক্লিক করে চালানোর জন্য
 
 permissions:
   contents: write
@@ -37,6 +37,6 @@ jobs:
             echo "No changes to commit."
           else
             git commit -m "Auto update SCN channels"
-            git pull --rebase origin main
+            git pull --rebase origin main || true
             git push
           fi
