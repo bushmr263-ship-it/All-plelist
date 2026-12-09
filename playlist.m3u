@@ -40,10 +40,6 @@ https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8
 #EXTHTTP:{"cookie":"wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="}
 https://owrcovcrpy.gpcdn.net/bpk-tv/1723/output/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1784629064327.png" group-title="News",Somoy TV
-#EXTHTTP:{"cookie":"wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="}
-https://owrcovcrpy.gpcdn.net/bpk-tv/1713/output/index.m3u8
-
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1791472105821.png" group-title="Sports",T Sports HD
 #EXTHTTP:{"cookie":"wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="}
 https://owrcovcrpy.gpcdn.net/bpk-tv/1721/output/index.m3u8
@@ -160,15 +156,15 @@ https://owrcovcrpy.gpcdn.net/bpk-tv/1730/output/index.m3u8
 #EXTHTTP:{"cookie":"wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="}
 https://owrcovcrpy.gpcdn.net/bpk-tv/1731/output/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1795643112957.png" group-title="Sports",Sony Sports TEN 1
+#EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796766312906.png" group-title="Sports",Sony Sports TEN 1
 #EXTHTTP:{"cookie":"wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="}
 https://owrcovcrpy.gpcdn.net/bpk-tv/1719/output/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1795643110457.png" group-title="Sports",Sony Sports TEN 2
+#EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796766314240.png" group-title="Sports",Sony Sports TEN 2
 #EXTHTTP:{"cookie":"wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="}
 https://owrcovcrpy.gpcdn.net/bpk-tv/1726/output/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796639806776.png" group-title="Sports",Sony Sports TEN 5
+#EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1796766313043.png" group-title="Sports",Sony Sports TEN 5
 #EXTHTTP:{"cookie":"wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA="}
 https://owrcovcrpy.gpcdn.net/bpk-tv/1717/output/index.m3u8
 
