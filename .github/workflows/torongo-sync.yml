@@ -32,9 +32,9 @@ jobs:
         run: |
           python script/scrape_torongoplus.py
 
-      - name: Merge into playlist.m3u
+      - name: Update SCN / playlist.m3u
         run: |
-          python script/merge_playlist.py
+          python script/update_scn.py
 
       - name: Commit and push changes
         run: |
