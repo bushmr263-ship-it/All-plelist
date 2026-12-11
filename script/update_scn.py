@@ -30,7 +30,7 @@ def resolve_logo_url(logo_src: str) -> str:
 
 
 def merge_urls(existing_url_str: str, new_urls: list) -> str:
-  """একই চ্যানেলের নামে নতুন লিংক এলে আগের লিংক ঠিক রেখে নতুনগুলোও যুক্ত করে"""
+  """নতুন লিংক এলে আগের লিংক বাদ দিয়ে শুধু নতুন ইউনিক লিংকগুলো রাখে; নতুন কিছু না থাকলে আগের লিংক ধরে রাখে"""
   ordered = []
   seen = set()
 
@@ -39,6 +39,9 @@ def merge_urls(existing_url_str: str, new_urls: list) -> str:
     if cu and cu not in seen:
       seen.add(cu)
       ordered.append(cu)
+
+  if ordered:
+    return " ".join(ordered)
 
   for u in (existing_url_str or "").split():
     cu = u.strip()
@@ -50,7 +53,7 @@ def merge_urls(existing_url_str: str, new_urls: list) -> str:
 
 
 def load_existing_entries() -> list:
-  """আগের scn_channels.json বা scn_channels.m3u থেকে বিদ্যমান এন্ট্রি পড়ে"""
+  """আগের scn_channels.json বা scn_channels.m3u থেকে বিদ্যমান এন্ট্রি পড়ে"""
   if os.path.exists(OUTPUT_JSON):
     try:
       with open(OUTPUT_JSON, "r", encoding="utf-8") as f:
@@ -146,7 +149,6 @@ def fetch_source_html() -> str:
 def parse_html_to_entries(html: str) -> list:
   soup = BeautifulSoup(html, "html.parser")
 
-  # ১. data-channel -> {name, logo, category} ম্যাপ তৈরি
   channel_map = {}
   for art in soup.select("article.channel"):
     ch_id = (art.get("data-channel") or "").strip()
@@ -164,7 +166,6 @@ def parse_html_to_entries(html: str) -> list:
           "category": category,
       }
 
-  # ২. server-group থেকে stream id বের করা এবং একই নামে নতুন লিংক একত্র করা
   grouped_by_title = {}
   ordered_titles = []
 
@@ -216,7 +217,7 @@ def parse_html_to_entries(html: str) -> list:
 
 
 def combine_with_existing(fresh_entries: list, existing_entries: list) -> list:
-  """একই নামে নতুন লিংক এলে আগের লিংক ঠিক রেখে নতুন লিংকগুলোও যুক্ত করে"""
+  """নতুন লিংক এলে আগের লিংক মুছে শুধু নতুন লিংক বসায়; সোর্সে না থাকলে আগের এন্ট্রি রাখে"""
   existing_by_name = {}
   for item in existing_entries:
     k = item["name"].strip().lower()
@@ -229,13 +230,18 @@ def combine_with_existing(fresh_entries: list, existing_entries: list) -> list:
   for fresh in fresh_entries:
     k = fresh["name"].strip().lower()
     prev = existing_by_name.get(k)
-    merged_url = merge_urls(prev["url"] if prev else "", fresh["url"].split())
+    fresh_urls = [u.strip() for u in (fresh.get("url") or "").split() if u.strip()]
+    final_url = (
+        " ".join(fresh_urls)
+        if fresh_urls
+        else merge_urls(prev["url"] if prev else "", [])
+    )
     logo = fresh["logo"] or (prev["logo"] if prev else "")
     category = fresh["category"] or (prev["category"] if prev else "SCN Live")
 
     combined.append({
         "name": fresh["name"],
-        "url": merged_url,
+        "url": final_url,
         "logo": logo,
         "category": category,
     })
@@ -272,7 +278,6 @@ def main():
 
   final_entries = combine_with_existing(fresh_entries, existing_entries)
 
-  # ৩. M3U ফাইল লেখা
   with open(OUTPUT_M3U, "w", encoding="utf-8") as f:
     f.write("#EXTM3U\n")
     for item in final_entries:
@@ -282,7 +287,6 @@ def main():
           f'{item["name"]}\n{item["url"]}\n'
       )
 
-  # ৪. JSON ফাইল লেখা
   with open(OUTPUT_JSON, "w", encoding="utf-8") as f:
     json.dump(final_entries, f, ensure_ascii=False, indent=2)
 
