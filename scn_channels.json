@@ -1,5 +1,881 @@
 [
   {
+    "name": "Ananda TV (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=d0c664d6e5e0807d15c7d763527031685919 https://livetv.shamon-cable.net/proxy/proxy.php?id=bba0ff5b90792f0307efebca29dbee155f76",
+    "logo": "https://alixbd.com/assets/images/anandatv_1788765595.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Ananda TV (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=d48c178842a612158b59bd01230083f1051b https://livetv.shamon-cable.net/proxy/proxy.php?id=7f038aed1d095468c7d64d1d772bc85687ee",
+    "logo": "https://alixbd.com/assets/images/anandatv_1788765595.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Asian TV (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=c1ef68819190d73e7ca5c9258ebb38f824d3 https://livetv.shamon-cable.net/proxy/proxy.php?id=56c70364854eb4a459d24ba462eacd245a42",
+    "logo": "http://alixbd.com/assets/images/asiantv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Asian TV (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=7a1589122d6f33d231978c3aa9bcd2d01dd8 https://livetv.shamon-cable.net/proxy/proxy.php?id=f69e1cd8c73f159de79f669cabc699144755",
+    "logo": "http://alixbd.com/assets/images/asiantv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Bangla TV (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=5635971d3e320a624010e4d6113842d417a3 https://livetv.shamon-cable.net/proxy/proxy.php?id=b641140b93b2dfcb21a32d8521e0f621d384",
+    "logo": "https://alixbd.com/assets/images/banglatv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Bangla TV (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=fd1dc1f6ae001e3f2ea0cd40a819454a0cc5 https://livetv.shamon-cable.net/proxy/proxy.php?id=1a4211cee8883c1043ec46839ce24ff8c86b",
+    "logo": "https://alixbd.com/assets/images/banglatv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Bijoy TV (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=29d493e7c8fb3263b3cdc455eda42c31ae78 https://livetv.shamon-cable.net/proxy/proxy.php?id=b64678dee83e079c7d2e7425601571aeb5dc",
+    "logo": "http://alixbd.com/assets/images/bijoytv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Bijoy TV (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=520a34ce1711f028734b88461bee2b4e82bb https://livetv.shamon-cable.net/proxy/proxy.php?id=de73ab13f157376bb93573e90d2b7a327b88",
+    "logo": "http://alixbd.com/assets/images/bijoytv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Boishakhi TV",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=565e2109e512fc993088f90975c7b1d8d40a https://livetv.shamon-cable.net/proxy/proxy.php?id=5e3e6df1816480859147fd79c161689d4b5d https://livetv.shamon-cable.net/proxy/proxy.php?id=91c849755df0e296f52aaf46fee9ebb58c5f https://livetv.shamon-cable.net/proxy/proxy.php?id=be854f75a7e862ff9e34add43262f73e9c69 https://livetv.shamon-cable.net/proxy/proxy.php?id=4f47a73d39f562323c25effd52f0de0cbf34",
+    "logo": "http://alixbd.com/assets/images/boishakhi.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "BTV CTG",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=f228fb5b40db368e265297e945098bd9eb64 https://livetv.shamon-cable.net/proxy/proxy.php?id=0a1a093b4ea91deef9343fdc729ac6927f13 https://livetv.shamon-cable.net/proxy/proxy.php?id=94108dc447288170a45f608c360dc8d63cb6 https://livetv.shamon-cable.net/proxy/proxy.php?id=1edd6cee1edf7f2e0c3a85e65ce93a4b8a17 https://livetv.shamon-cable.net/proxy/proxy.php?id=55cd63fe90d6f0641c6ed9ccd67f44164cb8",
+    "logo": "http://alixbd.com/assets/images/btvctg.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Channel I HD (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=62837c2bf0abedb89530af27c7a7c0cfba75",
+    "logo": "http://alixbd.com/assets/images/channeli.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Channel I HD (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=1ad2796769d13b2d85d725d1bde7b3b9d067",
+    "logo": "http://alixbd.com/assets/images/channeli.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Channel S HD",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6479fafef8404f25193d73996b5a767de4b5 https://livetv.shamon-cable.net/proxy/proxy.php?id=b70ab1e4608490f5f7a7a0df4843078632e4 https://livetv.shamon-cable.net/proxy/proxy.php?id=f01caaac63ba78bafe1614183f28469249b6 https://livetv.shamon-cable.net/proxy/proxy.php?id=30d0e0ce77a2285d3370deeccf533bd476f1",
+    "logo": "http://alixbd.com/assets/images/channels.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "DBC",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=d87f1bd989db963cf0ca0def942cc5517de4 https://livetv.shamon-cable.net/proxy/proxy.php?id=61f1aebb61944a288d2c8e8ea1a3f12d55dd https://livetv.shamon-cable.net/proxy/proxy.php?id=ad867367d1166415680eac8e7b410d808300 https://livetv.shamon-cable.net/proxy/proxy.php?id=746999f865747b9f5274709c6ecff257caa0",
+    "logo": "http://alixbd.com/assets/images/dbcnews.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Desh TV (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=760d3db30a20742defd199bfaf6cecc0df06 https://livetv.shamon-cable.net/proxy/proxy.php?id=507d88b1a58789426822c193affad8c206d5",
+    "logo": "http://alixbd.com/assets/images/deshtv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Desh TV (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=1d0768304704f48b6f9cafd9e7672600b6dd https://livetv.shamon-cable.net/proxy/proxy.php?id=85982f1e1a78f8cb0675841c06d5be64c689",
+    "logo": "http://alixbd.com/assets/images/deshtv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Ekattor HD (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=d40259d683279759403fb8055da347f3f623",
+    "logo": "http://alixbd.com/assets/images/71.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Ekattor HD (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=8778d6707643f584cbc9415eef4547f736a7",
+    "logo": "http://alixbd.com/assets/images/71.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Ekhon TV",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=2109b41aa5c3fd722b901c928e90a8896d9c https://livetv.shamon-cable.net/proxy/proxy.php?id=26edc9f78305922650f984303383989f212a https://livetv.shamon-cable.net/proxy/proxy.php?id=e93737d50acc50949f3344b372726cf923f3 https://livetv.shamon-cable.net/proxy/proxy.php?id=9e94e88d9adf1277531e64f65f861201f9b9 https://livetv.shamon-cable.net/proxy/proxy.php?id=6bb10bc84045844a64e02e28b97a80c287e4",
+    "logo": "http://alixbd.com/assets/images/ekhon.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Global TV HD (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=4a68ca7524941bc306c7e9b9029b45127cd1",
+    "logo": "http://alixbd.com/assets/images/globaltv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Global TV HD (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=b5e3dbf239806d479bfbce8afc29e92ad008",
+    "logo": "http://alixbd.com/assets/images/globaltv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Gseries Drama",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ea05db509e83704b9181a5ad613b7deb48f3 https://livetv.shamon-cable.net/proxy/proxy.php?id=1bd71c8daf6548781c711ac2a270e900c636 https://livetv.shamon-cable.net/proxy/proxy.php?id=13ac4bba842717e49051b2cab868734c3c24 https://livetv.shamon-cable.net/proxy/proxy.php?id=763cf29bdcf17686e969edc0512d19910a3e",
+    "logo": "http://alixbd.com/assets/images/gseriesdrama.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Gtv",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=aaddf487011b88c6b8f9d222e10a51b4b9db https://livetv.shamon-cable.net/proxy/proxy.php?id=0f07054e62efa644b14f861323d2ffb6735d https://livetv.shamon-cable.net/proxy/proxy.php?id=a127aba498fa87eda599cb0eafe5f89fb85c https://livetv.shamon-cable.net/proxy/proxy.php?id=c59739d8e9146bdae07bb3f358f3099ab094",
+    "logo": "http://alixbd.com/assets/images/gtv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Independent TV",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=62b3bcc0a233cc74935051ada1ac70ba859e https://livetv.shamon-cable.net/proxy/proxy.php?id=93e07b09363142f901f59c8c8501f6c4f53b https://livetv.shamon-cable.net/proxy/proxy.php?id=10ff62acd0d700c19c6ef6eef0ca3a3f17e1 https://livetv.shamon-cable.net/proxy/proxy.php?id=d41e4c858cdeb458dbc1e099b40649cb49ce https://livetv.shamon-cable.net/proxy/proxy.php?id=c556edde395ae6f5f126f08880704b4f3136",
+    "logo": "http://alixbd.com/assets/images/Independenttv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Jamuna TV (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=0dce464cc9a06c87bdf11dba0eb3b599b097 https://livetv.shamon-cable.net/proxy/proxy.php?id=6487b5eb19784c5bdada0fa20e957f4257a2",
+    "logo": "http://alixbd.com/assets/images/jamunatv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Jamuna TV (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=a9ac950506695d5911928db81563a81838a1 https://livetv.shamon-cable.net/proxy/proxy.php?id=b4c9ba289476a7ddbee281243fa6b3904333",
+    "logo": "http://alixbd.com/assets/images/jamunatv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Maasranga TV",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=f2cdc78b7247d197a05dd4721402f4eeb6b2 https://livetv.shamon-cable.net/proxy/proxy.php?id=a2c89118b7735049b7b3d303e03d71e4daed https://livetv.shamon-cable.net/proxy/proxy.php?id=af6eb35027a2517acc52bfdc9e0c1ce16657 https://livetv.shamon-cable.net/proxy/proxy.php?id=c9a4e8fbc2445dad2109cbe3038e5adeddac https://livetv.shamon-cable.net/proxy/proxy.php?id=c92928be244662ca92a87f0c5b9437463b44",
+    "logo": "https://alixbd.com/assets/images/maasranga.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Mohona TV (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=b74614c236a915bc2b5d95b7950754dab88a https://livetv.shamon-cable.net/proxy/proxy.php?id=6fa4b63828ea70125384ed335a8bcb51813b",
+    "logo": "https://alixbd.com/assets/images/mohonatv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Mohona TV (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=679c8efa55781296e4c3057e08e6d3b8507e https://livetv.shamon-cable.net/proxy/proxy.php?id=2b50dd65f6eb9e5c1e7982ecc8b9e907acbd",
+    "logo": "https://alixbd.com/assets/images/mohonatv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Movie Bangla",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=9abd021386cadf38a8ac7f56ad2a53dceb4c https://livetv.shamon-cable.net/proxy/proxy.php?id=c942687f16b332a46051e54d52175571704d https://livetv.shamon-cable.net/proxy/proxy.php?id=49e861786cfe4ee49631b51af12f82df6161 https://livetv.shamon-cable.net/proxy/proxy.php?id=3171ef872751f2ef9a5dd844bd73ccaa498e https://livetv.shamon-cable.net/proxy/proxy.php?id=4640de6e75576a6770735e07d90910a8c51c",
+    "logo": "http://alixbd.com/assets/images/moviebanglatv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "MY TV",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=585b987f882bfff302a5fe8ad7ec994b8ae5 https://livetv.shamon-cable.net/proxy/proxy.php?id=6172e989a7360e05e25cf1bb686e5721f3d7 https://livetv.shamon-cable.net/proxy/proxy.php?id=97fb008b8009ad6d39887f2a448133dda6e3 https://livetv.shamon-cable.net/proxy/proxy.php?id=3011806e988d2eee653ab587fc0a8c04c0f8 https://livetv.shamon-cable.net/proxy/proxy.php?id=2eee5fd3428a0eae778448423d480dd26ca2",
+    "logo": "https://alixbd.com/assets/images/mytv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "News 24 HD",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=e3ee6e4a548d505c1ea47df75abf9801d792 https://livetv.shamon-cable.net/proxy/proxy.php?id=a42e7ff83bb1253290a75b80ae4fa91df282 https://livetv.shamon-cable.net/proxy/proxy.php?id=69f6d59c621380dd30c6fbd5b253d786ff06 https://livetv.shamon-cable.net/proxy/proxy.php?id=192c47535dfd067f0d7a1e31993a49aa255c",
+    "logo": "https://alixbd.com/assets/images/news24.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Nexus TV",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=9ad82ce851e645a5f67eedc4a4a1e3ea199a https://livetv.shamon-cable.net/proxy/proxy.php?id=7f245db435d5368d432d9c282510d29d519a https://livetv.shamon-cable.net/proxy/proxy.php?id=2d4b9e3beb366ab4c16c1e679a151e70b729 https://livetv.shamon-cable.net/proxy/proxy.php?id=cdd988c702b5f7eaa269b3540ef402a872f1 https://livetv.shamon-cable.net/proxy/proxy.php?id=2866cc42ab25a6902a1008187d1d4d360b63",
+    "logo": "http://alixbd.com/assets/images/nexustv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "NTV HD (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=3bb7b1225f3aa7d7a5b5648672c4aee593d4",
+    "logo": "http://alixbd.com/assets/images/ntv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "NTV HD (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=7a39557f3de1edf5961bf3fdefa831cb2cfc",
+    "logo": "http://alixbd.com/assets/images/ntv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Rajdhani TV",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=a86dc8f085f1d54199db89b6f77fa02248da https://livetv.shamon-cable.net/proxy/proxy.php?id=3dd1b6e3c9846adbd56c4934bbd5f9e8c125 https://livetv.shamon-cable.net/proxy/proxy.php?id=4de96691ff2acdff6cd7ab0baa550c0f1238 https://livetv.shamon-cable.net/proxy/proxy.php?id=9da43c3e72fb94d2048f78c62d800b15332d https://livetv.shamon-cable.net/proxy/proxy.php?id=4c3806577ccda07fc08d2bde17d2c681a1b8",
+    "logo": "https://alixbd.com/assets/images/rajdhani.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "RTV (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=3249061ae2a29b94c6e52ae5559468ebce21 https://livetv.shamon-cable.net/proxy/proxy.php?id=7b954329224848b8c4348db37c8fc875e9b5 https://livetv.shamon-cable.net/proxy/proxy.php?id=32a2f18a783a0070b51e65292f401e1eb6f0 https://livetv.shamon-cable.net/proxy/proxy.php?id=1b36a7e38a31bc811c526e8a0d44807d0444",
+    "logo": "https://alixbd.com/assets/images/rtv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "RTV (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=840c87301c1c2790cf95284a3ad1b858210d",
+    "logo": "https://alixbd.com/assets/images/rtv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "SATV",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=c4d294a8a3b7ad48be859259087120ec0549 https://livetv.shamon-cable.net/proxy/proxy.php?id=f56ab420dad3146e7c5ea1351d8366ba1ac6 https://livetv.shamon-cable.net/proxy/proxy.php?id=3327eee77593266056a2751f55c4ddc90270 https://livetv.shamon-cable.net/proxy/proxy.php?id=52e06b8a6256659a28129258a1f57fef2db4",
+    "logo": "http://alixbd.com/assets/images/satv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Somoy TV",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=df45261d86cb2a5cc1ba87194b0d9a99abde https://livetv.shamon-cable.net/proxy/proxy.php?id=549eb94b793294c15bb9370ae03059f84219 https://livetv.shamon-cable.net/proxy/proxy.php?id=0bd34d0999a637f0d2103f2f2c72e24487ca https://livetv.shamon-cable.net/proxy/proxy.php?id=3e98e91d84f56a8bf79c72f8c82f088d3bc2 https://livetv.shamon-cable.net/proxy/proxy.php?id=3516a951267264f9800b0a1186b7580fe682",
+    "logo": "http://alixbd.com/assets/images/somoy.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "SRK TV",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=b5d2fbd6c4591214a12533d41c78021a1799 https://livetv.shamon-cable.net/proxy/proxy.php?id=a76b8304536025eb0f99b8ae2faa7b47e96e https://livetv.shamon-cable.net/proxy/proxy.php?id=3af467cf8c5cf4888e85bed1c94a7708a271 https://livetv.shamon-cable.net/proxy/proxy.php?id=7c52054e5dacaa42889c3812681bfdfbcd1c https://livetv.shamon-cable.net/proxy/proxy.php?id=e49ebc953aa39a481d4d1d22b3932450f102",
+    "logo": "https://alixbd.com/assets/images/srktv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Toffee TV",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=a6425a22e1bf1066129a6ccde694c4417856 https://livetv.shamon-cable.net/proxy/proxy.php?id=bb093f17ba930a0505dc7e862567437bac1b https://livetv.shamon-cable.net/proxy/proxy.php?id=d4d2aef7addea1adff86f30ea35da948cd2d https://livetv.shamon-cable.net/proxy/proxy.php?id=6cd9fcef9f10912e568a905870ce31412885 https://livetv.shamon-cable.net/proxy/proxy.php?id=bdfd18f04d2963071eb8eced32195d03abf9",
+    "logo": "https://alixbd.com/assets/images/toffeetv_1788806109.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Animal Planet HD (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=14029e469b320a448c62f7f3f4512acd2fd3",
+    "logo": "https://alixbd.com/assets/images/animalplanethd_1788777498.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Animal Planet HD (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=044d7afdfbe509b7257da3b839980d9dd4a6",
+    "logo": "https://alixbd.com/assets/images/animalplanethd_1788777498.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Discovery HD (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=cfad152cf7ce0941cce1adbffbe43567f3a3",
+    "logo": "http://alixbd.com/assets/images/Discovery.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Discovery HD (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=4bca92cead820f81e9b47e20a3c366328997",
+    "logo": "http://alixbd.com/assets/images/Discovery.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Discovery Science",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=bbf74360538975e0c3070a0d713d88914476 https://livetv.shamon-cable.net/proxy/proxy.php?id=878914da73e214faa684a42bd4119981e793 https://livetv.shamon-cable.net/proxy/proxy.php?id=d977e1f53c0bb9da8dc76815543bf7610f2c https://livetv.shamon-cable.net/proxy/proxy.php?id=7ab4b64f347aed75d4a0107c55b2a9daaad6 https://livetv.shamon-cable.net/proxy/proxy.php?id=da2be2056823d64781653f9475c7464a2456",
+    "logo": "http://alixbd.com/assets/images/discoveryscience.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Discovery Turbo",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=3ed83d9ac44d7f1fb5618d3d3903cad0b83c https://livetv.shamon-cable.net/proxy/proxy.php?id=5c1ae0ec915b5b32fb2065ddfe306c485b12 https://livetv.shamon-cable.net/proxy/proxy.php?id=8e3a6ef5a82568d4f29a13629376da218a24 https://livetv.shamon-cable.net/proxy/proxy.php?id=7c317ea846073d91939c3c459a9895137441 https://livetv.shamon-cable.net/proxy/proxy.php?id=6785b1c1bbc00b4e6b27b0800dad11e7b781",
+    "logo": "http://alixbd.com/assets/images/discoveryturbo.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Investigation Discovery HD",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=d04356025c21137933eab34d054217d5daff https://livetv.shamon-cable.net/proxy/proxy.php?id=c2b83b42c6b31fb66992afec57cd7e231edf https://livetv.shamon-cable.net/proxy/proxy.php?id=a35058cb92a777c23f42c9a89ec4885ea60b https://livetv.shamon-cable.net/proxy/proxy.php?id=3c5da64389f09c5e6bd65bb553f0f8109eec https://livetv.shamon-cable.net/proxy/proxy.php?id=767fa14b4662a6ad59553a13f4317558b5d8",
+    "logo": "http://alixbd.com/assets/images/investigationdiscovery.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Sony BBC Earth HD",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=c08d7da0b795b7f5a10c2375a298fa8aeca6 https://livetv.shamon-cable.net/proxy/proxy.php?id=4d73fc4ae94eea772a46e36dc64b0126af0a https://livetv.shamon-cable.net/proxy/proxy.php?id=2c16e9cbb9c2d37b6647423b57e7b1af0967 https://livetv.shamon-cable.net/proxy/proxy.php?id=316f137a16817a3911c2ae6a44287d239625 https://livetv.shamon-cable.net/proxy/proxy.php?id=8b962cbe5df8b1eee01e20b075d3d77e9dc3",
+    "logo": "http://alixbd.com/assets/images/sonybbcearth.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "USA TV",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=e826c9bf0474d062cc64c53f6ed263121911 https://livetv.shamon-cable.net/proxy/proxy.php?id=01045292a2dd99bddece3754c691ea3a91e1 https://livetv.shamon-cable.net/proxy/proxy.php?id=1ba4a9aaf66af7a177de817980bfb9d7fc92 https://livetv.shamon-cable.net/proxy/proxy.php?id=fce5684f4cb8b98fbcd18a778da45fe5d2c1 https://livetv.shamon-cable.net/proxy/proxy.php?id=dd3f1124683137446e19285b92d6bd302906",
+    "logo": "https://alixbd.com/assets/images/usatv_1788778264.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Zee Cafe HD",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=2c0e00b1949dedccdcf5fb61613c184af5a0 https://livetv.shamon-cable.net/proxy/proxy.php?id=1037d72c40a9bc80431649b53525740450e5 https://livetv.shamon-cable.net/proxy/proxy.php?id=5a7b0d69670c50949c37ee5d74b8457d9349 https://livetv.shamon-cable.net/proxy/proxy.php?id=6a13f65e78e7f714947192666c3e9e955fc3",
+    "logo": "https://alixbd.com/assets/images/zeecafehd_1788808135.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Colors Bangla",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ab6c1c652209605fcf984d2a7b159ae097cc https://livetv.shamon-cable.net/proxy/proxy.php?id=21d06d9187cb7f080bd115f5e52859749ad8 https://livetv.shamon-cable.net/proxy/proxy.php?id=e43ad0923eb927503de3ca4f42acf4f6fea8 https://livetv.shamon-cable.net/proxy/proxy.php?id=63c718e89faf172b7223e7282806e9bc5586 https://livetv.shamon-cable.net/proxy/proxy.php?id=ddb26e896d64998c0bf8b30de0acb306b2f8",
+    "logo": "https://alixbd.com/assets/images/Colors%20Bangla.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Colors Bangla Cinema",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=66e205529dd77261f8f44ed2c57b44ff147c https://livetv.shamon-cable.net/proxy/proxy.php?id=af3ca9f15c8c4d68d47882b15d6ade554866 https://livetv.shamon-cable.net/proxy/proxy.php?id=dc6898f05c736168351ea0616a6bb9e7e24d https://livetv.shamon-cable.net/proxy/proxy.php?id=bd8f56a22311cef240cf96cc2daff8a30269 https://livetv.shamon-cable.net/proxy/proxy.php?id=2763ba6008a7cad71e77aaa26c23da8df673",
+    "logo": "https://alixbd.com/assets/images/colorsbanglacinema.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Colors HD",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=722c8d814591a5bb3a760d68ecbc02f6bb66 https://livetv.shamon-cable.net/proxy/proxy.php?id=01fb20a68de93a6b9614036097fe9a7539b6 https://livetv.shamon-cable.net/proxy/proxy.php?id=211f697bbb0a94e833695cc84e942a5f7a28 https://livetv.shamon-cable.net/proxy/proxy.php?id=6af06d2efc17c9b5f807e44a97608251f67a https://livetv.shamon-cable.net/proxy/proxy.php?id=fc5e95a22d54e6f8420fe4df3a53dc76fa9c",
+    "logo": "https://alixbd.com/assets/images/colors-hd.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Enterr 10 Bangla",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=661a93fdb0040aaa3891324cdf93a203c08d https://livetv.shamon-cable.net/proxy/proxy.php?id=213b329f7d830ec1d108ce705d103433f122 https://livetv.shamon-cable.net/proxy/proxy.php?id=adf97b8b28a4252aa25a6247c63fbe484ec9 https://livetv.shamon-cable.net/proxy/proxy.php?id=c68beb007d1ffd000df505175f78b9a2f8db",
+    "logo": "https://alixbd.com/assets/images/enterr10bangla_1788780641.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "kolkata TV",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=9a45cf9657fa3f3012c6340f66102615ba9d https://livetv.shamon-cable.net/proxy/proxy.php?id=65a3b34262c6126fbba7081a3eb161a947ef https://livetv.shamon-cable.net/proxy/proxy.php?id=8c344088ea3717903748a23649eab651149f https://livetv.shamon-cable.net/proxy/proxy.php?id=2873f415f63cdbe64a790f58ca52c1753860 https://livetv.shamon-cable.net/proxy/proxy.php?id=5a4d58ef66566e7e6bf564d63267a967b785",
+    "logo": "https://alixbd.com/assets/images/kolkatatv_1788784627.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Sony Aath (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6c2fbde36170b7ec6ceaf38253f2cbf6e99e https://livetv.shamon-cable.net/proxy/proxy.php?id=cb8d749bbb24cb60e3407592fa99eac620eb https://livetv.shamon-cable.net/proxy/proxy.php?id=1e97be95983311f048026ffab97ddb319743 https://livetv.shamon-cable.net/proxy/proxy.php?id=01469fab1840b49cbb2039f0a7c52dbc016b",
+    "logo": "https://alixbd.com/assets/images/sonyaath.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Sony Aath (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=c2509f491ee2a31be61dd8a32a27facbe143",
+    "logo": "https://alixbd.com/assets/images/sonyaath.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Star Jalsha",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=f5a4e0e1fa8d5e4bb0e51ff23b9cdc78c605 https://livetv.shamon-cable.net/proxy/proxy.php?id=8733f1406385fb7a84cce19b972b0ea70a99 https://livetv.shamon-cable.net/proxy/proxy.php?id=8e4ee46a86f4f32eb7ae26f6135a4447a10a https://livetv.shamon-cable.net/proxy/proxy.php?id=503f6333d6b5d0cf121c5fbc37414fa0d3eb https://livetv.shamon-cable.net/proxy/proxy.php?id=e6d1c8a91d6ed859becf3f24202071ae8f81",
+    "logo": "https://alixbd.com/assets/images/starjalsha.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Star Plus HD",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=fe3f3856943df893804481b206c14021fac9 https://livetv.shamon-cable.net/proxy/proxy.php?id=bd14499e50284ded93abd83fcfefeb1af278 https://livetv.shamon-cable.net/proxy/proxy.php?id=944cf5df27f2db2f5d563b4ec4256f2e34d1 https://livetv.shamon-cable.net/proxy/proxy.php?id=3f897787747b5c566312c661dd2db79682b5",
+    "logo": "https://alixbd.com/assets/images/starplus.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Zee Anmol",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=16e9599b94f3accb1f230ad56c7fec016de3 https://livetv.shamon-cable.net/proxy/proxy.php?id=d4627f6fab79b51d641369afea470b410f9e https://livetv.shamon-cable.net/proxy/proxy.php?id=e13d74dec8b921341b9d6f896a9745d72540 https://livetv.shamon-cable.net/proxy/proxy.php?id=6aebc2e3bd30f02ebbb2969294a7d69ad032 https://livetv.shamon-cable.net/proxy/proxy.php?id=1f62c9f11c5dafbd50a8961ac8fb813a7436",
+    "logo": "https://alixbd.com/assets/images/zeeanmol.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "ZEE Bangla (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=231685b206a23acb55126bd11266c4be0303 https://livetv.shamon-cable.net/proxy/proxy.php?id=2ef30bf92f0754a38e105d794e779fd23b90 https://livetv.shamon-cable.net/proxy/proxy.php?id=08cbe0a1754e946758d03be3461c8bb9207e https://livetv.shamon-cable.net/proxy/proxy.php?id=735ff3ff45fca82654c298e742a870f3538e https://livetv.shamon-cable.net/proxy/proxy.php?id=55eac779f41704b1cabc52202fca955b700b",
+    "logo": "https://alixbd.com/assets/images/Zee%20Bangla.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "ZEE Bangla (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=77f73c47e7c7a2d9381e8bdf6de609647978 https://livetv.shamon-cable.net/proxy/proxy.php?id=78445bd0a7a056dfc317a363412769c9cee8",
+    "logo": "https://alixbd.com/assets/images/Zee%20Bangla.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Zee Bangla Sonar",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ccb5e3fb065535d1f19cf24cc18b8d1c9cdf https://livetv.shamon-cable.net/proxy/proxy.php?id=6d7e51f2223a03fd82a900f21e26577f3312 https://livetv.shamon-cable.net/proxy/proxy.php?id=31fc8cc530e7ca2587f080cd55b7379f76b2 https://livetv.shamon-cable.net/proxy/proxy.php?id=da713f926542a5a54f8d8de778aca0b77224",
+    "logo": "http://alixbd.com/assets/images/zbanglasonar.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Zee TV HD",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=88fe735161a6590654046ef1903de0d514ed https://livetv.shamon-cable.net/proxy/proxy.php?id=a2264abf670ffb847f1b46b860dce52ca68d https://livetv.shamon-cable.net/proxy/proxy.php?id=71f8022abc86a364afee8831d6ee583f478f https://livetv.shamon-cable.net/proxy/proxy.php?id=5eb693bb9ec3317fa37c211c022809b7d3ed https://livetv.shamon-cable.net/proxy/proxy.php?id=db3c6b9c7abaff2e9a8292f4bdd11eb371a6",
+    "logo": "http://alixbd.com/assets/images/ztv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "&TV HD (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6dba7f56475e59062dc207c16b8e3a2aec96 https://livetv.shamon-cable.net/proxy/proxy.php?id=2039864d39da5523bef51cb7355d5d070baf https://livetv.shamon-cable.net/proxy/proxy.php?id=8035bfc48c62ca7dfab3e9de240bdefda28b https://livetv.shamon-cable.net/proxy/proxy.php?id=9c2b77ee3e9b541ecbb64a5d7ae299668996",
+    "logo": "http://alixbd.com/assets/images/andtv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "&TV HD (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=2ac8e287a28990c734bb2c4eb1711dec56b4",
+    "logo": "http://alixbd.com/assets/images/andtv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Islamic TV",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=bca5dfaaa1f0d051d32cf79b7681bf0de3dc https://livetv.shamon-cable.net/proxy/proxy.php?id=cfb736ca0f375f91f3746a4adade45337390 https://livetv.shamon-cable.net/proxy/proxy.php?id=9cb9894ee660a4d77a139816124c4787042e https://livetv.shamon-cable.net/proxy/proxy.php?id=acfc3216a04bdbef7e49c5bc19732c91aff0 https://livetv.shamon-cable.net/proxy/proxy.php?id=f3dcbbae2e4542525bbfabf5470b82767ee0",
+    "logo": "https://alixbd.com/assets/images/islamictv.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Madani TV",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=bc969951b3867099697a2f129314956d8239 https://livetv.shamon-cable.net/proxy/proxy.php?id=9f8c3326db1a3b4a48a330659d77ebc2ea08 https://livetv.shamon-cable.net/proxy/proxy.php?id=22bf805ecd2ce6c07b72e2c86acc990c92c5 https://livetv.shamon-cable.net/proxy/proxy.php?id=bd262862180d479139f7308329d287b095fa https://livetv.shamon-cable.net/proxy/proxy.php?id=af10ce9d1eac9f1af8e39c81d74d971b3b19",
+    "logo": "https://s3.aynaott.com/storage/813fca9bc7df9a4810efe2eb87c57039",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Saudi Quran",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=010f18c1e21c09a689afe8a7db045310cf99 https://livetv.shamon-cable.net/proxy/proxy.php?id=5014537f2d023ad30642e9c2e6f5a685139d https://livetv.shamon-cable.net/proxy/proxy.php?id=c43e1efaecdc7786bed5a5494c60990d2282 https://livetv.shamon-cable.net/proxy/proxy.php?id=0f56e7774cff11ba8b659bd60856a297d4ff https://livetv.shamon-cable.net/proxy/proxy.php?id=c9f89cd2f54a46cd1b292e08fe9cf9fd34ea",
+    "logo": "https://alixbd.com/assets/images/saudiquran_1788790019.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Saudi Sunnah",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=c3cc6a6b96b44b8994d185a7d1a25610e8a9 https://livetv.shamon-cable.net/proxy/proxy.php?id=8d72637f4074492ab51e576ca7f51b6192c7 https://livetv.shamon-cable.net/proxy/proxy.php?id=8aaa07a36fb0b3d08567cbb223c8cfc6f026 https://livetv.shamon-cable.net/proxy/proxy.php?id=989498da67934f7a2150fd1b2a6a33d12cc1 https://livetv.shamon-cable.net/proxy/proxy.php?id=2b03020d536681d6a46e0c89ff88e8e04e97",
+    "logo": "https://alixbd.com/assets/images/saudisunnah_1788790163.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Cartoon Network",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=97ff2b8d452353dbe68b6cf136043cc4bd50 https://livetv.shamon-cable.net/proxy/proxy.php?id=cc89f24d6a51e0d10a0f1a9c424fdafeb670 https://livetv.shamon-cable.net/proxy/proxy.php?id=c5ea334cee78edcf2bab2a920ea1ea9cb1cb https://livetv.shamon-cable.net/proxy/proxy.php?id=bfafe7e1fbfa3de8962679be1ad7e89c76ab https://livetv.shamon-cable.net/proxy/proxy.php?id=e2d60d8a2d4a82169dafbb14f17ce59a2195",
+    "logo": "https://alixbd.com/assets/images/cartoonnetworkurdu.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Cartoon Network HD +",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=fc1e5782d696a57941e3d396c1a1b6c16a73 https://livetv.shamon-cable.net/proxy/proxy.php?id=7697b5e91a0cbaafc99703ec1fc7d72ee373 https://livetv.shamon-cable.net/proxy/proxy.php?id=9a9307a1fb347fce568884acbb530b99e392 https://livetv.shamon-cable.net/proxy/proxy.php?id=ee3c883f9ba36714ed5fc17520143bd288b0 https://livetv.shamon-cable.net/proxy/proxy.php?id=5dd725e4dcc45496f46a4ab3e4b67bf50597",
+    "logo": "https://alixbd.com/assets/images/cartoonnetworkhdplus.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Discovery Kids",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=58ef688d1bd892b72b449dfe48f9daa6c85d https://livetv.shamon-cable.net/proxy/proxy.php?id=1baf209489f80812b9210494d188b2e865f2 https://livetv.shamon-cable.net/proxy/proxy.php?id=9544601b2a6aa625e4444e95eb72f914bfd0 https://livetv.shamon-cable.net/proxy/proxy.php?id=f4132d72a3a5bf42143118ffd2c30ab93e9d https://livetv.shamon-cable.net/proxy/proxy.php?id=0f9d5d56c4c787b24013dee6a3812e0173cc",
+    "logo": "https://alixbd.com/assets/images/discoverykids.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Duronto",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=d9968b3661deca49d29ccea8e38a42a4f3b4 https://livetv.shamon-cable.net/proxy/proxy.php?id=c038faeb92a02a25790a1c72b20388a75c30 https://livetv.shamon-cable.net/proxy/proxy.php?id=c86d0894994f683c4285875ae4657426c18f https://livetv.shamon-cable.net/proxy/proxy.php?id=4504986b033cd871877fdb16444547f95ba8 https://livetv.shamon-cable.net/proxy/proxy.php?id=77e1879192dc76108b3392c6bbc733b5881e",
+    "logo": "https://alixbd.com/assets/images/duronto_1789395652.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Moonbug KidsMoonbug Kids",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=66ea83123c4cbc2d1486d93d6b9d32392e96 https://livetv.shamon-cable.net/proxy/proxy.php?id=90fca986c918d5834068284e6a868d3559a0 https://livetv.shamon-cable.net/proxy/proxy.php?id=a6e03fcc3e4909448479dfa270230858ca35 https://livetv.shamon-cable.net/proxy/proxy.php?id=aceb0362a71b879314e7d875732c4ceb2d7c",
+    "logo": "https://alixbd.com/assets/images/moonbugkidsmoonbugkids_1788790261.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "POGO",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=42e7b2b8381fd09bbb23e9c584f7d1883549 https://livetv.shamon-cable.net/proxy/proxy.php?id=5cabeb1e6b4bac2a8843b1647d9d9f0886d1 https://livetv.shamon-cable.net/proxy/proxy.php?id=48a9b935b562dbdda5e5dfe14df28ee189a7 https://livetv.shamon-cable.net/proxy/proxy.php?id=a008097a1ed9af528077ddcb72ba242ee99f https://livetv.shamon-cable.net/proxy/proxy.php?id=718934663d9daa6764d8e29b29da85e1646e",
+    "logo": "https://alixbd.com/assets/images/pogo.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Sony YaY",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ca8ca5ad14ff021cf372fecb102b90247c8b https://livetv.shamon-cable.net/proxy/proxy.php?id=89db5ccf6926b2dda87b289bb911985476ae https://livetv.shamon-cable.net/proxy/proxy.php?id=2e81b87bc768979977c1ea19882d0d99ab6c https://livetv.shamon-cable.net/proxy/proxy.php?id=eb3e53fd723c229a6cbe255db51ab29ea647 https://livetv.shamon-cable.net/proxy/proxy.php?id=4573010576bc91c58978fe1ffdb99ad504bb",
+    "logo": "https://alixbd.com/assets/images/sonyyay.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "YTV",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=02f87642f3aef8e7d88eaa73228e44bd65e7 https://livetv.shamon-cable.net/proxy/proxy.php?id=7f62cdce1a235c3ff6114f8b1ab8ed41e248 https://livetv.shamon-cable.net/proxy/proxy.php?id=b8df6c8774f89f75c9580704de1778a372a5 https://livetv.shamon-cable.net/proxy/proxy.php?id=cd0adb991f6f0d3a0f4e77370bb8f2133b26 https://livetv.shamon-cable.net/proxy/proxy.php?id=29807ae9855ecc3a92252a045d958c316ad7",
+    "logo": "https://alixbd.com/assets/images/ytv_1788792445.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "3ABN Kids",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=93a85060d8fb0a868dd464b90692b97a6c55 https://livetv.shamon-cable.net/proxy/proxy.php?id=6496891fe55f7230d9bdfe785e0445cd23d4 https://livetv.shamon-cable.net/proxy/proxy.php?id=91261ffbaa2d07a4b6ac3c986fbb1a683df6 https://livetv.shamon-cable.net/proxy/proxy.php?id=f18191cbb1eecc456e275f03256c90a1e11b https://livetv.shamon-cable.net/proxy/proxy.php?id=eb7bceba48d115191e4587f2d58a7ebac624",
+    "logo": "https://alixbd.com/assets/images/3abnkids_1788792472.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "B4U Movies APAC",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=2d07106c88ccebf9953620ddadee587c49ac https://livetv.shamon-cable.net/proxy/proxy.php?id=22951ac23108996289724c2acf7cda31edd8 https://livetv.shamon-cable.net/proxy/proxy.php?id=270db36be2244ccb1250e78b69d0ba08efdc https://livetv.shamon-cable.net/proxy/proxy.php?id=9ca34f08db967d29fdebdf185212d9883f28 https://livetv.shamon-cable.net/proxy/proxy.php?id=f94db286432d07b1c80ca6bc1314b76f2ec7",
+    "logo": "https://alixbd.com/assets/images/b4umoviesapac_1788784073.webp",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Jalsha Movies",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ecbc45c573ee94a7da44e813b6006cf14904 https://livetv.shamon-cable.net/proxy/proxy.php?id=f2efdbd33d946dd4b288410f6fe084b8f019 https://livetv.shamon-cable.net/proxy/proxy.php?id=7fc03f52e39ab16e6493acb4ba10c215f443 https://livetv.shamon-cable.net/proxy/proxy.php?id=0daec0b85afc15a3bf3eb2bf66354a97bbef https://livetv.shamon-cable.net/proxy/proxy.php?id=fdcc44ec3ede2bd383cd7f088617bb87e735",
+    "logo": "https://alixbd.com/assets/images/starjalshamovies.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Sony Entertainment (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=af9c722a3f6b6d37a9b38e82ba774d9830e1",
+    "logo": "https://alixbd.com/assets/images/sonyentertainmenthd.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Sony Entertainment (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=3167b276ff8c18a19ca15e903c0233dc698d",
+    "logo": "https://alixbd.com/assets/images/sonyentertainmenthd.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Sony Max 2 HD",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=c7006b56aa4f5f6a9a3308242da0bb3c4d9f https://livetv.shamon-cable.net/proxy/proxy.php?id=d0351b0f122ee1408294770e7e55e7ddc26f https://livetv.shamon-cable.net/proxy/proxy.php?id=69111b18b3755e3d95c22ae1f86be8165596 https://livetv.shamon-cable.net/proxy/proxy.php?id=4be6bd29f1b7b52c594fd8add212b82afe98",
+    "logo": "https://alixbd.com/assets/images/sonymax2.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Sony Max HD (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=36caeea3f4abbaf47f64ae4098d2d980aa4c",
+    "logo": "https://alixbd.com/assets/images/Sony%20Max%20HD.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Sony Max HD (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=125db3e3d0515cfd22a9b278219435c3a021",
+    "logo": "https://alixbd.com/assets/images/Sony%20Max%20HD.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Sony Pix HD",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=30498517053f91f3e7a1dc0fc9553a651ae7 https://livetv.shamon-cable.net/proxy/proxy.php?id=56ab4bf55a4694f13400cd244202c8e63560 https://livetv.shamon-cable.net/proxy/proxy.php?id=69d7010ed1aec66c53e2323bad53aafe246f https://livetv.shamon-cable.net/proxy/proxy.php?id=81385d07d7c951a24a630743689125dd4aa6 https://livetv.shamon-cable.net/proxy/proxy.php?id=38476d6571c7a575c5c6b5c4205bc98593e1",
+    "logo": "https://alixbd.com/assets/images/sonypixhd.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Star Gold HD",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=8f0d281b1f5a205d10708b919c1f1706c0fc https://livetv.shamon-cable.net/proxy/proxy.php?id=50d5622b17a2be9b5f4643001479e07445f3 https://livetv.shamon-cable.net/proxy/proxy.php?id=31cf5a922d8356f6e2cfa093b3c7b6f90797 https://livetv.shamon-cable.net/proxy/proxy.php?id=36d48fa048500ed73ee9940105bbbe924a3f https://livetv.shamon-cable.net/proxy/proxy.php?id=f2559f7eb6a615f06ef22393ca6358bf6ee6",
+    "logo": "https://alixbd.com/assets/images/stargoldhd_1788806906.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Star Gold Select",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=908aef76f1f202077e0bb5fdb32d97f5bdda https://livetv.shamon-cable.net/proxy/proxy.php?id=ce34c7a76da7b4c283c7fba7bdd7ce5e91ab https://livetv.shamon-cable.net/proxy/proxy.php?id=74bc472dd120d40f427a99889f4a112dac81 https://livetv.shamon-cable.net/proxy/proxy.php?id=b2926e50580a58be2753986717bd455c3627 https://livetv.shamon-cable.net/proxy/proxy.php?id=e95bab88811edf7a1526b4fe712b627d75f3",
+    "logo": "https://alixbd.com/assets/images/stargoldselect_1788806915.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Star Movies HD",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=4e3e9961a79dbda709218244585624a1cd7a https://livetv.shamon-cable.net/proxy/proxy.php?id=23e39471a210494ad2fe8bb87863b044eab2 https://livetv.shamon-cable.net/proxy/proxy.php?id=17ca124947370d0a81f460743ac9d03784c9 https://livetv.shamon-cable.net/proxy/proxy.php?id=88e728b68614fd823a36e75ed7601f448b02 https://livetv.shamon-cable.net/proxy/proxy.php?id=bb475f6fe14f566cec3670223eba1867c279",
+    "logo": "https://alixbd.com/assets/images/starmovies.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Star Movies Select",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6b92bd1861d25c8f8ad6326609aeea3511c7 https://livetv.shamon-cable.net/proxy/proxy.php?id=28643ce0c7775012d2a1da4628abc57a94fd https://livetv.shamon-cable.net/proxy/proxy.php?id=afebebc209364cf029bcf1442e3a51a577b8 https://livetv.shamon-cable.net/proxy/proxy.php?id=1bff7da2c974e20116fcebad847f7207ed9a https://livetv.shamon-cable.net/proxy/proxy.php?id=372a6f61c26c6f102193d348851b09387055",
+    "logo": "https://alixbd.com/assets/images/starmoviesselect.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Toffee Movies",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=82ad7ca634e7baed8c79be7c3c5430005cf7 https://livetv.shamon-cable.net/proxy/proxy.php?id=4c251ef6d430dbee2c674c21a752a09907f2 https://livetv.shamon-cable.net/proxy/proxy.php?id=a6ed4923193a674066f1f97cb0fb16bac1cf https://livetv.shamon-cable.net/proxy/proxy.php?id=a801121332277dd4155108f248584c8e7fe4 https://livetv.shamon-cable.net/proxy/proxy.php?id=55c88af051e6a219a5e616752622f1743dda",
+    "logo": "https://alixbd.com/assets/images/toffeemovies_1788806968.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Zee Action",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=457d943e72aebc4061fa5bed7ac03a1f8e0b https://livetv.shamon-cable.net/proxy/proxy.php?id=69dbf65defb7664bf12434894f17a029d383 https://livetv.shamon-cable.net/proxy/proxy.php?id=8319c3ae8f30388fd6dec651d2d2bceb91bd https://livetv.shamon-cable.net/proxy/proxy.php?id=bc312ff68270c3a1115a83eada4788cbbde4 https://livetv.shamon-cable.net/proxy/proxy.php?id=c9a5257689c2980bb8e9b000808a1fe92698",
+    "logo": "https://alixbd.com/assets/images/zeeaction_1788808098.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Zee Bollywood",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=70d572152a98785a276f4493f5c62d9870f7 https://livetv.shamon-cable.net/proxy/proxy.php?id=a344659f3469fc86f140ba29541902e235ab https://livetv.shamon-cable.net/proxy/proxy.php?id=735689b614b19b7b103424fadae3909c2a5e https://livetv.shamon-cable.net/proxy/proxy.php?id=4ce5962db2ff826859fa95b5d56e8feba6c3 https://livetv.shamon-cable.net/proxy/proxy.php?id=7dec1d60a95008c1be1c18f6040f39b7d5a0",
+    "logo": "https://alixbd.com/assets/images/zeebollywood.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Zee Cinema HD (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ff9880c39ed77410ba93d8795828a8c4da50 https://livetv.shamon-cable.net/proxy/proxy.php?id=a51039eb846c2f483492585e81ccd87ae22e https://livetv.shamon-cable.net/proxy/proxy.php?id=0df1204bde72713b5baa85a6d07408d594c5 https://livetv.shamon-cable.net/proxy/proxy.php?id=12cb73a5a658044a7400377ebc8464954010 https://livetv.shamon-cable.net/proxy/proxy.php?id=02b026e56644482703d80fc2842db157b7e5",
+    "logo": "https://alixbd.com/assets/images/Zee%20Cinema%20HD%20.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Zee Cinema HD (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=c600d6b12321bdc28f62318e899b21e21155 https://livetv.shamon-cable.net/proxy/proxy.php?id=6cb9ed08d89c534a06187b1199ce2e72001b",
+    "logo": "https://alixbd.com/assets/images/Zee%20Cinema%20HD%20.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "& Pictures HD",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=c458b5c898ef76cef6ba4ca8c072e2897ab3 https://livetv.shamon-cable.net/proxy/proxy.php?id=11071c5a2a8307161a96af52d30bb887bda4 https://livetv.shamon-cable.net/proxy/proxy.php?id=e24c69623ee68951cbc7edca6ebd6e9959f1 https://livetv.shamon-cable.net/proxy/proxy.php?id=ab099d30898c2738d10eee51727246fc4f48 https://livetv.shamon-cable.net/proxy/proxy.php?id=b792d20e6f1e61724c1841b1cd334c7a8c3e",
+    "logo": "https://alixbd.com/assets/images/andpictures.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "B4U Music",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=86e25896f097ec55dfc732360ef82f5344c3 https://livetv.shamon-cable.net/proxy/proxy.php?id=6cf72d496a8847a3e9f306a77288ffb7846d https://livetv.shamon-cable.net/proxy/proxy.php?id=da97a5e41040e1109a593de5faa0f8872e51 https://livetv.shamon-cable.net/proxy/proxy.php?id=8dd80cb0049e0d4d0f47f2aa675b25616fed https://livetv.shamon-cable.net/proxy/proxy.php?id=19d4b5ccc77d2797dc1971b667e99c226799",
+    "logo": "https://alixbd.com/assets/images/b4umusic.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Channel News Asia",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=1c92e6c588df9b65d2344254949bd957628c https://livetv.shamon-cable.net/proxy/proxy.php?id=ebbb369e356653583fd709562fb2c0b518d1 https://livetv.shamon-cable.net/proxy/proxy.php?id=3b69367fec637bc124b8cf758f94b76de296 https://livetv.shamon-cable.net/proxy/proxy.php?id=b62a3192ce486bf684f67de8539e915ff47b https://livetv.shamon-cable.net/proxy/proxy.php?id=5262e4854127da47df8345925eef1fe6d9fb",
+    "logo": "https://alixbd.com/assets/images/channelnewsasia_1788808181.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "CNN (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=054c13f771e24eca952d677144137eed9b79 https://livetv.shamon-cable.net/proxy/proxy.php?id=732ac9007416ee9371d5e335a5c39aca1a82",
+    "logo": "https://alixbd.com/assets/images/cnn_1788808186.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "CNN (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=d27964c49439f848d461664ad783925ff7b9 https://livetv.shamon-cable.net/proxy/proxy.php?id=4d896fa19d71e186a45abb7070989b0e40c5",
+    "logo": "https://alixbd.com/assets/images/cnn_1788808186.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "DW News",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=f13602d502e110e2509ac5d2c73939b8ea2c https://livetv.shamon-cable.net/proxy/proxy.php?id=434b7aef4e361a8eb5427236fd343e4461b4 https://livetv.shamon-cable.net/proxy/proxy.php?id=7f548cb2a28a28f5c33ac8639e8f6fa600a1 https://livetv.shamon-cable.net/proxy/proxy.php?id=0118791036661c48e50bbf0d09470018867b",
+    "logo": "https://alixbd.com/assets/images/dwnews_1788808197.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "France 24",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=50e8387b211787238188f4b83941776d463d https://livetv.shamon-cable.net/proxy/proxy.php?id=9b5bf6cb8d62c633ddb41ffc52ac9c08db8d https://livetv.shamon-cable.net/proxy/proxy.php?id=87ccce36bf7beb5f44ae0bd5d7819ac94ec0 https://livetv.shamon-cable.net/proxy/proxy.php?id=fd40768b132e4d5341bf340a4d704417569f https://livetv.shamon-cable.net/proxy/proxy.php?id=21a36cdd78f02b72a2f2c7e3d6c6dc520fe5",
+    "logo": "https://alixbd.com/assets/images/france24_1788808207.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "TRT World",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=7ce1ae0527ef7f0a83890f0996372adb336c https://livetv.shamon-cable.net/proxy/proxy.php?id=0ab705f1f29d62b3c7b76baebd2df2a48f4e https://livetv.shamon-cable.net/proxy/proxy.php?id=6114d387c584d25b2ef992015edb02258972 https://livetv.shamon-cable.net/proxy/proxy.php?id=b2b274ed5cc34f1bd9628170ba0f80f8f31e https://livetv.shamon-cable.net/proxy/proxy.php?id=3119cc82a985fd22b5f6c64a1e20c27b650f",
+    "logo": "https://alixbd.com/assets/images/trtworld_1788808235.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "CGTN",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=35791c840d04a600a7d47bb1590c60640eab https://livetv.shamon-cable.net/proxy/proxy.php?id=ae4954743b214fb19fb179b317dadac8f9e7 https://livetv.shamon-cable.net/proxy/proxy.php?id=c9bfdcf635a01110547e99d25c50ceceeacf https://livetv.shamon-cable.net/proxy/proxy.php?id=650de22376a19ebaea3cf906d4f3db43b03f https://livetv.shamon-cable.net/proxy/proxy.php?id=5a73f6f57dd79678d039a1a726adcec96071",
+    "logo": "https://alixbd.com/assets/images/cgtn_1788808334.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Russia Today",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=686eb9e444b5c6fce9a4387871334d3bd17e https://livetv.shamon-cable.net/proxy/proxy.php?id=1a35625344fb133bf0d8a4c05c7bb1ece86e https://livetv.shamon-cable.net/proxy/proxy.php?id=33e42384ea32e0aec8670078b91169947535 https://livetv.shamon-cable.net/proxy/proxy.php?id=37d82f256b1ef36a6beff1f247733cf11871 https://livetv.shamon-cable.net/proxy/proxy.php?id=76413fe65b25b11a139d6565bfec86999700",
+    "logo": "https://alixbd.com/assets/images/russiatoday_1788808398.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Sony Sab",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ae999c8d9cb4b762b342a0ccd7da6c1b1c4f https://livetv.shamon-cable.net/proxy/proxy.php?id=83f91afedd0936206a7e07775ee1805a0c32 https://livetv.shamon-cable.net/proxy/proxy.php?id=a9b9527ac3018a0db6990b45167287318956 https://livetv.shamon-cable.net/proxy/proxy.php?id=cacb4c4ed8183c1f43e5cee40126c6cac079",
+    "logo": "https://alixbd.com/assets/images/sonysab_1788776958.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "TLC",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=e55364587dc5ba9197838a80766623bfd40b https://livetv.shamon-cable.net/proxy/proxy.php?id=61ffa3f085521dc14810bb98123948ec2aa6 https://livetv.shamon-cable.net/proxy/proxy.php?id=ce714260d288d5dc3ba26a7f457e43ce7f45 https://livetv.shamon-cable.net/proxy/proxy.php?id=e96851d50516d1fc6c6af26fa03f155377f1 https://livetv.shamon-cable.net/proxy/proxy.php?id=f65b7e3c0d38e6d60737799b9434e174ed7f",
+    "logo": "https://alixbd.com/assets/images/tlc.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "TLC HD",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=279818b3f25273a5c8c8a78f0393cf19ca96 https://livetv.shamon-cable.net/proxy/proxy.php?id=4c0982107f5abcc43409e4cc0984a4537a67 https://livetv.shamon-cable.net/proxy/proxy.php?id=e6b449864bb495a39bf1e38b2cc8f86b7229 https://livetv.shamon-cable.net/proxy/proxy.php?id=78de97770d54c55d8d50d5ce82a9acc2994a https://livetv.shamon-cable.net/proxy/proxy.php?id=da424a613638076c133a508343bd75b36d73",
+    "logo": "https://alixbd.com/assets/images/tlchd.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Zing",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=cadeff7ac1583479cb830919a756d7c5130b https://livetv.shamon-cable.net/proxy/proxy.php?id=9f625f0796dde8b18a0cb6931bc4804bd558 https://livetv.shamon-cable.net/proxy/proxy.php?id=368b476a9fec0c7cc2953d60f8e3e225bde8 https://livetv.shamon-cable.net/proxy/proxy.php?id=6eba67b4ebd94d46c0c29f2eb9c89ff14246 https://livetv.shamon-cable.net/proxy/proxy.php?id=5bc600e276ae82cf9956f576136b6ed9b39f",
+    "logo": "http://alixbd.com/assets/images/zing.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "HUM",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=5173a33c5662d59c5057de659f8ce1714ed3 https://livetv.shamon-cable.net/proxy/proxy.php?id=ebde0bd33b2c882c21a6c4b22fd2c9bac8ab https://livetv.shamon-cable.net/proxy/proxy.php?id=c9230f0ac8f4e0d53a69cf1a0edb741cc900 https://livetv.shamon-cable.net/proxy/proxy.php?id=26840fbe30caaf2e556b4457502d6c9430c5 https://livetv.shamon-cable.net/proxy/proxy.php?id=215549a931a114019975f65fbc9c10096ace",
+    "logo": "http://alixbd.com/assets/images/hum.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "HUM Masala",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=71e3f4a1919d65539fc81a2f981658426bfe https://livetv.shamon-cable.net/proxy/proxy.php?id=aa5a711088a663f8079ddca58b0e1640a8cb https://livetv.shamon-cable.net/proxy/proxy.php?id=8225abb5e872399e6f0e0457f54cac63b783 https://livetv.shamon-cable.net/proxy/proxy.php?id=0413420451af956bf41f28ed241b2d496f8f https://livetv.shamon-cable.net/proxy/proxy.php?id=395a92bcc7bfe1b4b95915835f6088ee401e",
+    "logo": "https://alixbd.com/assets/images/hummasala_1788862816.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "HUM Sitaray",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=a17e76715797b2497c6f3fe9b590247f9884 https://livetv.shamon-cable.net/proxy/proxy.php?id=25179463406372a0df3d8bd4f7c9fcdc46fe https://livetv.shamon-cable.net/proxy/proxy.php?id=24997c6a9809fcb0087b3ecd6aba28fff873 https://livetv.shamon-cable.net/proxy/proxy.php?id=83f77836f0ecca5dc1d01e49ae6bb2644437 https://livetv.shamon-cable.net/proxy/proxy.php?id=8f00f30f6d240cdee97514826797c9f849b4",
+    "logo": "https://alixbd.com/assets/images/humsitaray_1788862820.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "A sports",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=fe17ae30faded9584f5ac5b673677cca1892 https://livetv.shamon-cable.net/proxy/proxy.php?id=9dece90a312a6dd43af00b72bacdfc03f26c https://livetv.shamon-cable.net/proxy/proxy.php?id=ee543530a23a2edb3fa8484d443bb086e58c https://livetv.shamon-cable.net/proxy/proxy.php?id=3201415fe851e07792bc88e0d4093b9fe5d1",
+    "logo": "https://alixbd.com/assets/images/asports_1788792928.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "beIN Sports 3",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=41bd9cb5962445068f048d857a472449870f https://livetv.shamon-cable.net/proxy/proxy.php?id=8cb5ff65c6e0a0c51ed1ff87c581f7249002 https://livetv.shamon-cable.net/proxy/proxy.php?id=9b40f6c976f2b25fecd8dceee52950f7698a https://livetv.shamon-cable.net/proxy/proxy.php?id=4243990fd1a08013fa514a7ac6ed07f92485 https://livetv.shamon-cable.net/proxy/proxy.php?id=3b5d9bdf8eb67b1e5601bb27e334b210ccd5",
+    "logo": "https://alixbd.com/assets/images/BEIN-SPORTS-3_1789199517.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "beIN Sports XTRA",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=311c11d65fba3af336ae8dafa86ae20c1248 https://livetv.shamon-cable.net/proxy/proxy.php?id=8ecc2cb6b18a83318b0929621a6f66187f80 https://livetv.shamon-cable.net/proxy/proxy.php?id=eba6ce4e8204b806523588d11e30a0b8b844 https://livetv.shamon-cable.net/proxy/proxy.php?id=f9414759ed982d48b51bd192dafebb776340 https://livetv.shamon-cable.net/proxy/proxy.php?id=a78ead089c5227ef8f4a32f790b6cf7da383",
+    "logo": "https://alixbd.com/assets/images/beinsportsxtra_1788792959.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Cricket Gold",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=8e37d35ee65fd5a5272ef97c4ae95a1efd31 https://livetv.shamon-cable.net/proxy/proxy.php?id=17d09fc7b1d9805a5daac091b0a038735eaf https://livetv.shamon-cable.net/proxy/proxy.php?id=90fb08d65dacebab640672dfcf85c5ad1561 https://livetv.shamon-cable.net/proxy/proxy.php?id=45f622cecdfc8fafa73e4b10346f9860e4aa https://livetv.shamon-cable.net/proxy/proxy.php?id=a3dd54a82ecaecf86f39f77232a2951c1018",
+    "logo": "https://alixbd.com/assets/images/cricketgold_1788792968.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Euro Sports HD (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=799f65f3b751a3f5aed0956aea2bba4f4e35 https://livetv.shamon-cable.net/proxy/proxy.php?id=29cf7c502ce2c7179d5c0932becf95abdb34 https://livetv.shamon-cable.net/proxy/proxy.php?id=cc974ea3c13a34b7c67441f616a4bdc4d45c https://livetv.shamon-cable.net/proxy/proxy.php?id=1c1d510ab088a31388a8703745c9a178acbf",
+    "logo": "https://alixbd.com/assets/images/eurosportshd_1788793003.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Euro Sports HD (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=cac2735b2c9400fa13f027b62bf11a57a8df",
+    "logo": "https://alixbd.com/assets/images/eurosportshd_1788793003.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Marquee Sports NetworkMarquee Sports Network",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=2246cc63cabaac38a13662303e080acc7cab https://livetv.shamon-cable.net/proxy/proxy.php?id=8e9e926e7ca3cff38ec41a939e63c2f13f73 https://livetv.shamon-cable.net/proxy/proxy.php?id=b3942073bebbc37b17c8a36792a078c5877b https://livetv.shamon-cable.net/proxy/proxy.php?id=1f1e26b747bdfb64a085991773d26a038e86",
+    "logo": "https://alixbd.com/assets/images/marqueesportsnetworkmarqueesportsnetwork_1788793053.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "PTV SPORTS (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=5ccbfeac0962b654d822c3e569566408ac52 https://livetv.shamon-cable.net/proxy/proxy.php?id=6112a59a856caa42de70db71dd1eb01a4076 https://livetv.shamon-cable.net/proxy/proxy.php?id=a74b5d503fa214a4c5467c4a34f7203e6f93 https://livetv.shamon-cable.net/proxy/proxy.php?id=e3441724008ff0fe9a770416b6e4294f0cbd",
+    "logo": "https://alixbd.com/assets/images/ptvsports_1788793065.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "PTV SPORTS (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ed66e7ce7863ff28b9690926366f66476f0d",
+    "logo": "https://alixbd.com/assets/images/ptvsports_1788793065.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Sony Ten Sports 1",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=8e6018faf45e7daaf643600be1df488c5039 https://livetv.shamon-cable.net/proxy/proxy.php?id=db16457889a9ea8811d5e2535f5d44eff57b https://livetv.shamon-cable.net/proxy/proxy.php?id=516cc235538135ea03075c541f0e0fd0ed72 https://livetv.shamon-cable.net/proxy/proxy.php?id=4b1b23ba5fe214f72293c78ec30c207641c3",
+    "logo": "https://alixbd.com/assets/images/sonytensports1_1789212111.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Sony Ten Sports 2 (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=02539f9e46f8d97e7ea604971e39b6bea6e9 https://livetv.shamon-cable.net/proxy/proxy.php?id=cf20da2555981689eb586479f3f25f8facc5 https://livetv.shamon-cable.net/proxy/proxy.php?id=2553eba69f8dc19c429fe0890a89f52366b8 https://livetv.shamon-cable.net/proxy/proxy.php?id=c221cf6a3d2857f6e66c2ecec126888b4d1c",
+    "logo": "https://alixbd.com/assets/images/sonysports2_1788793127.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Sony Ten Sports 2 (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=748b8ea5fa1740ae9563c860f9be787ba56d",
+    "logo": "https://alixbd.com/assets/images/sonysports2_1788793127.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Sony Ten Sports 3",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=9cc1bc1292ed2918098e099b55d3c910604e https://livetv.shamon-cable.net/proxy/proxy.php?id=f0b82040986beed63e75d3c27739a77047c3 https://livetv.shamon-cable.net/proxy/proxy.php?id=4383fbfa9be67291bdee8fcd8e7239e63303 https://livetv.shamon-cable.net/proxy/proxy.php?id=31e2a4de526c97495add3029690bb56c2ca3",
+    "logo": "https://alixbd.com/assets/images/sonysports3_1788793153.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Sony Ten Sports 4",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=3944b453fac99c436e2959e209685bf5f7ac https://livetv.shamon-cable.net/proxy/proxy.php?id=9bd9f94ae37d3e96695a01ddfe1333531cc3 https://livetv.shamon-cable.net/proxy/proxy.php?id=18e1d29c921bae7193ed3376e306a26150fc https://livetv.shamon-cable.net/proxy/proxy.php?id=ce6ab4d7e0069222769b2636c919b173c565",
+    "logo": "https://alixbd.com/assets/images/sonysports4_1788793174.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Sony Ten Sports 5",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=79dfa694d5d6a4de9c42d411270bb5166c9f https://livetv.shamon-cable.net/proxy/proxy.php?id=86b6d55a7f0126cc01131af6c23498e574b4 https://livetv.shamon-cable.net/proxy/proxy.php?id=871b67383cb6590bd75a668da006beda9fbc https://livetv.shamon-cable.net/proxy/proxy.php?id=9124a13bb2ced04ca80d79c2be19ebcb4a67",
+    "logo": "https://alixbd.com/assets/images/sonytensports5_1789211983.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Sports Grid",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ebe7d00dfe020cea4f23d7086f57be0e78f7 https://livetv.shamon-cable.net/proxy/proxy.php?id=53585ccf7c7c29ca947fb738dfd3fe26399e https://livetv.shamon-cable.net/proxy/proxy.php?id=b93831a03c13492b10be21e50a0476dc9313 https://livetv.shamon-cable.net/proxy/proxy.php?id=cbf72ba58fbf37e413c04e0d9928504c232d https://livetv.shamon-cable.net/proxy/proxy.php?id=d77c3714bc9b9304fadb61cc0ff24e3532ff",
+    "logo": "https://alixbd.com/assets/images/sportsgrid_1788793203.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Star Select 1",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=7a53fc8a74f3ed575ea733e19e81983e0cf4 https://livetv.shamon-cable.net/proxy/proxy.php?id=44165939e30fdab54271f25129fa9b3382f1 https://livetv.shamon-cable.net/proxy/proxy.php?id=87763f0bde37d44c4b58e89ee5aa54074ee8 https://livetv.shamon-cable.net/proxy/proxy.php?id=0063a9b9731a9eec495cbcd8d0572fb76bc9",
+    "logo": "https://alixbd.com/assets/images/starselect1_1788793208.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Star Select 2",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=8db864b30fa102a7f13b478b233213329c9a https://livetv.shamon-cable.net/proxy/proxy.php?id=40595d0900a2c7392cbbc2ec870549aca493 https://livetv.shamon-cable.net/proxy/proxy.php?id=2687486637c70ccf02dc077b506493b8b41a https://livetv.shamon-cable.net/proxy/proxy.php?id=68ad41093e52a662ed2613b1e7a70788f13d",
+    "logo": "https://alixbd.com/assets/images/starselect2_1788793210.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Star Sports 1",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=34f0e570bba908739db3c1858cc5c951ed60 https://livetv.shamon-cable.net/proxy/proxy.php?id=77a39cc4c97ab63ab149e66e0e98a4127eda https://livetv.shamon-cable.net/proxy/proxy.php?id=76d61ab30b813f92caa67211673b05f06f23 https://livetv.shamon-cable.net/proxy/proxy.php?id=7e55a646a6fa5b50228981d5d9decdf4179b",
+    "logo": "https://alixbd.com/assets/images/starsports1_1788793214.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Star Sports 2",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=72d97466520351ba544e2166b55f4a0164bb https://livetv.shamon-cable.net/proxy/proxy.php?id=de06d7fcd371f3d3092d84ba1abd34f19db0 https://livetv.shamon-cable.net/proxy/proxy.php?id=5af9fdde75dcfc185efbdfca8a87ea15d0d0 https://livetv.shamon-cable.net/proxy/proxy.php?id=ab26081688dbcfa8496a40a94295c2c9d378",
+    "logo": "https://alixbd.com/assets/images/starsports2.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Star Sports 3",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=9a6618970ad9676c9e8dd3bcd10571ab19cc https://livetv.shamon-cable.net/proxy/proxy.php?id=6c62f201059294e95bc0709ab36e19a1939f https://livetv.shamon-cable.net/proxy/proxy.php?id=b7a8716fe4e66852bd7501fcb8e431c016ba https://livetv.shamon-cable.net/proxy/proxy.php?id=f5198e1dfad97c82335e9725960326f07fe9",
+    "logo": "https://alixbd.com/assets/images/starsports3_1788793218.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "T Sports HD",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=af01656fd05f19baf0489ed2b8bdb72d5d28 https://livetv.shamon-cable.net/proxy/proxy.php?id=d5d69f1a74790a29268e72d4ea79541f6da8 https://livetv.shamon-cable.net/proxy/proxy.php?id=aa7df7b470eec329d88ec387804408a4e552 https://livetv.shamon-cable.net/proxy/proxy.php?id=78aef3c3fea3c72b26f0083ae60e8a55472b https://livetv.shamon-cable.net/proxy/proxy.php?id=740101b6ccab3322199b58978bc83f40e663",
+    "logo": "https://alixbd.com/assets/images/tsportshd_1788793221.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Talk Sport",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=037d40a78e5f9d2c65cbfa7625c398c6a4e8 https://livetv.shamon-cable.net/proxy/proxy.php?id=8057257b7379508c6e8ec2fdd9d608dc918e https://livetv.shamon-cable.net/proxy/proxy.php?id=44ba849c7e392f03ed8bd6888a48a0a7f9ed https://livetv.shamon-cable.net/proxy/proxy.php?id=cba75b82e84d3beacab1450b4ffc2310a49a https://livetv.shamon-cable.net/proxy/proxy.php?id=c9f875992f9825ea2476759a3dd35f2e4a63",
+    "logo": "https://alixbd.com/assets/images/talksport_1788793227.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Ten Cricket",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=afb72149ee68e7fa230f975e20e55682af30 https://livetv.shamon-cable.net/proxy/proxy.php?id=5e5d45b4b92486b1a18df1b86759853d7a62 https://livetv.shamon-cable.net/proxy/proxy.php?id=06e0eb783d255ff955f86e76f244e4d7f611 https://livetv.shamon-cable.net/proxy/proxy.php?id=157e0e7e0afd413b823487752924a34143d4",
+    "logo": "https://alixbd.com/assets/images/tencricket_1788793249.webp",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Ten Sports",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=e2052b998a0cc37d2d2963d7533541ec9e80 https://livetv.shamon-cable.net/proxy/proxy.php?id=98d907fcbcf52417ceb029b48f7104d6ac2a https://livetv.shamon-cable.net/proxy/proxy.php?id=6a8494a57fe29047fd845e86cd7d6cf0905a https://livetv.shamon-cable.net/proxy/proxy.php?id=9d0a3ca4547f9ca7e0aed777a8fbbedd4883 https://livetv.shamon-cable.net/proxy/proxy.php?id=c41f6d8376c935e06fe12dde191477495ffc",
+    "logo": "https://alixbd.com/assets/images/tensports_1788793260.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Unite8 Sports 1",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=77eec9b4a18e78e8aceec09c004e6be2d7e5 https://livetv.shamon-cable.net/proxy/proxy.php?id=895f7fe1516c5329aa72c63f1dab0d69f687 https://livetv.shamon-cable.net/proxy/proxy.php?id=fd7a8c0d82a6623b4d419d6868650abd697e https://livetv.shamon-cable.net/proxy/proxy.php?id=c4c48eca2bac370b84587c721935940e498b",
+    "logo": "https://alixbd.com/assets/images/unite8sports1_1788793377.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "WC Match Recap",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=5510f1e72d9c88cf620ada8223b49c8f5cd1 https://livetv.shamon-cable.net/proxy/proxy.php?id=bfb812391358dc3d1ed571bcbd9af6658a7a https://livetv.shamon-cable.net/proxy/proxy.php?id=ef430eb49a525ca3ec01948eb9b3a084d870 https://livetv.shamon-cable.net/proxy/proxy.php?id=e947f89cdd82780214cc111fca6f2044617f https://livetv.shamon-cable.net/proxy/proxy.php?id=b878b54fd2590bceea7f6dc099fe1a1fceaf",
+    "logo": "https://alixbd.com/assets/images/wcmatchrecap_1788793477.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Willow (Server 1)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=9cc1096e4c0d4eb6f278a1f055f591e3d755 https://livetv.shamon-cable.net/proxy/proxy.php?id=df3d474db7bc45034e0dd7f038971031b02a https://livetv.shamon-cable.net/proxy/proxy.php?id=730542c046bf30305ecef6f9e14a2290ee5b https://livetv.shamon-cable.net/proxy/proxy.php?id=2aadfb1cda17b1f8c3a78c3dbf9c316b165a https://livetv.shamon-cable.net/proxy/proxy.php?id=29a97233244a6aa779e8f3bb20b2c1645fb3",
+    "logo": "https://alixbd.com/assets/images/willow_1788793481.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "Willow (Server 2)",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=9845fa9438b6c6f5b1e87a587a7e50eec182 https://livetv.shamon-cable.net/proxy/proxy.php?id=7302dc568a432bb79171c5f5bb4bfe9e13bb https://livetv.shamon-cable.net/proxy/proxy.php?id=474e9fce21584bb7a1539a2e98cd722665a5 https://livetv.shamon-cable.net/proxy/proxy.php?id=857c88b95b59e3b413d23ca9d5cd8ed73d59 https://livetv.shamon-cable.net/proxy/proxy.php?id=48eeb8fe374289de7283bb5fb99488b28f18",
+    "logo": "https://alixbd.com/assets/images/willow_1788793481.png",
+    "category": "SCN Live"
+  },
+  {
+    "name": "WWE Network",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=3fc3b17a1a64167c9c22e1e46bcb045311c6 https://livetv.shamon-cable.net/proxy/proxy.php?id=2885efc0d1b6e6a2899f51339dbc30ab3738 https://livetv.shamon-cable.net/proxy/proxy.php?id=80c66e8197652724d12b27d42bb109686b24 https://livetv.shamon-cable.net/proxy/proxy.php?id=da857cde969742b8b27e8d711b91f3fc01c8 https://livetv.shamon-cable.net/proxy/proxy.php?id=cff245629f6375bcacfbdad1a52ffe5ab519",
+    "logo": "https://alixbd.com/assets/images/wwenetwork_1788793486.jpeg",
+    "category": "SCN Live"
+  },
+  {
+    "name": "AWSN TV",
+    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=9a8fd230caa7233f6d9b2de64d7ce3563883 https://livetv.shamon-cable.net/proxy/proxy.php?id=875e942e5e4d78ea912af8ea66ed19f05700 https://livetv.shamon-cable.net/proxy/proxy.php?id=d7873e2ab015bc8fb73dd30e7c599cb85d0b https://livetv.shamon-cable.net/proxy/proxy.php?id=890cf391c8dcff12f03b4fa8059132fe1d1b https://livetv.shamon-cable.net/proxy/proxy.php?id=d0b40610d7c5e968dbd6a0723916f2108e79",
+    "logo": "https://assets-prod.services.toffeelive.com/F9UM56ABalKyvLQIr9B1/posters/26081e64-671e-44a8-95ba-a692bfaae49c.jpeg",
+    "category": "SCN Live"
+  },
+  {
     "name": "Ananda TV (AYNA)",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=bf8ed201e24bfd26b6dd61d17af24bb66e92 https://livetv.shamon-cable.net/proxy/proxy.php?id=aec6de48dcb0a0aecc2c7311b4bdc910e837 https://livetv.shamon-cable.net/proxy/proxy.php?id=c8612138b8136a6994bf9f6635f0941a9996",
     "logo": "https://alixbd.com/assets/images/anandatv_1788765595.png",
@@ -48,18 +924,6 @@
     "category": "SCN Live"
   },
   {
-    "name": "Boishakhi TV",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=5e3e6df1816480859147fd79c161689d4b5d https://livetv.shamon-cable.net/proxy/proxy.php?id=91c849755df0e296f52aaf46fee9ebb58c5f https://livetv.shamon-cable.net/proxy/proxy.php?id=be854f75a7e862ff9e34add43262f73e9c69 https://livetv.shamon-cable.net/proxy/proxy.php?id=4f47a73d39f562323c25effd52f0de0cbf34",
-    "logo": "http://alixbd.com/assets/images/boishakhi.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "BTV CTG",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=0a1a093b4ea91deef9343fdc729ac6927f13 https://livetv.shamon-cable.net/proxy/proxy.php?id=94108dc447288170a45f608c360dc8d63cb6 https://livetv.shamon-cable.net/proxy/proxy.php?id=1edd6cee1edf7f2e0c3a85e65ce93a4b8a17 https://livetv.shamon-cable.net/proxy/proxy.php?id=55cd63fe90d6f0641c6ed9ccd67f44164cb8",
-    "logo": "http://alixbd.com/assets/images/btvctg.png",
-    "category": "SCN Live"
-  },
-  {
     "name": "Channel I HD (AYNA)",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=97959c9f6fc21d2e8b3b455a450c7ca48c7f https://livetv.shamon-cable.net/proxy/proxy.php?id=087b23f20e6e26218fc14b63dee5af423b05 https://livetv.shamon-cable.net/proxy/proxy.php?id=e4de50f212e0e3a350498b48d66fca7614b1",
     "logo": "http://alixbd.com/assets/images/channeli.png",
@@ -69,18 +933,6 @@
     "name": "Channel I HD (Toffee)",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=43f1142437952e8275695d2097bbcc3bf3fa https://livetv.shamon-cable.net/proxy/proxy.php?id=50e37e7ee383509160874fc1451a97dc6bdd https://livetv.shamon-cable.net/proxy/proxy.php?id=9a3621cca1488dec2f6a113bc4c3b6950992",
     "logo": "http://alixbd.com/assets/images/channeli.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Channel S HD",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=b70ab1e4608490f5f7a7a0df4843078632e4 https://livetv.shamon-cable.net/proxy/proxy.php?id=f01caaac63ba78bafe1614183f28469249b6 https://livetv.shamon-cable.net/proxy/proxy.php?id=30d0e0ce77a2285d3370deeccf533bd476f1",
-    "logo": "http://alixbd.com/assets/images/channels.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "DBC",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=61f1aebb61944a288d2c8e8ea1a3f12d55dd https://livetv.shamon-cable.net/proxy/proxy.php?id=ad867367d1166415680eac8e7b410d808300 https://livetv.shamon-cable.net/proxy/proxy.php?id=746999f865747b9f5274709c6ecff257caa0",
-    "logo": "http://alixbd.com/assets/images/dbcnews.png",
     "category": "SCN Live"
   },
   {
@@ -108,12 +960,6 @@
     "category": "SCN Live"
   },
   {
-    "name": "Ekhon TV",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=26edc9f78305922650f984303383989f212a https://livetv.shamon-cable.net/proxy/proxy.php?id=e93737d50acc50949f3344b372726cf923f3 https://livetv.shamon-cable.net/proxy/proxy.php?id=9e94e88d9adf1277531e64f65f861201f9b9 https://livetv.shamon-cable.net/proxy/proxy.php?id=6bb10bc84045844a64e02e28b97a80c287e4",
-    "logo": "http://alixbd.com/assets/images/ekhon.png",
-    "category": "SCN Live"
-  },
-  {
     "name": "Global TV HD (AYNA)",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=f1866b68552b83c64e7763cd7ae86be4d30d https://livetv.shamon-cable.net/proxy/proxy.php?id=05cffb0a714cd0235e799b32eded161da9bd https://livetv.shamon-cable.net/proxy/proxy.php?id=d4fdee661e7e98a2c7660914fd9e4e3ec49b",
     "logo": "http://alixbd.com/assets/images/globaltv.png",
@@ -123,24 +969,6 @@
     "name": "Global TV HD (Toffee)",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=551613061949705ecb87405c841ec8e802c8 https://livetv.shamon-cable.net/proxy/proxy.php?id=d27b0a26105527458dfe012287ab2b2ccd4f https://livetv.shamon-cable.net/proxy/proxy.php?id=410891a3f433c5afcbd60f4f4cff63930cc4",
     "logo": "http://alixbd.com/assets/images/globaltv.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Gseries Drama",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=1bd71c8daf6548781c711ac2a270e900c636 https://livetv.shamon-cable.net/proxy/proxy.php?id=13ac4bba842717e49051b2cab868734c3c24 https://livetv.shamon-cable.net/proxy/proxy.php?id=763cf29bdcf17686e969edc0512d19910a3e",
-    "logo": "http://alixbd.com/assets/images/gseriesdrama.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Gtv",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=0f07054e62efa644b14f861323d2ffb6735d https://livetv.shamon-cable.net/proxy/proxy.php?id=a127aba498fa87eda599cb0eafe5f89fb85c https://livetv.shamon-cable.net/proxy/proxy.php?id=c59739d8e9146bdae07bb3f358f3099ab094",
-    "logo": "http://alixbd.com/assets/images/gtv.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Independent TV",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=93e07b09363142f901f59c8c8501f6c4f53b https://livetv.shamon-cable.net/proxy/proxy.php?id=10ff62acd0d700c19c6ef6eef0ca3a3f17e1 https://livetv.shamon-cable.net/proxy/proxy.php?id=d41e4c858cdeb458dbc1e099b40649cb49ce https://livetv.shamon-cable.net/proxy/proxy.php?id=c556edde395ae6f5f126f08880704b4f3136",
-    "logo": "http://alixbd.com/assets/images/Independenttv.png",
     "category": "SCN Live"
   },
   {
@@ -156,12 +984,6 @@
     "category": "SCN Live"
   },
   {
-    "name": "Maasranga TV",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=a2c89118b7735049b7b3d303e03d71e4daed https://livetv.shamon-cable.net/proxy/proxy.php?id=af6eb35027a2517acc52bfdc9e0c1ce16657 https://livetv.shamon-cable.net/proxy/proxy.php?id=c9a4e8fbc2445dad2109cbe3038e5adeddac https://livetv.shamon-cable.net/proxy/proxy.php?id=c92928be244662ca92a87f0c5b9437463b44",
-    "logo": "https://alixbd.com/assets/images/maasranga.png",
-    "category": "SCN Live"
-  },
-  {
     "name": "Mohona TV (AYNA)",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=48dd5e66bea25bc2a44df44bf63baa6a1714 https://livetv.shamon-cable.net/proxy/proxy.php?id=906b19c86d05fbbc702bf18fb108f04c5169 https://livetv.shamon-cable.net/proxy/proxy.php?id=fbfe223c20776f4272c050ba470260bdc257",
     "logo": "https://alixbd.com/assets/images/mohonatv.png",
@@ -171,30 +993,6 @@
     "name": "Mohona TV (Toffee)",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=719d4b903b2ed6a9b91ce3e01a9412554ac1 https://livetv.shamon-cable.net/proxy/proxy.php?id=faaf008bfbcc1ebc24f859950257d62f812f https://livetv.shamon-cable.net/proxy/proxy.php?id=65126bf6148afb41c59112b991817b05634e",
     "logo": "https://alixbd.com/assets/images/mohonatv.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Movie Bangla",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=c942687f16b332a46051e54d52175571704d https://livetv.shamon-cable.net/proxy/proxy.php?id=49e861786cfe4ee49631b51af12f82df6161 https://livetv.shamon-cable.net/proxy/proxy.php?id=3171ef872751f2ef9a5dd844bd73ccaa498e https://livetv.shamon-cable.net/proxy/proxy.php?id=4640de6e75576a6770735e07d90910a8c51c",
-    "logo": "http://alixbd.com/assets/images/moviebanglatv.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "MY TV",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6172e989a7360e05e25cf1bb686e5721f3d7 https://livetv.shamon-cable.net/proxy/proxy.php?id=97fb008b8009ad6d39887f2a448133dda6e3 https://livetv.shamon-cable.net/proxy/proxy.php?id=3011806e988d2eee653ab587fc0a8c04c0f8 https://livetv.shamon-cable.net/proxy/proxy.php?id=2eee5fd3428a0eae778448423d480dd26ca2",
-    "logo": "https://alixbd.com/assets/images/mytv.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "News 24 HD",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=a42e7ff83bb1253290a75b80ae4fa91df282 https://livetv.shamon-cable.net/proxy/proxy.php?id=69f6d59c621380dd30c6fbd5b253d786ff06 https://livetv.shamon-cable.net/proxy/proxy.php?id=192c47535dfd067f0d7a1e31993a49aa255c",
-    "logo": "https://alixbd.com/assets/images/news24.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Nexus TV",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=7f245db435d5368d432d9c282510d29d519a https://livetv.shamon-cable.net/proxy/proxy.php?id=2d4b9e3beb366ab4c16c1e679a151e70b729 https://livetv.shamon-cable.net/proxy/proxy.php?id=cdd988c702b5f7eaa269b3540ef402a872f1 https://livetv.shamon-cable.net/proxy/proxy.php?id=2866cc42ab25a6902a1008187d1d4d360b63",
-    "logo": "http://alixbd.com/assets/images/nexustv.png",
     "category": "SCN Live"
   },
   {
@@ -210,45 +1008,9 @@
     "category": "SCN Live"
   },
   {
-    "name": "Rajdhani TV",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=3dd1b6e3c9846adbd56c4934bbd5f9e8c125 https://livetv.shamon-cable.net/proxy/proxy.php?id=4de96691ff2acdff6cd7ab0baa550c0f1238 https://livetv.shamon-cable.net/proxy/proxy.php?id=9da43c3e72fb94d2048f78c62d800b15332d https://livetv.shamon-cable.net/proxy/proxy.php?id=4c3806577ccda07fc08d2bde17d2c681a1b8",
-    "logo": "https://alixbd.com/assets/images/rajdhani.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "RTV (Server 1)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=7b954329224848b8c4348db37c8fc875e9b5 https://livetv.shamon-cable.net/proxy/proxy.php?id=32a2f18a783a0070b51e65292f401e1eb6f0 https://livetv.shamon-cable.net/proxy/proxy.php?id=1b36a7e38a31bc811c526e8a0d44807d0444",
-    "logo": "https://alixbd.com/assets/images/rtv.png",
-    "category": "SCN Live"
-  },
-  {
     "name": "RTV (AYNA)",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=1b50d86b9a551aaf8d93fd294da81374e957 https://livetv.shamon-cable.net/proxy/proxy.php?id=6088092d75ed17ead6cd30dbc65cd026a180 https://livetv.shamon-cable.net/proxy/proxy.php?id=d469425a3b98baf6f7d35a075d7fc8b7e86a",
     "logo": "https://alixbd.com/assets/images/rtv.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "SATV",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=f56ab420dad3146e7c5ea1351d8366ba1ac6 https://livetv.shamon-cable.net/proxy/proxy.php?id=3327eee77593266056a2751f55c4ddc90270 https://livetv.shamon-cable.net/proxy/proxy.php?id=52e06b8a6256659a28129258a1f57fef2db4",
-    "logo": "http://alixbd.com/assets/images/satv.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Somoy TV",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=549eb94b793294c15bb9370ae03059f84219 https://livetv.shamon-cable.net/proxy/proxy.php?id=0bd34d0999a637f0d2103f2f2c72e24487ca https://livetv.shamon-cable.net/proxy/proxy.php?id=3e98e91d84f56a8bf79c72f8c82f088d3bc2 https://livetv.shamon-cable.net/proxy/proxy.php?id=3516a951267264f9800b0a1186b7580fe682",
-    "logo": "http://alixbd.com/assets/images/somoy.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "SRK TV",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=a76b8304536025eb0f99b8ae2faa7b47e96e https://livetv.shamon-cable.net/proxy/proxy.php?id=3af467cf8c5cf4888e85bed1c94a7708a271 https://livetv.shamon-cable.net/proxy/proxy.php?id=7c52054e5dacaa42889c3812681bfdfbcd1c https://livetv.shamon-cable.net/proxy/proxy.php?id=e49ebc953aa39a481d4d1d22b3932450f102",
-    "logo": "https://alixbd.com/assets/images/srktv.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Toffee TV",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=bb093f17ba930a0505dc7e862567437bac1b https://livetv.shamon-cable.net/proxy/proxy.php?id=d4d2aef7addea1adff86f30ea35da948cd2d https://livetv.shamon-cable.net/proxy/proxy.php?id=6cd9fcef9f10912e568a905870ce31412885 https://livetv.shamon-cable.net/proxy/proxy.php?id=bdfd18f04d2963071eb8eced32195d03abf9",
-    "logo": "https://alixbd.com/assets/images/toffeetv_1788806109.png",
     "category": "SCN Live"
   },
   {
@@ -264,105 +1026,9 @@
     "category": "SCN Live"
   },
   {
-    "name": "Discovery Science",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=878914da73e214faa684a42bd4119981e793 https://livetv.shamon-cable.net/proxy/proxy.php?id=d977e1f53c0bb9da8dc76815543bf7610f2c https://livetv.shamon-cable.net/proxy/proxy.php?id=7ab4b64f347aed75d4a0107c55b2a9daaad6 https://livetv.shamon-cable.net/proxy/proxy.php?id=da2be2056823d64781653f9475c7464a2456",
-    "logo": "http://alixbd.com/assets/images/discoveryscience.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Discovery Turbo",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=5c1ae0ec915b5b32fb2065ddfe306c485b12 https://livetv.shamon-cable.net/proxy/proxy.php?id=8e3a6ef5a82568d4f29a13629376da218a24 https://livetv.shamon-cable.net/proxy/proxy.php?id=7c317ea846073d91939c3c459a9895137441 https://livetv.shamon-cable.net/proxy/proxy.php?id=6785b1c1bbc00b4e6b27b0800dad11e7b781",
-    "logo": "http://alixbd.com/assets/images/discoveryturbo.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Investigation Discovery HD",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=c2b83b42c6b31fb66992afec57cd7e231edf https://livetv.shamon-cable.net/proxy/proxy.php?id=a35058cb92a777c23f42c9a89ec4885ea60b https://livetv.shamon-cable.net/proxy/proxy.php?id=3c5da64389f09c5e6bd65bb553f0f8109eec https://livetv.shamon-cable.net/proxy/proxy.php?id=767fa14b4662a6ad59553a13f4317558b5d8",
-    "logo": "http://alixbd.com/assets/images/investigationdiscovery.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Sony BBC Earth HD",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=4d73fc4ae94eea772a46e36dc64b0126af0a https://livetv.shamon-cable.net/proxy/proxy.php?id=2c16e9cbb9c2d37b6647423b57e7b1af0967 https://livetv.shamon-cable.net/proxy/proxy.php?id=316f137a16817a3911c2ae6a44287d239625 https://livetv.shamon-cable.net/proxy/proxy.php?id=8b962cbe5df8b1eee01e20b075d3d77e9dc3",
-    "logo": "http://alixbd.com/assets/images/sonybbcearth.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "USA TV",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=01045292a2dd99bddece3754c691ea3a91e1 https://livetv.shamon-cable.net/proxy/proxy.php?id=1ba4a9aaf66af7a177de817980bfb9d7fc92 https://livetv.shamon-cable.net/proxy/proxy.php?id=fce5684f4cb8b98fbcd18a778da45fe5d2c1 https://livetv.shamon-cable.net/proxy/proxy.php?id=dd3f1124683137446e19285b92d6bd302906",
-    "logo": "https://alixbd.com/assets/images/usatv_1788778264.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Zee Cafe HD",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=1037d72c40a9bc80431649b53525740450e5 https://livetv.shamon-cable.net/proxy/proxy.php?id=5a7b0d69670c50949c37ee5d74b8457d9349 https://livetv.shamon-cable.net/proxy/proxy.php?id=6a13f65e78e7f714947192666c3e9e955fc3",
-    "logo": "https://alixbd.com/assets/images/zeecafehd_1788808135.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Colors Bangla",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=21d06d9187cb7f080bd115f5e52859749ad8 https://livetv.shamon-cable.net/proxy/proxy.php?id=e43ad0923eb927503de3ca4f42acf4f6fea8 https://livetv.shamon-cable.net/proxy/proxy.php?id=63c718e89faf172b7223e7282806e9bc5586 https://livetv.shamon-cable.net/proxy/proxy.php?id=ddb26e896d64998c0bf8b30de0acb306b2f8",
-    "logo": "https://alixbd.com/assets/images/Colors%20Bangla.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Colors Bangla Cinema",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=af3ca9f15c8c4d68d47882b15d6ade554866 https://livetv.shamon-cable.net/proxy/proxy.php?id=dc6898f05c736168351ea0616a6bb9e7e24d https://livetv.shamon-cable.net/proxy/proxy.php?id=bd8f56a22311cef240cf96cc2daff8a30269 https://livetv.shamon-cable.net/proxy/proxy.php?id=2763ba6008a7cad71e77aaa26c23da8df673",
-    "logo": "https://alixbd.com/assets/images/colorsbanglacinema.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Colors HD",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=01fb20a68de93a6b9614036097fe9a7539b6 https://livetv.shamon-cable.net/proxy/proxy.php?id=211f697bbb0a94e833695cc84e942a5f7a28 https://livetv.shamon-cable.net/proxy/proxy.php?id=6af06d2efc17c9b5f807e44a97608251f67a https://livetv.shamon-cable.net/proxy/proxy.php?id=fc5e95a22d54e6f8420fe4df3a53dc76fa9c",
-    "logo": "https://alixbd.com/assets/images/colors-hd.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Enterr 10 Bangla",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=213b329f7d830ec1d108ce705d103433f122 https://livetv.shamon-cable.net/proxy/proxy.php?id=adf97b8b28a4252aa25a6247c63fbe484ec9 https://livetv.shamon-cable.net/proxy/proxy.php?id=c68beb007d1ffd000df505175f78b9a2f8db",
-    "logo": "https://alixbd.com/assets/images/enterr10bangla_1788780641.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "kolkata TV",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=65a3b34262c6126fbba7081a3eb161a947ef https://livetv.shamon-cable.net/proxy/proxy.php?id=8c344088ea3717903748a23649eab651149f https://livetv.shamon-cable.net/proxy/proxy.php?id=2873f415f63cdbe64a790f58ca52c1753860 https://livetv.shamon-cable.net/proxy/proxy.php?id=5a4d58ef66566e7e6bf564d63267a967b785",
-    "logo": "https://alixbd.com/assets/images/kolkatatv_1788784627.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Sony Aath (Server 1)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=cb8d749bbb24cb60e3407592fa99eac620eb https://livetv.shamon-cable.net/proxy/proxy.php?id=1e97be95983311f048026ffab97ddb319743 https://livetv.shamon-cable.net/proxy/proxy.php?id=01469fab1840b49cbb2039f0a7c52dbc016b",
-    "logo": "https://alixbd.com/assets/images/sonyaath.png",
-    "category": "SCN Live"
-  },
-  {
     "name": "Sony Aath (Toffee)",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=d27b12591bf7724bdfd1982205ced30c2ee9 https://livetv.shamon-cable.net/proxy/proxy.php?id=b27af26c495ec9ff87a777c34590f7a484db https://livetv.shamon-cable.net/proxy/proxy.php?id=3067792b51978ba3a122feaff42341e605aa",
     "logo": "https://alixbd.com/assets/images/sonyaath.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Star Jalsha",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=8733f1406385fb7a84cce19b972b0ea70a99 https://livetv.shamon-cable.net/proxy/proxy.php?id=8e4ee46a86f4f32eb7ae26f6135a4447a10a https://livetv.shamon-cable.net/proxy/proxy.php?id=503f6333d6b5d0cf121c5fbc37414fa0d3eb https://livetv.shamon-cable.net/proxy/proxy.php?id=e6d1c8a91d6ed859becf3f24202071ae8f81",
-    "logo": "https://alixbd.com/assets/images/starjalsha.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Star Plus HD",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=bd14499e50284ded93abd83fcfefeb1af278 https://livetv.shamon-cable.net/proxy/proxy.php?id=944cf5df27f2db2f5d563b4ec4256f2e34d1 https://livetv.shamon-cable.net/proxy/proxy.php?id=3f897787747b5c566312c661dd2db79682b5",
-    "logo": "https://alixbd.com/assets/images/starplus.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Zee Anmol",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=d4627f6fab79b51d641369afea470b410f9e https://livetv.shamon-cable.net/proxy/proxy.php?id=e13d74dec8b921341b9d6f896a9745d72540 https://livetv.shamon-cable.net/proxy/proxy.php?id=6aebc2e3bd30f02ebbb2969294a7d69ad032 https://livetv.shamon-cable.net/proxy/proxy.php?id=1f62c9f11c5dafbd50a8961ac8fb813a7436",
-    "logo": "https://alixbd.com/assets/images/zeeanmol.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "ZEE Bangla (Server 1)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=2ef30bf92f0754a38e105d794e779fd23b90 https://livetv.shamon-cable.net/proxy/proxy.php?id=08cbe0a1754e946758d03be3461c8bb9207e https://livetv.shamon-cable.net/proxy/proxy.php?id=735ff3ff45fca82654c298e742a870f3538e https://livetv.shamon-cable.net/proxy/proxy.php?id=55eac779f41704b1cabc52202fca955b700b",
-    "logo": "https://alixbd.com/assets/images/Zee%20Bangla.png",
     "category": "SCN Live"
   },
   {
@@ -372,117 +1038,9 @@
     "category": "SCN Live"
   },
   {
-    "name": "Zee Bangla Sonar",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6d7e51f2223a03fd82a900f21e26577f3312 https://livetv.shamon-cable.net/proxy/proxy.php?id=31fc8cc530e7ca2587f080cd55b7379f76b2 https://livetv.shamon-cable.net/proxy/proxy.php?id=da713f926542a5a54f8d8de778aca0b77224",
-    "logo": "http://alixbd.com/assets/images/zbanglasonar.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Zee TV HD",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=a2264abf670ffb847f1b46b860dce52ca68d https://livetv.shamon-cable.net/proxy/proxy.php?id=71f8022abc86a364afee8831d6ee583f478f https://livetv.shamon-cable.net/proxy/proxy.php?id=5eb693bb9ec3317fa37c211c022809b7d3ed https://livetv.shamon-cable.net/proxy/proxy.php?id=db3c6b9c7abaff2e9a8292f4bdd11eb371a6",
-    "logo": "http://alixbd.com/assets/images/ztv.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "&TV HD (Server 1)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=2039864d39da5523bef51cb7355d5d070baf https://livetv.shamon-cable.net/proxy/proxy.php?id=8035bfc48c62ca7dfab3e9de240bdefda28b https://livetv.shamon-cable.net/proxy/proxy.php?id=9c2b77ee3e9b541ecbb64a5d7ae299668996",
-    "logo": "http://alixbd.com/assets/images/andtv.png",
-    "category": "SCN Live"
-  },
-  {
     "name": "&TV HD (Toffee)",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=aa7764f8dad35059a6fc638e79094f7384f0 https://livetv.shamon-cable.net/proxy/proxy.php?id=0cc5935ff9a005a8cb2880a62afd36d1e425 https://livetv.shamon-cable.net/proxy/proxy.php?id=992f5de6c9d55e26f92b8354cccffc1bd391",
     "logo": "http://alixbd.com/assets/images/andtv.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Islamic TV",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=cfb736ca0f375f91f3746a4adade45337390 https://livetv.shamon-cable.net/proxy/proxy.php?id=9cb9894ee660a4d77a139816124c4787042e https://livetv.shamon-cable.net/proxy/proxy.php?id=acfc3216a04bdbef7e49c5bc19732c91aff0 https://livetv.shamon-cable.net/proxy/proxy.php?id=f3dcbbae2e4542525bbfabf5470b82767ee0",
-    "logo": "https://alixbd.com/assets/images/islamictv.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Madani TV",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=9f8c3326db1a3b4a48a330659d77ebc2ea08 https://livetv.shamon-cable.net/proxy/proxy.php?id=22bf805ecd2ce6c07b72e2c86acc990c92c5 https://livetv.shamon-cable.net/proxy/proxy.php?id=bd262862180d479139f7308329d287b095fa https://livetv.shamon-cable.net/proxy/proxy.php?id=af10ce9d1eac9f1af8e39c81d74d971b3b19",
-    "logo": "https://s3.aynaott.com/storage/813fca9bc7df9a4810efe2eb87c57039",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Saudi Quran",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=5014537f2d023ad30642e9c2e6f5a685139d https://livetv.shamon-cable.net/proxy/proxy.php?id=c43e1efaecdc7786bed5a5494c60990d2282 https://livetv.shamon-cable.net/proxy/proxy.php?id=0f56e7774cff11ba8b659bd60856a297d4ff https://livetv.shamon-cable.net/proxy/proxy.php?id=c9f89cd2f54a46cd1b292e08fe9cf9fd34ea",
-    "logo": "https://alixbd.com/assets/images/saudiquran_1788790019.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Saudi Sunnah",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=8d72637f4074492ab51e576ca7f51b6192c7 https://livetv.shamon-cable.net/proxy/proxy.php?id=8aaa07a36fb0b3d08567cbb223c8cfc6f026 https://livetv.shamon-cable.net/proxy/proxy.php?id=989498da67934f7a2150fd1b2a6a33d12cc1 https://livetv.shamon-cable.net/proxy/proxy.php?id=2b03020d536681d6a46e0c89ff88e8e04e97",
-    "logo": "https://alixbd.com/assets/images/saudisunnah_1788790163.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Cartoon Network",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=cc89f24d6a51e0d10a0f1a9c424fdafeb670 https://livetv.shamon-cable.net/proxy/proxy.php?id=c5ea334cee78edcf2bab2a920ea1ea9cb1cb https://livetv.shamon-cable.net/proxy/proxy.php?id=bfafe7e1fbfa3de8962679be1ad7e89c76ab https://livetv.shamon-cable.net/proxy/proxy.php?id=e2d60d8a2d4a82169dafbb14f17ce59a2195",
-    "logo": "https://alixbd.com/assets/images/cartoonnetworkurdu.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Cartoon Network HD +",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=7697b5e91a0cbaafc99703ec1fc7d72ee373 https://livetv.shamon-cable.net/proxy/proxy.php?id=9a9307a1fb347fce568884acbb530b99e392 https://livetv.shamon-cable.net/proxy/proxy.php?id=ee3c883f9ba36714ed5fc17520143bd288b0 https://livetv.shamon-cable.net/proxy/proxy.php?id=5dd725e4dcc45496f46a4ab3e4b67bf50597",
-    "logo": "https://alixbd.com/assets/images/cartoonnetworkhdplus.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Discovery Kids",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=1baf209489f80812b9210494d188b2e865f2 https://livetv.shamon-cable.net/proxy/proxy.php?id=9544601b2a6aa625e4444e95eb72f914bfd0 https://livetv.shamon-cable.net/proxy/proxy.php?id=f4132d72a3a5bf42143118ffd2c30ab93e9d https://livetv.shamon-cable.net/proxy/proxy.php?id=0f9d5d56c4c787b24013dee6a3812e0173cc",
-    "logo": "https://alixbd.com/assets/images/discoverykids.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Duronto",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=c038faeb92a02a25790a1c72b20388a75c30 https://livetv.shamon-cable.net/proxy/proxy.php?id=c86d0894994f683c4285875ae4657426c18f https://livetv.shamon-cable.net/proxy/proxy.php?id=4504986b033cd871877fdb16444547f95ba8 https://livetv.shamon-cable.net/proxy/proxy.php?id=77e1879192dc76108b3392c6bbc733b5881e",
-    "logo": "https://alixbd.com/assets/images/duronto_1789395652.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Moonbug KidsMoonbug Kids",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=90fca986c918d5834068284e6a868d3559a0 https://livetv.shamon-cable.net/proxy/proxy.php?id=a6e03fcc3e4909448479dfa270230858ca35 https://livetv.shamon-cable.net/proxy/proxy.php?id=aceb0362a71b879314e7d875732c4ceb2d7c",
-    "logo": "https://alixbd.com/assets/images/moonbugkidsmoonbugkids_1788790261.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "POGO",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=5cabeb1e6b4bac2a8843b1647d9d9f0886d1 https://livetv.shamon-cable.net/proxy/proxy.php?id=48a9b935b562dbdda5e5dfe14df28ee189a7 https://livetv.shamon-cable.net/proxy/proxy.php?id=a008097a1ed9af528077ddcb72ba242ee99f https://livetv.shamon-cable.net/proxy/proxy.php?id=718934663d9daa6764d8e29b29da85e1646e",
-    "logo": "https://alixbd.com/assets/images/pogo.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Sony YaY",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=89db5ccf6926b2dda87b289bb911985476ae https://livetv.shamon-cable.net/proxy/proxy.php?id=2e81b87bc768979977c1ea19882d0d99ab6c https://livetv.shamon-cable.net/proxy/proxy.php?id=eb3e53fd723c229a6cbe255db51ab29ea647 https://livetv.shamon-cable.net/proxy/proxy.php?id=4573010576bc91c58978fe1ffdb99ad504bb",
-    "logo": "https://alixbd.com/assets/images/sonyyay.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "YTV",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=7f62cdce1a235c3ff6114f8b1ab8ed41e248 https://livetv.shamon-cable.net/proxy/proxy.php?id=b8df6c8774f89f75c9580704de1778a372a5 https://livetv.shamon-cable.net/proxy/proxy.php?id=cd0adb991f6f0d3a0f4e77370bb8f2133b26 https://livetv.shamon-cable.net/proxy/proxy.php?id=29807ae9855ecc3a92252a045d958c316ad7",
-    "logo": "https://alixbd.com/assets/images/ytv_1788792445.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "3ABN Kids",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6496891fe55f7230d9bdfe785e0445cd23d4 https://livetv.shamon-cable.net/proxy/proxy.php?id=91261ffbaa2d07a4b6ac3c986fbb1a683df6 https://livetv.shamon-cable.net/proxy/proxy.php?id=f18191cbb1eecc456e275f03256c90a1e11b https://livetv.shamon-cable.net/proxy/proxy.php?id=eb7bceba48d115191e4587f2d58a7ebac624",
-    "logo": "https://alixbd.com/assets/images/3abnkids_1788792472.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "B4U Movies APAC",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=22951ac23108996289724c2acf7cda31edd8 https://livetv.shamon-cable.net/proxy/proxy.php?id=270db36be2244ccb1250e78b69d0ba08efdc https://livetv.shamon-cable.net/proxy/proxy.php?id=9ca34f08db967d29fdebdf185212d9883f28 https://livetv.shamon-cable.net/proxy/proxy.php?id=f94db286432d07b1c80ca6bc1314b76f2ec7",
-    "logo": "https://alixbd.com/assets/images/b4umoviesapac_1788784073.webp",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Jalsha Movies",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=f2efdbd33d946dd4b288410f6fe084b8f019 https://livetv.shamon-cable.net/proxy/proxy.php?id=7fc03f52e39ab16e6493acb4ba10c215f443 https://livetv.shamon-cable.net/proxy/proxy.php?id=0daec0b85afc15a3bf3eb2bf66354a97bbef https://livetv.shamon-cable.net/proxy/proxy.php?id=fdcc44ec3ede2bd383cd7f088617bb87e735",
-    "logo": "https://alixbd.com/assets/images/starjalshamovies.png",
     "category": "SCN Live"
   },
   {
@@ -492,93 +1050,15 @@
     "category": "SCN Live"
   },
   {
-    "name": "Sony Max 2 HD",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=d0351b0f122ee1408294770e7e55e7ddc26f https://livetv.shamon-cable.net/proxy/proxy.php?id=69111b18b3755e3d95c22ae1f86be8165596 https://livetv.shamon-cable.net/proxy/proxy.php?id=4be6bd29f1b7b52c594fd8add212b82afe98",
-    "logo": "https://alixbd.com/assets/images/sonymax2.png",
-    "category": "SCN Live"
-  },
-  {
     "name": "Sony Max HD (Toffee)",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=28a97dbd49b491071cca868334beffdf9711 https://livetv.shamon-cable.net/proxy/proxy.php?id=62cce178b3d3dab7ab305fe9cbd38b5f264b https://livetv.shamon-cable.net/proxy/proxy.php?id=ca40e370c7c16355ba1b733965dd8bb9e1b9 https://livetv.shamon-cable.net/proxy/proxy.php?id=375300e7f73e0e9dbfef88d481a716474eda https://livetv.shamon-cable.net/proxy/proxy.php?id=0b10ca566fc67209d7a9ee3ed430433529e7 https://livetv.shamon-cable.net/proxy/proxy.php?id=f031cd955110d7154b3c39b0cadd7deeb8a6",
     "logo": "https://alixbd.com/assets/images/Sony%20Max%20HD.png",
     "category": "SCN Live"
   },
   {
-    "name": "Sony Pix HD",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=56ab4bf55a4694f13400cd244202c8e63560 https://livetv.shamon-cable.net/proxy/proxy.php?id=69d7010ed1aec66c53e2323bad53aafe246f https://livetv.shamon-cable.net/proxy/proxy.php?id=81385d07d7c951a24a630743689125dd4aa6 https://livetv.shamon-cable.net/proxy/proxy.php?id=38476d6571c7a575c5c6b5c4205bc98593e1",
-    "logo": "https://alixbd.com/assets/images/sonypixhd.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Star Gold HD",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=50d5622b17a2be9b5f4643001479e07445f3 https://livetv.shamon-cable.net/proxy/proxy.php?id=31cf5a922d8356f6e2cfa093b3c7b6f90797 https://livetv.shamon-cable.net/proxy/proxy.php?id=36d48fa048500ed73ee9940105bbbe924a3f https://livetv.shamon-cable.net/proxy/proxy.php?id=f2559f7eb6a615f06ef22393ca6358bf6ee6",
-    "logo": "https://alixbd.com/assets/images/stargoldhd_1788806906.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Star Gold Select",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ce34c7a76da7b4c283c7fba7bdd7ce5e91ab https://livetv.shamon-cable.net/proxy/proxy.php?id=74bc472dd120d40f427a99889f4a112dac81 https://livetv.shamon-cable.net/proxy/proxy.php?id=b2926e50580a58be2753986717bd455c3627 https://livetv.shamon-cable.net/proxy/proxy.php?id=e95bab88811edf7a1526b4fe712b627d75f3",
-    "logo": "https://alixbd.com/assets/images/stargoldselect_1788806915.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Star Movies HD",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=23e39471a210494ad2fe8bb87863b044eab2 https://livetv.shamon-cable.net/proxy/proxy.php?id=17ca124947370d0a81f460743ac9d03784c9 https://livetv.shamon-cable.net/proxy/proxy.php?id=88e728b68614fd823a36e75ed7601f448b02 https://livetv.shamon-cable.net/proxy/proxy.php?id=bb475f6fe14f566cec3670223eba1867c279",
-    "logo": "https://alixbd.com/assets/images/starmovies.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Star Movies Select",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=28643ce0c7775012d2a1da4628abc57a94fd https://livetv.shamon-cable.net/proxy/proxy.php?id=afebebc209364cf029bcf1442e3a51a577b8 https://livetv.shamon-cable.net/proxy/proxy.php?id=1bff7da2c974e20116fcebad847f7207ed9a https://livetv.shamon-cable.net/proxy/proxy.php?id=372a6f61c26c6f102193d348851b09387055",
-    "logo": "https://alixbd.com/assets/images/starmoviesselect.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Toffee Movies",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=4c251ef6d430dbee2c674c21a752a09907f2 https://livetv.shamon-cable.net/proxy/proxy.php?id=a6ed4923193a674066f1f97cb0fb16bac1cf https://livetv.shamon-cable.net/proxy/proxy.php?id=a801121332277dd4155108f248584c8e7fe4 https://livetv.shamon-cable.net/proxy/proxy.php?id=55c88af051e6a219a5e616752622f1743dda",
-    "logo": "https://alixbd.com/assets/images/toffeemovies_1788806968.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Zee Action",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=69dbf65defb7664bf12434894f17a029d383 https://livetv.shamon-cable.net/proxy/proxy.php?id=8319c3ae8f30388fd6dec651d2d2bceb91bd https://livetv.shamon-cable.net/proxy/proxy.php?id=bc312ff68270c3a1115a83eada4788cbbde4 https://livetv.shamon-cable.net/proxy/proxy.php?id=c9a5257689c2980bb8e9b000808a1fe92698",
-    "logo": "https://alixbd.com/assets/images/zeeaction_1788808098.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Zee Bollywood",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=a344659f3469fc86f140ba29541902e235ab https://livetv.shamon-cable.net/proxy/proxy.php?id=735689b614b19b7b103424fadae3909c2a5e https://livetv.shamon-cable.net/proxy/proxy.php?id=4ce5962db2ff826859fa95b5d56e8feba6c3 https://livetv.shamon-cable.net/proxy/proxy.php?id=7dec1d60a95008c1be1c18f6040f39b7d5a0",
-    "logo": "https://alixbd.com/assets/images/zeebollywood.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Zee Cinema HD (Server 1)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=a51039eb846c2f483492585e81ccd87ae22e https://livetv.shamon-cable.net/proxy/proxy.php?id=0df1204bde72713b5baa85a6d07408d594c5 https://livetv.shamon-cable.net/proxy/proxy.php?id=12cb73a5a658044a7400377ebc8464954010 https://livetv.shamon-cable.net/proxy/proxy.php?id=02b026e56644482703d80fc2842db157b7e5",
-    "logo": "https://alixbd.com/assets/images/Zee%20Cinema%20HD%20.png",
-    "category": "SCN Live"
-  },
-  {
     "name": "Zee Cinema HD (Toffee)",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=85fd251fe15e3f22d894f72c45507b97e42d https://livetv.shamon-cable.net/proxy/proxy.php?id=a3688672d2f76a80db223ad140b2d9f3d118 https://livetv.shamon-cable.net/proxy/proxy.php?id=d9af98f228875507419fbe14400fef95da37",
     "logo": "https://alixbd.com/assets/images/Zee%20Cinema%20HD%20.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "& Pictures HD",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=11071c5a2a8307161a96af52d30bb887bda4 https://livetv.shamon-cable.net/proxy/proxy.php?id=e24c69623ee68951cbc7edca6ebd6e9959f1 https://livetv.shamon-cable.net/proxy/proxy.php?id=ab099d30898c2738d10eee51727246fc4f48 https://livetv.shamon-cable.net/proxy/proxy.php?id=b792d20e6f1e61724c1841b1cd334c7a8c3e",
-    "logo": "https://alixbd.com/assets/images/andpictures.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "B4U Music",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6cf72d496a8847a3e9f306a77288ffb7846d https://livetv.shamon-cable.net/proxy/proxy.php?id=da97a5e41040e1109a593de5faa0f8872e51 https://livetv.shamon-cable.net/proxy/proxy.php?id=8dd80cb0049e0d4d0f47f2aa675b25616fed https://livetv.shamon-cable.net/proxy/proxy.php?id=19d4b5ccc77d2797dc1971b667e99c226799",
-    "logo": "https://alixbd.com/assets/images/b4umusic.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Channel News Asia",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ebbb369e356653583fd709562fb2c0b518d1 https://livetv.shamon-cable.net/proxy/proxy.php?id=3b69367fec637bc124b8cf758f94b76de296 https://livetv.shamon-cable.net/proxy/proxy.php?id=b62a3192ce486bf684f67de8539e915ff47b https://livetv.shamon-cable.net/proxy/proxy.php?id=5262e4854127da47df8345925eef1fe6d9fb",
-    "logo": "https://alixbd.com/assets/images/channelnewsasia_1788808181.png",
     "category": "SCN Live"
   },
   {
@@ -594,123 +1074,9 @@
     "category": "SCN Live"
   },
   {
-    "name": "DW News",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=434b7aef4e361a8eb5427236fd343e4461b4 https://livetv.shamon-cable.net/proxy/proxy.php?id=7f548cb2a28a28f5c33ac8639e8f6fa600a1 https://livetv.shamon-cable.net/proxy/proxy.php?id=0118791036661c48e50bbf0d09470018867b",
-    "logo": "https://alixbd.com/assets/images/dwnews_1788808197.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "France 24",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=9b5bf6cb8d62c633ddb41ffc52ac9c08db8d https://livetv.shamon-cable.net/proxy/proxy.php?id=87ccce36bf7beb5f44ae0bd5d7819ac94ec0 https://livetv.shamon-cable.net/proxy/proxy.php?id=fd40768b132e4d5341bf340a4d704417569f https://livetv.shamon-cable.net/proxy/proxy.php?id=21a36cdd78f02b72a2f2c7e3d6c6dc520fe5",
-    "logo": "https://alixbd.com/assets/images/france24_1788808207.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "TRT World",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=0ab705f1f29d62b3c7b76baebd2df2a48f4e https://livetv.shamon-cable.net/proxy/proxy.php?id=6114d387c584d25b2ef992015edb02258972 https://livetv.shamon-cable.net/proxy/proxy.php?id=b2b274ed5cc34f1bd9628170ba0f80f8f31e https://livetv.shamon-cable.net/proxy/proxy.php?id=3119cc82a985fd22b5f6c64a1e20c27b650f",
-    "logo": "https://alixbd.com/assets/images/trtworld_1788808235.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "CGTN",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ae4954743b214fb19fb179b317dadac8f9e7 https://livetv.shamon-cable.net/proxy/proxy.php?id=c9bfdcf635a01110547e99d25c50ceceeacf https://livetv.shamon-cable.net/proxy/proxy.php?id=650de22376a19ebaea3cf906d4f3db43b03f https://livetv.shamon-cable.net/proxy/proxy.php?id=5a73f6f57dd79678d039a1a726adcec96071",
-    "logo": "https://alixbd.com/assets/images/cgtn_1788808334.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Russia Today",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=1a35625344fb133bf0d8a4c05c7bb1ece86e https://livetv.shamon-cable.net/proxy/proxy.php?id=33e42384ea32e0aec8670078b91169947535 https://livetv.shamon-cable.net/proxy/proxy.php?id=37d82f256b1ef36a6beff1f247733cf11871 https://livetv.shamon-cable.net/proxy/proxy.php?id=76413fe65b25b11a139d6565bfec86999700",
-    "logo": "https://alixbd.com/assets/images/russiatoday_1788808398.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Sony Sab",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=83f91afedd0936206a7e07775ee1805a0c32 https://livetv.shamon-cable.net/proxy/proxy.php?id=a9b9527ac3018a0db6990b45167287318956 https://livetv.shamon-cable.net/proxy/proxy.php?id=cacb4c4ed8183c1f43e5cee40126c6cac079",
-    "logo": "https://alixbd.com/assets/images/sonysab_1788776958.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "TLC",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=61ffa3f085521dc14810bb98123948ec2aa6 https://livetv.shamon-cable.net/proxy/proxy.php?id=ce714260d288d5dc3ba26a7f457e43ce7f45 https://livetv.shamon-cable.net/proxy/proxy.php?id=e96851d50516d1fc6c6af26fa03f155377f1 https://livetv.shamon-cable.net/proxy/proxy.php?id=f65b7e3c0d38e6d60737799b9434e174ed7f",
-    "logo": "https://alixbd.com/assets/images/tlc.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "TLC HD",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=4c0982107f5abcc43409e4cc0984a4537a67 https://livetv.shamon-cable.net/proxy/proxy.php?id=e6b449864bb495a39bf1e38b2cc8f86b7229 https://livetv.shamon-cable.net/proxy/proxy.php?id=78de97770d54c55d8d50d5ce82a9acc2994a https://livetv.shamon-cable.net/proxy/proxy.php?id=da424a613638076c133a508343bd75b36d73",
-    "logo": "https://alixbd.com/assets/images/tlchd.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Zing",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=9f625f0796dde8b18a0cb6931bc4804bd558 https://livetv.shamon-cable.net/proxy/proxy.php?id=368b476a9fec0c7cc2953d60f8e3e225bde8 https://livetv.shamon-cable.net/proxy/proxy.php?id=6eba67b4ebd94d46c0c29f2eb9c89ff14246 https://livetv.shamon-cable.net/proxy/proxy.php?id=5bc600e276ae82cf9956f576136b6ed9b39f",
-    "logo": "http://alixbd.com/assets/images/zing.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "HUM",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ebde0bd33b2c882c21a6c4b22fd2c9bac8ab https://livetv.shamon-cable.net/proxy/proxy.php?id=c9230f0ac8f4e0d53a69cf1a0edb741cc900 https://livetv.shamon-cable.net/proxy/proxy.php?id=26840fbe30caaf2e556b4457502d6c9430c5 https://livetv.shamon-cable.net/proxy/proxy.php?id=215549a931a114019975f65fbc9c10096ace",
-    "logo": "http://alixbd.com/assets/images/hum.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "HUM Masala",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=aa5a711088a663f8079ddca58b0e1640a8cb https://livetv.shamon-cable.net/proxy/proxy.php?id=8225abb5e872399e6f0e0457f54cac63b783 https://livetv.shamon-cable.net/proxy/proxy.php?id=0413420451af956bf41f28ed241b2d496f8f https://livetv.shamon-cable.net/proxy/proxy.php?id=395a92bcc7bfe1b4b95915835f6088ee401e",
-    "logo": "https://alixbd.com/assets/images/hummasala_1788862816.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "HUM Sitaray",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=25179463406372a0df3d8bd4f7c9fcdc46fe https://livetv.shamon-cable.net/proxy/proxy.php?id=24997c6a9809fcb0087b3ecd6aba28fff873 https://livetv.shamon-cable.net/proxy/proxy.php?id=83f77836f0ecca5dc1d01e49ae6bb2644437 https://livetv.shamon-cable.net/proxy/proxy.php?id=8f00f30f6d240cdee97514826797c9f849b4",
-    "logo": "https://alixbd.com/assets/images/humsitaray_1788862820.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "A sports",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=9dece90a312a6dd43af00b72bacdfc03f26c https://livetv.shamon-cable.net/proxy/proxy.php?id=ee543530a23a2edb3fa8484d443bb086e58c https://livetv.shamon-cable.net/proxy/proxy.php?id=3201415fe851e07792bc88e0d4093b9fe5d1",
-    "logo": "https://alixbd.com/assets/images/asports_1788792928.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "beIN Sports 3",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=8cb5ff65c6e0a0c51ed1ff87c581f7249002 https://livetv.shamon-cable.net/proxy/proxy.php?id=9b40f6c976f2b25fecd8dceee52950f7698a https://livetv.shamon-cable.net/proxy/proxy.php?id=4243990fd1a08013fa514a7ac6ed07f92485 https://livetv.shamon-cable.net/proxy/proxy.php?id=3b5d9bdf8eb67b1e5601bb27e334b210ccd5",
-    "logo": "https://alixbd.com/assets/images/BEIN-SPORTS-3_1789199517.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "beIN Sports XTRA",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=8ecc2cb6b18a83318b0929621a6f66187f80 https://livetv.shamon-cable.net/proxy/proxy.php?id=eba6ce4e8204b806523588d11e30a0b8b844 https://livetv.shamon-cable.net/proxy/proxy.php?id=f9414759ed982d48b51bd192dafebb776340 https://livetv.shamon-cable.net/proxy/proxy.php?id=a78ead089c5227ef8f4a32f790b6cf7da383",
-    "logo": "https://alixbd.com/assets/images/beinsportsxtra_1788792959.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Cricket Gold",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=17d09fc7b1d9805a5daac091b0a038735eaf https://livetv.shamon-cable.net/proxy/proxy.php?id=90fb08d65dacebab640672dfcf85c5ad1561 https://livetv.shamon-cable.net/proxy/proxy.php?id=45f622cecdfc8fafa73e4b10346f9860e4aa https://livetv.shamon-cable.net/proxy/proxy.php?id=a3dd54a82ecaecf86f39f77232a2951c1018",
-    "logo": "https://alixbd.com/assets/images/cricketgold_1788792968.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Euro Sports HD (Server 1)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=29cf7c502ce2c7179d5c0932becf95abdb34 https://livetv.shamon-cable.net/proxy/proxy.php?id=cc974ea3c13a34b7c67441f616a4bdc4d45c https://livetv.shamon-cable.net/proxy/proxy.php?id=1c1d510ab088a31388a8703745c9a178acbf",
-    "logo": "https://alixbd.com/assets/images/eurosportshd_1788793003.png",
-    "category": "SCN Live"
-  },
-  {
     "name": "Euro Sports HD (Toffee)",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=dabb8a72d7eb666c0a73cc877b8b11312be1 https://livetv.shamon-cable.net/proxy/proxy.php?id=cd8cd133a5450fcff3261887ef0b62642003 https://livetv.shamon-cable.net/proxy/proxy.php?id=f55475cfae95ec6bc119aed761f98bdb088a",
     "logo": "https://alixbd.com/assets/images/eurosportshd_1788793003.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Marquee Sports NetworkMarquee Sports Network",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=8e9e926e7ca3cff38ec41a939e63c2f13f73 https://livetv.shamon-cable.net/proxy/proxy.php?id=b3942073bebbc37b17c8a36792a078c5877b https://livetv.shamon-cable.net/proxy/proxy.php?id=1f1e26b747bdfb64a085991773d26a038e86",
-    "logo": "https://alixbd.com/assets/images/marqueesportsnetworkmarqueesportsnetwork_1788793053.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "PTV SPORTS (Server 1)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6112a59a856caa42de70db71dd1eb01a4076 https://livetv.shamon-cable.net/proxy/proxy.php?id=a74b5d503fa214a4c5467c4a34f7203e6f93 https://livetv.shamon-cable.net/proxy/proxy.php?id=e3441724008ff0fe9a770416b6e4294f0cbd",
-    "logo": "https://alixbd.com/assets/images/ptvsports_1788793065.png",
     "category": "SCN Live"
   },
   {
@@ -720,153 +1086,15 @@
     "category": "SCN Live"
   },
   {
-    "name": "Sony Ten Sports 1",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=db16457889a9ea8811d5e2535f5d44eff57b https://livetv.shamon-cable.net/proxy/proxy.php?id=516cc235538135ea03075c541f0e0fd0ed72 https://livetv.shamon-cable.net/proxy/proxy.php?id=4b1b23ba5fe214f72293c78ec30c207641c3",
-    "logo": "https://alixbd.com/assets/images/sonytensports1_1789212111.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Sony Ten Sports 2 (Server 1)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=cf20da2555981689eb586479f3f25f8facc5 https://livetv.shamon-cable.net/proxy/proxy.php?id=2553eba69f8dc19c429fe0890a89f52366b8 https://livetv.shamon-cable.net/proxy/proxy.php?id=c221cf6a3d2857f6e66c2ecec126888b4d1c",
-    "logo": "https://alixbd.com/assets/images/sonysports2_1788793127.png",
-    "category": "SCN Live"
-  },
-  {
     "name": "Sony Ten Sports 2 (Toffee)",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=8c7f4d312a71309a2b7219a8ed0b4be57fac https://livetv.shamon-cable.net/proxy/proxy.php?id=1545a42eed0babbf8897d36630eb86f59b2f https://livetv.shamon-cable.net/proxy/proxy.php?id=296efd4a27735701a595303508bb8ab0d9db",
     "logo": "https://alixbd.com/assets/images/sonysports2_1788793127.png",
     "category": "SCN Live"
   },
   {
-    "name": "Sony Ten Sports 3",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=f0b82040986beed63e75d3c27739a77047c3 https://livetv.shamon-cable.net/proxy/proxy.php?id=4383fbfa9be67291bdee8fcd8e7239e63303 https://livetv.shamon-cable.net/proxy/proxy.php?id=31e2a4de526c97495add3029690bb56c2ca3",
-    "logo": "https://alixbd.com/assets/images/sonysports3_1788793153.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Sony Ten Sports 4",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=9bd9f94ae37d3e96695a01ddfe1333531cc3 https://livetv.shamon-cable.net/proxy/proxy.php?id=18e1d29c921bae7193ed3376e306a26150fc https://livetv.shamon-cable.net/proxy/proxy.php?id=ce6ab4d7e0069222769b2636c919b173c565",
-    "logo": "https://alixbd.com/assets/images/sonysports4_1788793174.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Sony Ten Sports 5",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=86b6d55a7f0126cc01131af6c23498e574b4 https://livetv.shamon-cable.net/proxy/proxy.php?id=871b67383cb6590bd75a668da006beda9fbc https://livetv.shamon-cable.net/proxy/proxy.php?id=9124a13bb2ced04ca80d79c2be19ebcb4a67",
-    "logo": "https://alixbd.com/assets/images/sonytensports5_1789211983.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Sports Grid",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=53585ccf7c7c29ca947fb738dfd3fe26399e https://livetv.shamon-cable.net/proxy/proxy.php?id=b93831a03c13492b10be21e50a0476dc9313 https://livetv.shamon-cable.net/proxy/proxy.php?id=cbf72ba58fbf37e413c04e0d9928504c232d https://livetv.shamon-cable.net/proxy/proxy.php?id=d77c3714bc9b9304fadb61cc0ff24e3532ff",
-    "logo": "https://alixbd.com/assets/images/sportsgrid_1788793203.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Star Select 1",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=44165939e30fdab54271f25129fa9b3382f1 https://livetv.shamon-cable.net/proxy/proxy.php?id=87763f0bde37d44c4b58e89ee5aa54074ee8 https://livetv.shamon-cable.net/proxy/proxy.php?id=0063a9b9731a9eec495cbcd8d0572fb76bc9",
-    "logo": "https://alixbd.com/assets/images/starselect1_1788793208.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Star Select 2",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=40595d0900a2c7392cbbc2ec870549aca493 https://livetv.shamon-cable.net/proxy/proxy.php?id=2687486637c70ccf02dc077b506493b8b41a https://livetv.shamon-cable.net/proxy/proxy.php?id=68ad41093e52a662ed2613b1e7a70788f13d",
-    "logo": "https://alixbd.com/assets/images/starselect2_1788793210.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Star Sports 1",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=77a39cc4c97ab63ab149e66e0e98a4127eda https://livetv.shamon-cable.net/proxy/proxy.php?id=76d61ab30b813f92caa67211673b05f06f23 https://livetv.shamon-cable.net/proxy/proxy.php?id=7e55a646a6fa5b50228981d5d9decdf4179b",
-    "logo": "https://alixbd.com/assets/images/starsports1_1788793214.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Star Sports 2",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=de06d7fcd371f3d3092d84ba1abd34f19db0 https://livetv.shamon-cable.net/proxy/proxy.php?id=5af9fdde75dcfc185efbdfca8a87ea15d0d0 https://livetv.shamon-cable.net/proxy/proxy.php?id=ab26081688dbcfa8496a40a94295c2c9d378",
-    "logo": "https://alixbd.com/assets/images/starsports2.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Star Sports 3",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6c62f201059294e95bc0709ab36e19a1939f https://livetv.shamon-cable.net/proxy/proxy.php?id=b7a8716fe4e66852bd7501fcb8e431c016ba https://livetv.shamon-cable.net/proxy/proxy.php?id=f5198e1dfad97c82335e9725960326f07fe9",
-    "logo": "https://alixbd.com/assets/images/starsports3_1788793218.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "T Sports HD",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=d5d69f1a74790a29268e72d4ea79541f6da8 https://livetv.shamon-cable.net/proxy/proxy.php?id=aa7df7b470eec329d88ec387804408a4e552 https://livetv.shamon-cable.net/proxy/proxy.php?id=78aef3c3fea3c72b26f0083ae60e8a55472b https://livetv.shamon-cable.net/proxy/proxy.php?id=740101b6ccab3322199b58978bc83f40e663",
-    "logo": "https://alixbd.com/assets/images/tsportshd_1788793221.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Talk Sport",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=8057257b7379508c6e8ec2fdd9d608dc918e https://livetv.shamon-cable.net/proxy/proxy.php?id=44ba849c7e392f03ed8bd6888a48a0a7f9ed https://livetv.shamon-cable.net/proxy/proxy.php?id=cba75b82e84d3beacab1450b4ffc2310a49a https://livetv.shamon-cable.net/proxy/proxy.php?id=c9f875992f9825ea2476759a3dd35f2e4a63",
-    "logo": "https://alixbd.com/assets/images/talksport_1788793227.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Ten Cricket",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=5e5d45b4b92486b1a18df1b86759853d7a62 https://livetv.shamon-cable.net/proxy/proxy.php?id=06e0eb783d255ff955f86e76f244e4d7f611 https://livetv.shamon-cable.net/proxy/proxy.php?id=157e0e7e0afd413b823487752924a34143d4",
-    "logo": "https://alixbd.com/assets/images/tencricket_1788793249.webp",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Ten Sports",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=98d907fcbcf52417ceb029b48f7104d6ac2a https://livetv.shamon-cable.net/proxy/proxy.php?id=6a8494a57fe29047fd845e86cd7d6cf0905a https://livetv.shamon-cable.net/proxy/proxy.php?id=9d0a3ca4547f9ca7e0aed777a8fbbedd4883 https://livetv.shamon-cable.net/proxy/proxy.php?id=c41f6d8376c935e06fe12dde191477495ffc",
-    "logo": "https://alixbd.com/assets/images/tensports_1788793260.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Unite8 Sports 1",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=895f7fe1516c5329aa72c63f1dab0d69f687 https://livetv.shamon-cable.net/proxy/proxy.php?id=fd7a8c0d82a6623b4d419d6868650abd697e https://livetv.shamon-cable.net/proxy/proxy.php?id=c4c48eca2bac370b84587c721935940e498b",
-    "logo": "https://alixbd.com/assets/images/unite8sports1_1788793377.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "WC Match Recap",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=bfb812391358dc3d1ed571bcbd9af6658a7a https://livetv.shamon-cable.net/proxy/proxy.php?id=ef430eb49a525ca3ec01948eb9b3a084d870 https://livetv.shamon-cable.net/proxy/proxy.php?id=e947f89cdd82780214cc111fca6f2044617f https://livetv.shamon-cable.net/proxy/proxy.php?id=b878b54fd2590bceea7f6dc099fe1a1fceaf",
-    "logo": "https://alixbd.com/assets/images/wcmatchrecap_1788793477.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Willow (Server 1)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=df3d474db7bc45034e0dd7f038971031b02a https://livetv.shamon-cable.net/proxy/proxy.php?id=730542c046bf30305ecef6f9e14a2290ee5b https://livetv.shamon-cable.net/proxy/proxy.php?id=2aadfb1cda17b1f8c3a78c3dbf9c316b165a https://livetv.shamon-cable.net/proxy/proxy.php?id=29a97233244a6aa779e8f3bb20b2c1645fb3",
-    "logo": "https://alixbd.com/assets/images/willow_1788793481.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Willow (Server 2)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=7302dc568a432bb79171c5f5bb4bfe9e13bb https://livetv.shamon-cable.net/proxy/proxy.php?id=474e9fce21584bb7a1539a2e98cd722665a5 https://livetv.shamon-cable.net/proxy/proxy.php?id=857c88b95b59e3b413d23ca9d5cd8ed73d59 https://livetv.shamon-cable.net/proxy/proxy.php?id=48eeb8fe374289de7283bb5fb99488b28f18",
-    "logo": "https://alixbd.com/assets/images/willow_1788793481.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "WWE Network",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=2885efc0d1b6e6a2899f51339dbc30ab3738 https://livetv.shamon-cable.net/proxy/proxy.php?id=80c66e8197652724d12b27d42bb109686b24 https://livetv.shamon-cable.net/proxy/proxy.php?id=da857cde969742b8b27e8d711b91f3fc01c8 https://livetv.shamon-cable.net/proxy/proxy.php?id=cff245629f6375bcacfbdad1a52ffe5ab519",
-    "logo": "https://alixbd.com/assets/images/wwenetwork_1788793486.jpeg",
-    "category": "SCN Live"
-  },
-  {
-    "name": "AWSN TV",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=875e942e5e4d78ea912af8ea66ed19f05700 https://livetv.shamon-cable.net/proxy/proxy.php?id=d7873e2ab015bc8fb73dd30e7c599cb85d0b https://livetv.shamon-cable.net/proxy/proxy.php?id=890cf391c8dcff12f03b4fa8059132fe1d1b https://livetv.shamon-cable.net/proxy/proxy.php?id=d0b40610d7c5e968dbd6a0723916f2108e79",
-    "logo": "https://assets-prod.services.toffeelive.com/F9UM56ABalKyvLQIr9B1/posters/26081e64-671e-44a8-95ba-a692bfaae49c.jpeg",
-    "category": "SCN Live"
-  },
-  {
     "name": "A Sports HD",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=1dbfc440deb182e77796a6b54f956efd2b02",
     "logo": "",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Ananda TV (Server 1)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=bba0ff5b90792f0307efebca29dbee155f76",
-    "logo": "https://s3.aynaott.com/storage/897698f593fc07974fc46881a440733d",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Ananda TV (Server 2)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=7f038aed1d095468c7d64d1d772bc85687ee",
-    "logo": "https://s3.aynaott.com/storage/897698f593fc07974fc46881a440733d",
     "category": "SCN Live"
   },
   {
@@ -882,42 +1110,6 @@
     "category": "SCN Live"
   },
   {
-    "name": "Asian TV (Server 1)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=56c70364854eb4a459d24ba462eacd245a42",
-    "logo": "https://s3.aynaott.com/storage/5282cec3a2e9349b750540d658cf1b6c",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Asian TV (Server 2)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=f69e1cd8c73f159de79f669cabc699144755",
-    "logo": "https://s3.aynaott.com/storage/5282cec3a2e9349b750540d658cf1b6c",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Bangla TV (Server 1)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=b641140b93b2dfcb21a32d8521e0f621d384",
-    "logo": "https://s3.aynaott.com/storage/e42ecfa90e3d6b15bdb7fea5ef673864",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Bangla TV (Server 2)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=1a4211cee8883c1043ec46839ce24ff8c86b",
-    "logo": "https://s3.aynaott.com/storage/e42ecfa90e3d6b15bdb7fea5ef673864",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Bijoy TV (Server 1)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=b64678dee83e079c7d2e7425601571aeb5dc",
-    "logo": "https://s3.aynaott.com/storage/f23d6f82c1a16458fe0e4c6f11b8fd87",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Bijoy TV (Server 2)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=de73ab13f157376bb93573e90d2b7a327b88",
-    "logo": "https://s3.aynaott.com/storage/f23d6f82c1a16458fe0e4c6f11b8fd87",
-    "category": "SCN Live"
-  },
-  {
     "name": "Channel I",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=e4724b1f235a02c5a262ba0de7a89d51a90c",
     "logo": "https://s3.aynaott.com/storage/8e998f20a9cc52cb8eb1f52a5bf38204",
@@ -930,33 +1122,9 @@
     "category": "SCN Live"
   },
   {
-    "name": "CNN (Server 1)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=732ac9007416ee9371d5e335a5c39aca1a82",
-    "logo": "https://s3.aynaott.com/storage/e0b6da4715f468eb39591911a0597546",
-    "category": "SCN Live"
-  },
-  {
-    "name": "CNN (Server 2)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=4d896fa19d71e186a45abb7070989b0e40c5",
-    "logo": "https://s3.aynaott.com/storage/e0b6da4715f468eb39591911a0597546",
-    "category": "SCN Live"
-  },
-  {
     "name": "DBC News",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=f64b0c3fd09e5b393f0bce056281490f0d82",
     "logo": "https://s3.aynaott.com/storage/2c5a73ac3f9772a9cb2d18df1b152545",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Desh TV (Server 1)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=507d88b1a58789426822c193affad8c206d5",
-    "logo": "https://s3.aynaott.com/storage/d10390e5434e8cb44172257abd714beb",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Desh TV (Server 2)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=85982f1e1a78f8cb0675841c06d5be64c689",
-    "logo": "https://s3.aynaott.com/storage/d10390e5434e8cb44172257abd714beb",
     "category": "SCN Live"
   },
   {
@@ -1032,33 +1200,9 @@
     "category": "SCN Live"
   },
   {
-    "name": "Jamuna TV (Server 1)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6487b5eb19784c5bdada0fa20e957f4257a2",
-    "logo": "https://s3.aynaott.com/storage/aac6488b68844e5756ab46eb79659de8",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Jamuna TV (Server 2)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=b4c9ba289476a7ddbee281243fa6b3904333",
-    "logo": "https://s3.aynaott.com/storage/aac6488b68844e5756ab46eb79659de8",
-    "category": "SCN Live"
-  },
-  {
     "name": "Marquee Sports Network",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=a74786fd420ec503e2d87d34e60d6bbb8379",
     "logo": "https://s3.aynaott.com/storage/66bdaa21aba96de6d32a3515715f7502",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Mohona TV (Server 1)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6fa4b63828ea70125384ed335a8bcb51813b",
-    "logo": "https://s3.aynaott.com/storage/73082846fdc15d9f0e7268b104c55d92",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Mohona TV (Server 2)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=2b50dd65f6eb9e5c1e7982ecc8b9e907acbd",
-    "logo": "https://s3.aynaott.com/storage/73082846fdc15d9f0e7268b104c55d92",
     "category": "SCN Live"
   },
   {
@@ -1242,12 +1386,6 @@
     "category": "SCN Live"
   },
   {
-    "name": "Zee Bangla (Server 2)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=78445bd0a7a056dfc317a363412769c9cee8",
-    "logo": "",
-    "category": "SCN Live"
-  },
-  {
     "name": "Zee Bangla Cinema",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=8439971f1900d87cd6224b5c4cafc87a136e",
     "logo": "https://assets-prod.services.toffeelive.com/-C7MX5UBv9knK3AHdKOi/posters/e37fef13-9bf3-4ecc-8b74-fca091874fa0.png",
@@ -1257,12 +1395,6 @@
     "name": "Zee Cafe",
     "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=48e0f59cfe5d255c29f7eaa7e4203ee77829",
     "logo": "https://assets-prod.services.toffeelive.com/U3QEd5YBcqxnFHJBpYzc/posters/8bc7ae1b-1a46-4b76-bdb1-13c7dbd3a95c.png",
-    "category": "SCN Live"
-  },
-  {
-    "name": "Zee Cinema HD (Server 2)",
-    "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=6cb9ed08d89c534a06187b1199ce2e72001b",
-    "logo": "",
     "category": "SCN Live"
   },
   {
