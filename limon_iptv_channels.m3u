@@ -1,9 +1,0 @@
-#EXTM3U
-#EXTINF:-1 group-title="Limon IPTV",Limon Channel 1
-https://fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4S9DQ.woff2
-#EXTINF:-1 group-title="Limon IPTV",Limon Channel 2
-https://fonts.gstatic.com/s/hindsiliguri/v14/ijwTs5juQtsyLLR5jN4cxBEoTI7ax9k0.woff2
-#EXTINF:-1 group-title="Limon IPTV",Limon Channel 3
-https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y9K6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMlGIInE.woff2
-#EXTINF:-1 group-title="Limon IPTV",Limon Channel 4
-https://limon-iptv-link.limon-b.workers.dev/api/channels
