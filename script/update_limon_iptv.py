@@ -26,30 +26,49 @@ def resolve_url(raw_url: str, base: str = BASE_URL) -> str:
   return urljoin(base, s.lstrip("/"))
 
 
+def is_valid_stream_url(url: str) -> bool:
+  u = (url or "").strip()
+  if not u:
+    return False
+  low = u.lower()
+  if low.startswith("blob:") or low.startswith("data:") or low.startswith("javascript:"):
+    return False
+  if not (low.startswith("http://") or low.startswith("https://")):
+    return False
+  if any(bad in low for bad in ["t.me/", "telegram.me", ".png", ".jpg", ".jpeg", ".webp", ".svg", ".css", ".js", "fonts.googleapis"]):
+    return False
+  return (
+      ".m3u8" in low
+      or "limon-b.workers.dev" in low
+      or "/s/" in low
+  )
+
+
 def load_existing_entries() -> list:
   if os.path.exists(OUTPUT_JSON):
     try:
       with open(OUTPUT_JSON, "r", encoding="utf-8") as f:
         data = json.load(f)
       if isinstance(data, list) and data:
-        return [
-            {
-                "name": str(item.get("name", "")).strip(),
-                "url": str(item.get("url", "")).strip(),
+        cleaned = []
+        for item in data:
+          name = str(item.get("name", "")).strip()
+          raw_urls = str(item.get("url", "")).strip().split()
+          valid_urls = [u for u in raw_urls if is_valid_stream_url(u)]
+          if name and valid_urls:
+            cleaned.append({
+                "name": name,
+                "url": " ".join(dict.fromkeys(valid_urls)),
                 "logo": str(item.get("logo", "")).strip(),
-                "category": str(item.get("category", "Limon IPTV")).strip()
-                or "Limon IPTV",
-            }
-            for item in data
-            if str(item.get("name", "")).strip()
-            and str(item.get("url", "")).strip()
-        ]
+                "category": str(item.get("category", "Limon IPTV")).strip() or "Limon IPTV",
+            })
+        return cleaned
     except Exception:
       pass
   return []
 
 
-def extract_channels_with_playwright(max_channels: int = 25) -> list:
+def extract_channels_with_playwright(max_channels: int = 40) -> list:
   try:
     from playwright.sync_api import sync_playwright
   except ImportError:
@@ -67,29 +86,44 @@ def extract_channels_with_playwright(max_channels: int = 25) -> list:
         },
     )
     page = context.new_page()
-    page.goto(BASE_URL, wait_until="networkidle", timeout=45000)
-    page.wait_for_timeout(3000)
 
-    # পেজের সম্ভাব্য চ্যানেল কার্ড/বাটন/লিংক সংগ্রহ
+    global_streams = []
+
+    def on_global_request(req):
+      if is_valid_stream_url(req.url) and req.url not in global_streams:
+        global_streams.append(req.url)
+
+    page.on("request", on_global_request)
+
+    try:
+      page.goto(BASE_URL, wait_until="domcontentloaded", timeout=45000)
+      page.wait_for_timeout(4000)
+    except Exception as e:
+      print(f"পেজ লোড করতে সমস্যা: {e}")
+
+    # পেজের সম্ভাব্য চ্যানেল আইটেম সংগ্রহ
     candidates = page.evaluate("""() => {
       const items = [];
       const seen = new Set();
-      const nodes = document.querySelectorAll('button, a, div[role="button"], article, [class*="channel"], [class*="card"]');
+      const nodes = document.querySelectorAll('button, a, div, article, li, [role="button"]');
 
       for (const el of nodes) {
         const rect = el.getBoundingClientRect();
-        if (rect.width < 40 || rect.height < 30) continue;
+        if (rect.width < 35 || rect.height < 25 || rect.width > 900) continue;
 
         const img = el.querySelector('img');
-        const lines = (el.innerText || '')
+        const rawLines = (el.innerText || '')
           .split('\\n')
           .map(s => s.trim())
           .filter(Boolean);
 
-        // চ্যানেলের নাম অনুমান
         let name = '';
-        for (const line of lines) {
-          if (line.length >= 2 && line.length <= 65 && !/^(live|hd|watch|play)$/i.test(line)) {
+        for (const line of rawLines) {
+          if (
+            line.length >= 2 &&
+            line.length <= 70 &&
+            !/^(live|hd|sd|fhd|watch|play|online|tv|channel)$/i.test(line)
+          ) {
             name = line;
             break;
           }
@@ -110,29 +144,26 @@ def extract_channels_with_playwright(max_channels: int = 25) -> list:
           }
         }
       }
-      return items.slice(0, 60);
+      return items.slice(0, 80);
     }""")
 
     print(f"পেজে {len(candidates)}টি সম্ভাব্য চ্যানেল আইটেম পাওয়া গেছে।")
 
     for idx, item in enumerate(candidates[:max_channels], 1):
-      captured_m3u8 = []
+      captured = []
 
       def on_request(req):
-        u = req.url
-        if ".m3u8" in u.lower() and not u.lower().startswith("blob:"):
-          if u not in captured_m3u8:
-            captured_m3u8.append(u)
+        if is_valid_stream_url(req.url) and req.url not in captured:
+          captured.append(req.url)
 
       page.on("request", on_request)
       try:
-        # প্রতিটি চ্যানেলে ক্লিক বা নেভিগেট করে নেটওয়ার্ক থেকে .m3u8 ধরা
-        if item.get("href") and not item["href"].rstrip("/").endswith(".pages.dev"):
+        if item.get("href") and not item["href"].rstrip("/").endswith(".pages.dev") and ".m3u8" not in item["href"].lower():
           page.goto(item["href"], wait_until="domcontentloaded", timeout=20000)
-          page.wait_for_timeout(3500)
+          page.wait_for_timeout(3000)
         else:
           clicked = page.evaluate("""(targetName) => {
-            const els = Array.from(document.querySelectorAll('button, a, div, article, span'));
+            const els = Array.from(document.querySelectorAll('button, a, div, article, li, span'));
             for (const el of els) {
               const txt = (el.innerText || '').trim();
               if (txt === targetName || txt.includes(targetName)) {
@@ -144,29 +175,49 @@ def extract_channels_with_playwright(max_channels: int = 25) -> list:
             return false;
           }""", item["name"])
           if clicked:
-            page.wait_for_timeout(3500)
+            page.wait_for_timeout(3000)
 
-        # <video> src থাকলে সেটিও চেক করা
-        v_src = page.evaluate("""() => {
+        dom_urls = page.evaluate("""() => {
+          const found = [];
           const v = document.querySelector('video');
-          return v ? (v.currentSrc || v.src || '') : '';
+          if (v) {
+            if (v.currentSrc) found.push(v.currentSrc);
+            if (v.src) found.push(v.src);
+          }
+          document.querySelectorAll('iframe, source, a').forEach(el => {
+            const s = el.src || el.href || '';
+            if (s) found.push(s);
+          });
+          const html = document.documentElement.innerHTML || '';
+          const matches = html.match(/https?:\\/\\/[^"'\\s<>]+\\.m3u8[^"'\\s<>]*/gi) || [];
+          return found.concat(matches);
         }""")
-        if v_src and ".m3u8" in v_src.lower() and not v_src.lower().startswith("blob:"):
-          if v_src not in captured_m3u8:
-            captured_m3u8.insert(0, v_src)
+
+        for u in dom_urls:
+          if is_valid_stream_url(u) and u not in captured:
+            captured.append(u)
 
       except Exception as e:
         print(f"[{idx}] {item['name']} চেক করতে সমস্যা: {e}")
       finally:
         page.remove_listener("request", on_request)
 
-      if captured_m3u8:
+      if captured:
         clean_name = re.sub(r"\s+", " ", item["name"]).strip()
-        print(f"[{idx}] {clean_name} -> {captured_m3u8[0]}")
+        print(f"[{idx}] {clean_name} -> {captured[0]}")
         results.append({
             "name": clean_name,
-            "url": " ".join(captured_m3u8),
+            "url": " ".join(captured),
             "logo": resolve_url(item.get("logo", "")),
+            "category": "Limon IPTV",
+        })
+
+    if not results and global_streams:
+      for i, u in enumerate(global_streams, 1):
+        results.append({
+            "name": f"Limon Channel {i}",
+            "url": u,
+            "logo": "",
             "category": "Limon IPTV",
         })
 
@@ -208,11 +259,11 @@ def combine_entries(fresh_entries: list, existing_entries: list) -> list:
 
 def main():
   existing = load_existing_entries()
-  fresh = extract_channels_with_playwright(max_channels=25)
+  fresh = extract_channels_with_playwright(max_channels=40)
   final_entries = combine_entries(fresh, existing)
 
   if not final_entries:
-    print("কোনো .m3u8 চ্যানেল পাওয়া যায়নি।")
+    print("কোনো .m3u8 বা সচল স্ট্রিম লিংক পাওয়া যায়নি।")
     return
 
   with open(OUTPUT_M3U, "w", encoding="utf-8") as f:
