@@ -38,7 +38,10 @@ def is_stream_url(url: str) -> bool:
     return False
   if low.startswith("blob:") or low.startswith("data:"):
     return False
-  return any(ext in low for ext in [".m3u8", ".mpd", "/hls/", "/dash/", "manifest", "playlist"])
+  return any(
+      ext in low
+      for ext in [".m3u8", ".mpd", "/hls/", "/dash/", "manifest", "playlist", "stream", "live"]
+  )
 
 
 def walk_json_for_channels(data, found: list):
@@ -101,6 +104,7 @@ def scrape_sports_and_hindi(max_click_test: int = 35) -> list:
 
   matched_channels = []
   captured_streams = []
+  seen_api_urls = []
 
   with sync_playwright() as p:
     browser = p.chromium.launch(headless=True)
@@ -121,6 +125,8 @@ def scrape_sports_and_hindi(max_click_test: int = 35) -> list:
       try:
         ctype = (res.headers.get("content-type") or "").lower()
         if "application/json" in ctype or res.url.lower().endswith(".json"):
+          if res.url not in seen_api_urls:
+            seen_api_urls.append(res.url)
           data = res.json()
           walk_json_for_channels(data, matched_channels)
       except Exception:
@@ -130,12 +136,19 @@ def scrape_sports_and_hindi(max_click_test: int = 35) -> list:
     page.on("response", on_response)
 
     try:
-      page.goto(BASE_URL, wait_until="networkidle", timeout=45000)
-      page.wait_for_timeout(4000)
+      page.goto(BASE_URL, wait_until="domcontentloaded", timeout=60000)
+      page.wait_for_timeout(7000)
     except Exception as e:
       print(f"পেজ লোড করতে সমস্যা: {e}")
 
-    # DOM থেকে শুধু Sports ও Hindi সম্পর্কিত কার্ড/আইটেম খুঁজে বের করা
+    body_preview = ""
+    try:
+      body_preview = re.sub(r"\s+", " ", (page.inner_text("body") or "")).strip()[:220]
+    except Exception:
+      pass
+    print(f"পেজ প্রিভিউ: {body_preview}")
+    print(f"ক্যাপচার হওয়া JSON API সংখ্যা: {len(seen_api_urls)}")
+
     dom_targets = page.evaluate("""(keywords) => {
       const results = [];
       const seen = new Set();
@@ -196,7 +209,7 @@ def scrape_sports_and_hindi(max_click_test: int = 35) -> list:
         }""", item["name"])
 
         if clicked:
-          page.wait_for_timeout(2500)
+          page.wait_for_timeout(3000)
 
         new_urls = captured_streams[before_count:]
         dom_media = page.evaluate("""() => {
@@ -224,7 +237,6 @@ def scrape_sports_and_hindi(max_click_test: int = 35) -> list:
 
     browser.close()
 
-  # ডুপ্লিকেট বাদ দেওয়া
   unique = []
   seen_keys = set()
   for ch in matched_channels:
@@ -239,7 +251,7 @@ def scrape_sports_and_hindi(max_click_test: int = 35) -> list:
 def main():
   channels = scrape_sports_and_hindi()
   if not channels:
-    print("কোনো Sports বা Hindi স্ট্রিম লিংক পাওয়া যায়নি (সাইটে লগইন/সেশন বা API কাঠামো ভিন্ন হতে পারে)।")
+    print("কোনো Sports বা Hindi স্ট্রিম লিংক পাওয়া যায়নি।")
     return
 
   with open(OUTPUT_M3U, "w", encoding="utf-8") as f:
