@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Limon Channel 1",
+    "url": "https://fonts.gstatic.com/s/figtree/v9/_Xms-HUzqDCFdgfMm4S9DQ.woff2",
+    "logo": "",
+    "category": "Limon IPTV"
+  },
+  {
+    "name": "Limon Channel 2",
+    "url": "https://fonts.gstatic.com/s/hindsiliguri/v14/ijwTs5juQtsyLLR5jN4cxBEoTI7ax9k0.woff2",
+    "logo": "",
+    "category": "Limon IPTV"
+  },
+  {
+    "name": "Limon Channel 3",
+    "url": "https://fonts.gstatic.com/s/bricolagegrotesque/v10/3y9K6as8bTXq_nANBjzKo3IeZx8z6up5BeSl9D4dj_x9PpZBMlGIInE.woff2",
+    "logo": "",
+    "category": "Limon IPTV"
+  },
+  {
+    "name": "Limon Channel 4",
+    "url": "https://limon-iptv-link.limon-b.workers.dev/api/channels",
+    "logo": "",
+    "category": "Limon IPTV"
+  }
+]
