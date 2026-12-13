@@ -3,9 +3,9 @@
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
 # Last Updated: 
-2026-12-13 01:20:12 (BD Time)
+2026-12-14 05:58:05 (BD Time)
 # ==========================================
-# Channels Count: 95
+# Channels Count: 97
 
 #EXTINF:-1 tvg-id="1090556990_ENG" tvg-name="2nd Test - Day 2 - 28 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 2 - 28 Nov 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795877319~acl=/*~id=15997512402601762959803083441372~hmac=8680fce4402c550be148296b73a64348346f30483e1090b3f62f968363c9c9ed
@@ -23,7 +23,7 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120303/Golf_BMW2711/ENG/std_lrh
 https://fancode.sm-monirul-islam-rs.workers.dev/4250970/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.fancode.com/aig/match/v1795678540541/4251117_CASACARDS_SPORTY_APP.png" group-title="Football",Leganes Vs Ce Sabadell
 https://fancode.sm-monirul-islam-rs.workers.dev/4251117/index.m3u8
-#EXTINF:-1 tvg-id="tapmad-20711" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028645540x302.jpg" group-title="Cricket",Australia vs New Zealand - 1st Test - New Zealand Tour of Australia 2026/27
+#EXTINF:-1 tvg-id="tapmad_20716" tvg-name="India vs Sri Lanka" tvg-logo="" group-title="Sports",India vs Sri Lanka
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20449" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1795685734540x302.jpg" group-title="Football",Beijing FC (CHN) vs Ratchaburi FC (THA) - MATCHDAY 6 - AFC Champions League Elite 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
@@ -206,3 +206,7 @@ https://sonyeventsglobal.akamaized.net/hls/live/2094587/Golf_Afr1112/ENG/std_lrh
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="1090559051_ENG" tvg-name="AfrAsia Bank Mauritius Open - Day 3 - 12 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117684421905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day3_landscape_thumb.jpg" group-title="Golf",AfrAsia Bank Mauritius Open - Day 3 - 12 Dec 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797123336~acl=/*~id=13849126909443086210724841938748~hmac=cced67fde0e333d598a0ee3539762d0206b87100b540c06ac8070207ed4417b2
+#EXTINF:-1 tvg-id="1090559214_ENG" tvg-name="India vs Pakistan - 13 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030978/1796975026372392_AWCU19_13Dec_India_vs_Pakistan_live_landscape_thumb.jpg" group-title="Cricket",India vs Pakistan - 13 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194857~acl=/*~id=53159670468875372175924118567703~hmac=d0b2c5fce6f476317988d04a024fefd27fcf7bcc39dde040f2840510a32d9d3f
+#EXTINF:-1 tvg-id="1090559204_ENG" tvg-name="AfrAsia Bank Mauritius Open - Day 4 - 13 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg" group-title="Golf",AfrAsia Bank Mauritius Open - Day 4 - 13 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194857~acl=/*~id=53159670468875372175924118567703~hmac=d0b2c5fce6f476317988d04a024fefd27fcf7bcc39dde040f2840510a32d9d3f
