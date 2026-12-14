@@ -34,48 +34,67 @@ USER_AGENTS = [
     "okhttp/5.1.0",
 ]
 
-# ডিফল্ট কুকি লাগলে এখানে স্ট্রিং দিন, না লাগলে খালি ("") রাখুন
-DEFAULT_COOKIE = ""
+DEFAULT_REFERER = "https://akashgo.com/"
+DEFAULT_ORIGIN = "https://akashgo.com"
+
+# চাইলে Environment Variable (AKASH_COOKIE) বা সরাসরি এখানে কুকি দিন
+DEFAULT_COOKIE = os.environ.get("AKASH_COOKIE", "").strip()
+
+# stream_url প্রোব করে কুকি ধরার চেষ্টা করবেন কি না (True/False)
+PROBE_STREAM_FOR_COOKIES = True
 
 
-def get_random_user_agent():
+def get_random_user_agent() -> str:
   return random.choice(USER_AGENTS)
 
 
-def extract_cookies_from_response(response, data: dict, channel_meta: dict) -> str:
+def parse_cookie_pairs(raw_cookie: str, target_list: list) -> None:
+  if not raw_cookie:
+    return
+  for match in re.finditer(r"([A-Za-z0-9_\-]+)=([^;,\r\n]+)", raw_cookie):
+    k, v = match.group(1).strip(), match.group(2).strip()
+    if k.lower() not in {
+        "path",
+        "domain",
+        "expires",
+        "max-age",
+        "samesite",
+        "httponly",
+        "secure",
+        "priority",
+    }:
+      pair = f"{k}={v}"
+      if pair not in target_list:
+        target_list.append(pair)
+
+
+def extract_cookies_from_response(response, data: dict, channel_meta: dict) -> list:
   cookie_parts = []
 
-  # ১. Response headers থেকে Set-Cookie সংগ্রহ (requests.Session বা raw header)
-  raw_set_cookie = response.headers.get("Set-Cookie") or ""
-  if raw_set_cookie:
-    # একাধিক Set-Cookie কমা দিয়ে যুক্ত থাকলে আলাদা করে নেওয়া
-    for match in re.finditer(r"([A-Za-z0-9_\-]+)=([^;,\r\n]+)", raw_set_cookie):
-      k, v = match.group(1).strip(), match.group(2).strip()
-      if k.lower() not in {"path", "domain", "expires", "max-age", "samesite", "httponly", "secure", "priority"}:
-        pair = f"{k}={v}"
-        if pair not in cookie_parts:
-          cookie_parts.append(pair)
+  # ১. Response headers থেকে Set-Cookie
+  raw_set_cookie = (
+      response.headers.get("Set-Cookie")
+      or response.headers.get("set-cookie")
+      or ""
+  )
+  parse_cookie_pairs(raw_set_cookie, cookie_parts)
 
-  # ২. Session jar থেকে কুকি থাকলে যুক্ত করা
+  # ২. Session jar থেকে কুকি
   if hasattr(response, "cookies") and response.cookies:
     for c in response.cookies:
       pair = f"{c.name}={c.value}"
       if pair not in cookie_parts:
         cookie_parts.append(pair)
 
-  # ৩. JSON payload / channelMeta থেকে সরাসরি কুকি বা সাইনড ফিল্ড খোঁজা
-  candidates = [channel_meta, data]
-  for obj in candidates:
+  # ৩. JSON payload / channelMeta থেকে কুকি বা সাইনড ফিল্ড
+  for obj in (channel_meta, data):
     if not isinstance(obj, dict):
       continue
 
     for key in ("cookie", "cookies", "streamCookie", "hlsCookie"):
       val = obj.get(key)
       if isinstance(val, str) and val.strip():
-        for part in val.split(";"):
-          p = part.strip()
-          if p and p not in cookie_parts:
-            cookie_parts.append(p)
+        parse_cookie_pairs(val, cookie_parts)
       elif isinstance(val, dict):
         for k, v in val.items():
           if k and v is not None:
@@ -83,8 +102,16 @@ def extract_cookies_from_response(response, data: dict, channel_meta: dict) -> s
             if pair not in cookie_parts:
               cookie_parts.append(pair)
 
-    edge_policy = obj.get("edgePolicy") or obj.get("CloudFront-Policy") or obj.get("policy")
-    edge_sig = obj.get("edgeSignature") or obj.get("CloudFront-Signature") or obj.get("signature")
+    edge_policy = (
+        obj.get("edgePolicy")
+        or obj.get("CloudFront-Policy")
+        or obj.get("policy")
+    )
+    edge_sig = (
+        obj.get("edgeSignature")
+        or obj.get("CloudFront-Signature")
+        or obj.get("signature")
+    )
     key_pair_id = obj.get("keyPairId") or obj.get("CloudFront-Key-Pair-Id")
     token = obj.get("token") or obj.get("playbackToken") or obj.get("streamToken")
 
@@ -104,25 +131,57 @@ def extract_cookies_from_response(response, data: dict, channel_meta: dict) -> s
       if t_pair not in cookie_parts:
         cookie_parts.append(t_pair)
 
-  if cookie_parts:
-    return "; ".join(cookie_parts)
+  return cookie_parts
 
-  return (DEFAULT_COOKIE or "").strip()
+
+def probe_stream_cookie(session: requests.Session, stream_url: str, ua: str) -> str:
+  if not PROBE_STREAM_FOR_COOKIES or not stream_url:
+    return ""
+  probe_headers = {
+      "User-Agent": ua,
+      "Referer": DEFAULT_REFERER,
+      "Origin": DEFAULT_ORIGIN,
+  }
+  try:
+    resp = session.get(stream_url, headers=probe_headers, timeout=6, allow_redirects=True)
+    found = []
+    raw_sc = resp.headers.get("Set-Cookie") or resp.headers.get("set-cookie") or ""
+    parse_cookie_pairs(raw_sc, found)
+    if hasattr(resp, "cookies") and resp.cookies:
+      for c in resp.cookies:
+        pair = f"{c.name}={c.value}"
+        if pair not in found:
+          found.append(pair)
+    return "; ".join(found)
+  except Exception:
+    return ""
+
+
+def build_stream_headers(cookie: str, user_agent: str) -> dict:
+  headers = {
+      "User-Agent": user_agent,
+      "Referer": DEFAULT_REFERER,
+      "Origin": DEFAULT_ORIGIN,
+  }
+  if cookie:
+    headers["Cookie"] = cookie
+  return headers
 
 
 def generate_playlists():
-  print("Fetching channels and extracting cookies from API...")
+  print("Fetching channels, probing cookies & building headers...")
   raw_channels = []
 
   with requests.Session() as session:
     for channel_id in range(100, 411):
       try:
         api_url = f"https://kong.akash-go.com/content-detail/pub/api/v6/channels/{channel_id}"
-        headers = {
-            "User-Agent": get_random_user_agent(),
+        ua = get_random_user_agent()
+        req_headers = {
+            "User-Agent": ua,
             "Accept": "application/json, text/plain, */*",
-            "Origin": "https://akashgo.com",
-            "Referer": "https://akashgo.com/",
+            "Origin": DEFAULT_ORIGIN,
+            "Referer": DEFAULT_REFERER,
             "x-platform": "web",
             "x-app-version": "1.0.0",
             "x-device-id": (
@@ -133,7 +192,7 @@ def generate_playlists():
             ),
         }
 
-        response = session.get(api_url, headers=headers, timeout=8)
+        response = session.get(api_url, headers=req_headers, timeout=8)
         if response.status_code != 200:
           continue
 
@@ -165,12 +224,21 @@ def generate_playlists():
               or channel_meta.get("url")
               or data.get("streamUrl")
               or ""
-          )
+          ).strip()
           category = channel_meta.get("category") or "General"
 
-          final_cookie = extract_cookies_from_response(
+          cookie_parts = extract_cookies_from_response(
               response, data, channel_meta
           )
+          final_cookie = "; ".join(cookie_parts)
+
+          if not final_cookie and stream_url:
+            final_cookie = probe_stream_cookie(session, stream_url, ua)
+
+          if not final_cookie:
+            final_cookie = DEFAULT_COOKIE
+
+          stream_headers = build_stream_headers(final_cookie, ua)
 
           if stream_url and channel_name:
             raw_channels.append({
@@ -178,6 +246,7 @@ def generate_playlists():
                 "logo": logo_url,
                 "stream_url": stream_url,
                 "cookie": final_cookie,
+                "headers": stream_headers,
                 "category": category,
             })
       except Exception as e:
@@ -214,9 +283,18 @@ def generate_playlists():
         f'#EXTINF:-1 tvg-logo="{ch["logo"]}"'
         f' group-title="{ch["category"]}",{ch["name"]}\n'
     )
+    m3u_content += f'#EXTVLCOPT:http-referrer={ch["headers"]["Referer"]}\n'
+    m3u_content += f'#EXTVLCOPT:http-user-agent={ch["headers"]["User-Agent"]}\n'
+
+    exthttp_payload = {
+        "Referer": ch["headers"]["Referer"],
+        "Origin": ch["headers"]["Origin"],
+        "User-Agent": ch["headers"]["User-Agent"],
+    }
     if ch["cookie"]:
-      safe_cookie = ch["cookie"].replace('"', '\\"')
-      m3u_content += f'#EXTHTTP:{{"cookie":"{safe_cookie}"}}\n'
+      exthttp_payload["cookie"] = ch["cookie"]
+
+    m3u_content += f"#EXTHTTP:{json.dumps(exthttp_payload, ensure_ascii=False)}\n"
     m3u_content += f'{ch["stream_url"]}\n\n'
 
   with open("akash_go.m3u", "w", encoding="utf-8") as f:
@@ -240,6 +318,7 @@ def generate_playlists():
               "logo": ch["logo"],
               "stream_url": ch["stream_url"],
               "cookie": ch["cookie"],
+              "headers": ch["headers"],
           }
           for idx, ch in enumerate(unique_channels)
       ],
@@ -250,8 +329,8 @@ def generate_playlists():
 
   with_cookie_count = sum(1 for ch in unique_channels if ch["cookie"])
   print(
-      f"Total {len(unique_channels)} channels saved ({with_cookie_count} with"
-      " cookies)!"
+      f"Total {len(unique_channels)} channels saved with headers"
+      f" ({with_cookie_count} with cookies)!"
   )
 
 
