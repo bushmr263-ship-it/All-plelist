@@ -10,343 +10,588 @@
       "name": "BTV",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1784629845642.png",
       "stream_url": "https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Android 14; Mobile; rv:124.0) Gecko/124.0 Firefox/124.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 2,
       "name": "BTV Shangshad",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1773247382366.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1709/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 3,
       "name": "Bangla Vision",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1788231546532.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1715/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "okhttp/5.1.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 4,
       "name": "Channel I HD",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1740567626692.png",
       "stream_url": "https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "okhttp/5.1.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 5,
       "name": "DBC News HD",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770186306600.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1728/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Android 14; Mobile; rv:124.0) Gecko/124.0 Firefox/124.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 6,
       "name": "Deepto TV HD",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1742713000749.png",
       "stream_url": "https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "okhttp/5.1.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 7,
       "name": "Ekattor HD",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1739963327549.png",
       "stream_url": "https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 8,
       "name": "Maasranga TV",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1788764648012.png",
       "stream_url": "https://nkafmbewiff.gpcdn.net/tile_4/master.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 9,
       "name": "RTV HD",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1791451312208.png",
       "stream_url": "https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 10,
       "name": "Sangeet Bangla",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1792397167635.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1723/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Android 14; Mobile; rv:124.0) Gecko/124.0 Firefox/124.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 11,
       "name": "Somoy TV",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1784629064327.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1713/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "okhttp/5.1.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 12,
       "name": "T Sports HD",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1791472105821.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1721/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Android 14; Mobile; rv:124.0) Gecko/124.0 Firefox/124.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 13,
       "name": "ZEE BANGLA",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1756017182009.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1714/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "okhttp/5.1.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 14,
       "name": "BuddyStar HD",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770379038530.png",
       "stream_url": "https://nomawnoijl.gpcdn.net/akash/buddystar/playlist.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 15,
       "name": "CN Plus HD",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1792397021003.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1711/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 16,
       "name": "Channel 1",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1781163068414.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1702/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 17,
       "name": "Channel 9 HD",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770188008067.png",
       "stream_url": "https://nkafmbewiff.gpcdn.net/tile_7/master.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Android 14; Mobile; rv:124.0) Gecko/124.0 Firefox/124.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 18,
       "name": "Cineedge HD",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770347851305.png",
       "stream_url": "https://nomawnoijl.gpcdn.net/akash/cineedge/playlist.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "okhttp/5.1.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 19,
       "name": "Crazy Ex",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770348753896.png",
       "stream_url": "https://nomawnoijl.gpcdn.net/akash/crazy_ex/playlist.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Android 14; Mobile; rv:124.0) Gecko/124.0 Firefox/124.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 20,
       "name": "Discovery ID",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1792397431962.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1725/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Android 14; Mobile; rv:124.0) Gecko/124.0 Firefox/124.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 21,
       "name": "Flash Guys HD",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770378074527.png",
       "stream_url": "https://nomawnoijl.gpcdn.net/akash/flashguys/playlist.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Android 14; Mobile; rv:124.0) Gecko/124.0 Firefox/124.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 22,
       "name": "HUM MASALA HD",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1791450396186.png",
       "stream_url": "https://j6nfugukcl.gpcdn.net/tile_1/master.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "okhttp/5.1.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 23,
       "name": "HUM SITARAY HD",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1791450706877.png",
       "stream_url": "https://j6nfugukcl.gpcdn.net/tile_2/master.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Android 14; Mobile; rv:124.0) Gecko/124.0 Firefox/124.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 24,
       "name": "HUM TV HD",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1791449757742.png",
       "stream_url": "https://j6nfugukcl.gpcdn.net/tile_3/master.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 25,
       "name": "Music India",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1792397759801.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1722/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "okhttp/5.1.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 26,
       "name": "News 24 HD",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1796257879601.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1708/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 27,
       "name": "Nikki",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770378704923.png",
       "stream_url": "https://nomawnoijl.gpcdn.net/akash/nikky/playlist.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "okhttp/5.1.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 28,
       "name": "Originals",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770313122372.png",
       "stream_url": "https://nomawnoijl.gpcdn.net/akash/originals/playlist.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Android 14; Mobile; rv:124.0) Gecko/124.0 Firefox/124.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 29,
       "name": "PL Live 1",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1797219348141.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1707/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "okhttp/5.1.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 30,
       "name": "PL Live 2",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1797176712284.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Android 14; Mobile; rv:124.0) Gecko/124.0 Firefox/124.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 31,
       "name": "PL Live 3",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1797176711201.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1724/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "okhttp/5.1.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 32,
       "name": "Party Universe",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770378215384.png",
       "stream_url": "https://nomawnoijl.gpcdn.net/akash/partyuniverse/playlist.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "okhttp/5.1.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 33,
       "name": "Pogo",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1792397611198.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1729/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "okhttp/5.1.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 34,
       "name": "Program Promo",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1796637184560.png",
       "stream_url": "https://7lsc33jopp.gpcdn.net/bpk-tv/1720/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Android 14; Mobile; rv:124.0) Gecko/124.0 Firefox/124.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 35,
       "name": "SATV HD",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1791451187774.png",
       "stream_url": "https://nkafmbewiff.gpcdn.net/tile_3/master.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "okhttp/5.1.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 36,
       "name": "SRK TV",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1746005940155.png",
       "stream_url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Android 14; Mobile; rv:124.0) Gecko/124.0 Firefox/124.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 37,
       "name": "Sony AATH",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1796257971989.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1732/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 38,
       "name": "Sony Entertainment",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1740380280065.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1718/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 39,
       "name": "Sony Max",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1780310920616.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1730/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "okhttp/5.1.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 40,
       "name": "Sony Pix",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1780311807965.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1731/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "okhttp/5.1.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 41,
       "name": "Sony Sports TEN 1",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1796852715093.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1719/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "okhttp/5.1.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 42,
       "name": "Sony Sports TEN 2",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1796852711772.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1726/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 43,
       "name": "Sony Sports TEN 5",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1796852710642.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1717/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Android 14; Mobile; rv:124.0) Gecko/124.0 Firefox/124.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 44,
       "name": "Sports Legends",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770377900139.png",
       "stream_url": "https://nomawnoijl.gpcdn.net/akash/sportslegends/playlist.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 45,
       "name": "Sports Range",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1770380601958.png",
       "stream_url": "https://nomawnoijl.gpcdn.net/akash/sportrange/playlist.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 46,
       "name": "TRT World HD",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1791450888832.png",
       "stream_url": "https://j6nfugukcl.gpcdn.net/tile_4/master.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 47,
       "name": "Ten Cricket",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1745304841482.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1727/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 48,
       "name": "Zee Cinema HD",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1796208375570.png",
       "stream_url": "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     },
     {
       "id": 49,
       "name": "Zee TV",
       "logo": "https://tstatic.akash-go.com/cms-ui/images/custom-content/1792396651951.png",
       "stream_url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1705/output/index.m3u8",
-      "cookie": ""
+      "cookie": "",
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Android 14; Mobile; rv:124.0) Gecko/124.0 Firefox/124.0",
+        "Referer": "https://akashgo.com/",
+        "Origin": "https://akashgo.com"
+      }
     }
   ]
 }
