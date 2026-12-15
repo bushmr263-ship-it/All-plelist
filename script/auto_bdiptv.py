@@ -143,29 +143,31 @@ def http_get_text(url: str, referer: str = SOURCE_BASE_URL + "/", timeout: int =
         return resp.read().decode("utf-8", errors="ignore")
 
 
-def collect_source_tokens() -> dict[str, tuple[str, str]]:
-    """
-    Scans tv.bdiptv.net for stream/embed URLs containing ?token=...
-    Returns a map of slug.lower() -> (host, token), plus any fallback token found.
-    """
+def collect_tokens_from_source() -> dict[str, tuple[str, str]]:
     found: dict[str, tuple[str, str]] = {}
-    pages = [f"{SOURCE_BASE_URL}/"]
+    targets = [f"{SOURCE_BASE_URL}/"]
 
-    for page_url in pages:
+    try:
+        home_html = http_get_text(f"{SOURCE_BASE_URL}/")
+        for script_src in re.findall(r'<script[^>]+src=["\']([^"\']+)["\']', home_html, re.IGNORECASE):
+            full_js_url = urllib.parse.urljoin(f"{SOURCE_BASE_URL}/", script_src)
+            if full_js_url not in targets:
+                targets.append(full_js_url)
+    except (urllib.error.URLError, TimeoutError, ValueError):
+        return found
+
+    for url in targets[:10]:
         try:
-            html = http_get_text(page_url)
+            content = http_get_text(url)
         except (urllib.error.URLError, TimeoutError, ValueError):
             continue
 
-        # Match URLs like http://103.89.248.22:8082/2LIVE/index.fmp4.m3u8?token=... or embed.html?token=...
         for m in re.finditer(
             r"https?://([0-9.]+:\d+|[^/'\"\s?]+)/([^/'\"\s?]+)/(?:index\.fmp4\.m3u8|embed\.html)\?token=([A-Za-z0-9._\-]+)",
-            html,
+            content,
             re.IGNORECASE,
         ):
-            host = m.group(1)
-            slug = m.group(2)
-            token = m.group(3)
+            host, slug, token = m.group(1), m.group(2), m.group(3)
             found[slug.lower()] = (host, token)
 
     return found
@@ -194,7 +196,7 @@ def main():
     bd_now = datetime.now(timezone(timedelta(hours=6)))
     bd_time = bd_now.strftime("%Y-%m-%d %H:%M:%S")
 
-    discovered = collect_source_tokens()
+    discovered = collect_tokens_from_source()
     resolved_items = []
     updated_count = 0
 
