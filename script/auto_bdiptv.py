@@ -1,11 +1,15 @@
 from datetime import datetime, timedelta, timezone
 import os
 import re
+import urllib.error
+import urllib.parse
+import urllib.request
 
 OUTPUT_M3U = "BDIPTV.m3u"
 OWNER_NAME = "Shawon"
 TELEGRAM_LINK = "https://t.me/+VqDOF_-beaQyMWY1"
 
+SOURCE_BASE_URL = "http://tv.bdiptv.net"
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
@@ -129,6 +133,44 @@ CHANNEL_ENTRIES = [
 ]
 
 
+def http_get_text(url: str, referer: str = SOURCE_BASE_URL + "/", timeout: int = 15) -> str:
+    headers = {
+        "User-Agent": USER_AGENT,
+        "Referer": referer,
+    }
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read().decode("utf-8", errors="ignore")
+
+
+def collect_source_tokens() -> dict[str, tuple[str, str]]:
+    """
+    Scans tv.bdiptv.net for stream/embed URLs containing ?token=...
+    Returns a map of slug.lower() -> (host, token), plus any fallback token found.
+    """
+    found: dict[str, tuple[str, str]] = {}
+    pages = [f"{SOURCE_BASE_URL}/"]
+
+    for page_url in pages:
+        try:
+            html = http_get_text(page_url)
+        except (urllib.error.URLError, TimeoutError, ValueError):
+            continue
+
+        # Match URLs like http://103.89.248.22:8082/2LIVE/index.fmp4.m3u8?token=... or embed.html?token=...
+        for m in re.finditer(
+            r"https?://([0-9.]+:\d+|[^/'\"\s?]+)/([^/'\"\s?]+)/(?:index\.fmp4\.m3u8|embed\.html)\?token=([A-Za-z0-9._\-]+)",
+            html,
+            re.IGNORECASE,
+        ):
+            host = m.group(1)
+            slug = m.group(2)
+            token = m.group(3)
+            found[slug.lower()] = (host, token)
+
+    return found
+
+
 def parse_extra_urls():
     raw = (os.getenv("BDIPTV_EXTRA_URLS") or "").strip()
     if not raw:
@@ -152,7 +194,20 @@ def main():
     bd_now = datetime.now(timezone(timedelta(hours=6)))
     bd_time = bd_now.strftime("%Y-%m-%d %H:%M:%S")
 
-    all_items = list(CHANNEL_ENTRIES) + parse_extra_urls()
+    discovered = collect_source_tokens()
+    resolved_items = []
+    updated_count = 0
+
+    for name, host, slug, old_token in CHANNEL_ENTRIES:
+        match = discovered.get(slug.lower())
+        if match:
+            new_host, new_token = match
+            resolved_items.append((name, new_host, slug, new_token))
+            updated_count += 1
+        else:
+            resolved_items.append((name, host, slug, old_token))
+
+    all_items = resolved_items + parse_extra_urls()
 
     out_lines = [
         "#EXTM3U",
@@ -160,7 +215,7 @@ def main():
         f"# Developed by: {OWNER_NAME}",
         f"# Telegram: {TELEGRAM_LINK}",
         f"# Last Updated: {bd_time} (BD Time)",
-        f"# Channels Count: {len(all_items)}",
+        f"# Channels Count: {len(all_items)} (Auto-updated: {updated_count})",
         "# ==========================================",
         "",
     ]
@@ -177,7 +232,7 @@ def main():
     with open(OUTPUT_M3U, "w", encoding="utf-8") as f:
         f.write("\n".join(out_lines).strip() + "\n")
 
-    print(f"[DONE] Saved {len(all_items)} channels to {OUTPUT_M3U}")
+    print(f"[DONE] Saved {len(all_items)} channels to {OUTPUT_M3U} (updated {updated_count})")
 
 
 if __name__ == "__main__":
