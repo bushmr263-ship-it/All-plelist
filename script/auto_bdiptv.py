@@ -15,6 +15,9 @@ USER_AGENT = (
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
 )
 
+# অতিরিক্ত কোনো API বা JSON এন্ডপয়েন্ট পেলে এখানে যোগ করতে পারবেন
+EXTRA_API_ENDPOINTS: list[str] = []
+
 CHANNEL_ENTRIES = [
     (
         "SUPER SPORTS CRICKET",
@@ -143,45 +146,69 @@ def http_get_text(url: str, referer: str = SOURCE_BASE_URL + "/", timeout: int =
         return resp.read().decode("utf-8", errors="ignore")
 
 
+def extract_stream_matches(text: str, found: dict[str, tuple[str, str]]) -> None:
+    # Escaped slash (\/) থাকলে স্বাভাবিক / এ রূপান্তর করা হয়
+    cleaned = text.replace("\\/", "/")
+
+    pattern = re.compile(
+        r"https?://([0-9.]+:\d+|[^/'\"\s?&]+)"
+        r"/([^/'\"\s?&]+)"
+        r"(?:/tracks-[^/'\"\s?&]+)?"
+        r"/(?:index\.fmp4\.m3u8|playlist\.m3u8|embed\.html)"
+        r"\?token=([A-Za-z0-9._\-]+)",
+        re.IGNORECASE,
+    )
+
+    for m in pattern.finditer(cleaned):
+        host, slug, token = m.group(1), m.group(2), m.group(3)
+        if slug.lower() not in {"tracks-v1", "tracks-a1"}:
+            found[slug.lower()] = (host, token)
+
+
 def collect_tokens_from_source() -> dict[str, tuple[str, str]]:
     found: dict[str, tuple[str, str]] = {}
-    targets = [f"{SOURCE_BASE_URL}/"]
+    targets: list[str] = [f"{SOURCE_BASE_URL}/"] + list(EXTRA_API_ENDPOINTS)
 
     try:
         home_html = http_get_text(f"{SOURCE_BASE_URL}/")
+        extract_stream_matches(home_html, found)
+
         for script_src in re.findall(r'<script[^>]+src=["\']([^"\']+)["\']', home_html, re.IGNORECASE):
             full_js_url = urllib.parse.urljoin(f"{SOURCE_BASE_URL}/", script_src)
             if full_js_url not in targets:
                 targets.append(full_js_url)
+
+        for api_src in re.findall(
+            r'https?://[^\s"\'<>]+(?:api|token|stream|live|channel|playlist)[^\s"\'<>]*',
+            home_html,
+            re.IGNORECASE,
+        ):
+            clean_api = api_src.replace("\\/", "/")
+            if clean_api not in targets:
+                targets.append(clean_api)
     except (urllib.error.URLError, TimeoutError, ValueError):
         return found
 
-    for url in targets[:10]:
+    for url in targets[:25]:
         try:
             content = http_get_text(url)
+            extract_stream_matches(content, found)
         except (urllib.error.URLError, TimeoutError, ValueError):
             continue
-
-        for m in re.finditer(
-            r"https?://([0-9.]+:\d+|[^/'\"\s?]+)/([^/'\"\s?]+)/(?:index\.fmp4\.m3u8|embed\.html)\?token=([A-Za-z0-9._\-]+)",
-            content,
-            re.IGNORECASE,
-        ):
-            host, slug, token = m.group(1), m.group(2), m.group(3)
-            found[slug.lower()] = (host, token)
 
     return found
 
 
-def parse_extra_urls():
+def parse_extra_urls() -> list[tuple[str, str, str, str]]:
     raw = (os.getenv("BDIPTV_EXTRA_URLS") or "").strip()
     if not raw:
         return []
-    extra = []
+
+    extra: list[tuple[str, str, str, str]] = []
     for url in re.findall(r"https?://[^\s,]+", raw):
         clean_url = re.sub(r"/tracks-[^/]+/", "/", url)
         m = re.search(
-            r"https?://([^/]+)/([^/?#]+)/index\.fmp4\.m3u8\?token=([^&\s]+)",
+            r"https?://([^/]+)/([^/?#]+)/(?:index\.fmp4\.m3u8|playlist\.m3u8)\?token=([^&\s]+)",
             clean_url,
             re.IGNORECASE,
         )
@@ -192,12 +219,36 @@ def parse_extra_urls():
     return extra
 
 
-def main():
+def build_m3u_content(items: list[tuple[str, str, str, str]], bd_time: str, updated_count: int) -> str:
+    out_lines = [
+        "#EXTM3U",
+        "# ==========================================",
+        f"# Developed by: {OWNER_NAME}",
+        f"# Telegram: {TELEGRAM_LINK}",
+        f"# Last Updated: {bd_time} (BD Time)",
+        f"# Channels Count: {len(items)} (Auto-updated: {updated_count})",
+        "# ==========================================",
+        "",
+    ]
+
+    for name, host, slug, token in items:
+        stream_url = f"http://{host}/{slug}/index.fmp4.m3u8?token={token}"
+        ref_url = f"http://{host}/{slug}/embed.html?token={token}&remote=no_check_ip"
+        out_lines.append(f"#EXTINF:-1,{name}")
+        out_lines.append(f"#EXTVLCOPT:http-referrer={ref_url}")
+        out_lines.append(f"#EXTVLCOPT:http-user-agent={USER_AGENT}")
+        out_lines.append(stream_url)
+        out_lines.append("")
+
+    return "\n".join(out_lines).strip() + "\n"
+
+
+def main() -> None:
     bd_now = datetime.now(timezone(timedelta(hours=6)))
     bd_time = bd_now.strftime("%Y-%m-%d %H:%M:%S")
 
     discovered = collect_tokens_from_source()
-    resolved_items = []
+    resolved_items: list[tuple[str, str, str, str]] = []
     updated_count = 0
 
     for name, host, slug, old_token in CHANNEL_ENTRIES:
@@ -209,32 +260,23 @@ def main():
         else:
             resolved_items.append((name, host, slug, old_token))
 
-    all_items = resolved_items + parse_extra_urls()
+    extra_items = parse_extra_urls()
+    existing_slugs = {item[2].lower() for item in resolved_items}
+    for item in extra_items:
+        if item[2].lower() not in existing_slugs:
+            resolved_items.append(item)
+            existing_slugs.add(item[2].lower())
 
-    out_lines = [
-        "#EXTM3U",
-        "# ==========================================",
-        f"# Developed by: {OWNER_NAME}",
-        f"# Telegram: {TELEGRAM_LINK}",
-        f"# Last Updated: {bd_time} (BD Time)",
-        f"# Channels Count: {len(all_items)} (Auto-updated: {updated_count})",
-        "# ==========================================",
-        "",
-    ]
+    m3u_text = build_m3u_content(resolved_items, bd_time, updated_count)
 
-    for name, host, slug, token in all_items:
-        stream_url = f"http://{host}/{slug}/index.fmp4.m3u8?token={token}"
-        ref_url = f"http://{host}/{slug}/embed.html?token={token}&remote=no_check_ip"
-        out_lines.append(f"#EXTINF:-1,{name}")
-        out_lines.append(f"#EXTVLCOPT:http-referrer={ref_url}")
-        out_lines.append(f"#EXTVLCOPT:http-user-agent={USER_AGENT}")
-        out_lines.append(stream_url)
-        out_lines.append("")
+    out_dir = os.path.dirname(OUTPUT_M3U)
+    if out_dir:
+        os.makedirs(out_dir, exist_ok=True)
 
     with open(OUTPUT_M3U, "w", encoding="utf-8") as f:
-        f.write("\n".join(out_lines).strip() + "\n")
+        f.write(m3u_text)
 
-    print(f"[DONE] Saved {len(all_items)} channels to {OUTPUT_M3U} (updated {updated_count})")
+    print(f"[DONE] Saved {len(resolved_items)} channels to {OUTPUT_M3U} (updated {updated_count})")
 
 
 if __name__ == "__main__":
