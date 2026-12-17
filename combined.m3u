@@ -3,9 +3,9 @@
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
 # Last Updated: 
-2026-12-18 02:12:31 (BD Time)
+2026-12-18 05:43:41 (BD Time)
 # ==========================================
-# Channels Count: 106
+# Channels Count: 107
 
 #EXTINF:-1 tvg-id="1090556990_ENG" tvg-name="2nd Test - Day 2 - 28 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 2 - 28 Nov 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795877319~acl=/*~id=15997512402601762959803083441372~hmac=8680fce4402c550be148296b73a64348346f30483e1090b3f62f968363c9c9ed
@@ -226,5 +226,7 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive1712/HIN/std_lrh
 https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797548075~acl=/*~id=72634393123732254680954814040620~hmac=79fbf1f723ab54cf96a8124c6093af2ac2b9ec1540cb04e1c9a1a626f00e14c0
 #EXTINF:-1 tvg-id="tapmad_20705" tvg-name="South Africa vs England" tvg-logo="" group-title="Sports",South Africa vs England
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
-#EXTINF:-1 tvg-id="tapmad_20682" tvg-name="Al-Hilal vs Abha" tvg-logo="" group-title="Sports",Al-Hilal vs Abha
+#EXTINF:-1 tvg-id="tapmad-20682" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797231360540x302.jpg" group-title="Football",Al-Hilal vs Abha - MATCHDAY 16 - Saudi Pro League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
+#EXTINF:-1 tvg-id="1090559634_ENG" tvg-name="Panathinaikos FC vs Brighton & Hove Albion - 18 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030764/1796313832000956_UECL26_MD6_Panathinaikos_FC_vs_Brighton_landscape_thumb.jpg" group-title="Football",Panathinaikos FC vs Brighton & Hove Albion - 18 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2022317/footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797583837~acl=/*~id=24650129190262243913081094125671~hmac=f8c8e86f9aa1fd4cb439ef2ab697ccf74621da74991b7738bb4b591d927c35a8
