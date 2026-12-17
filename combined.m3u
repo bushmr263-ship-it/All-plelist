@@ -3,7 +3,7 @@
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
 # Last Updated: 
-2026-12-17 04:50:29 (BD Time)
+2026-12-17 08:56:22 (BD Time)
 # ==========================================
 # Channels Count: 100
 
@@ -214,5 +214,5 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh
 https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 #EXTINF:-1 tvg-id="1090559490_ENG" tvg-name="Bangladesh vs UAE - 16 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031034/1797141624427820_AWCU19_15Dec_Bangladesh_vs_UAE_live_landscape_thumb.jpg" group-title="Cricket",Bangladesh vs UAE - 16 Dec 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797443803~acl=/*~id=56074141820480064525980955707528~hmac=6be842941041d6bfb90fe2e04247daaeba5032ceff2bd1afb5e123df5d816847
-#EXTINF:-1 tvg-id="tapmad_20680" tvg-name="Al-Fayha vs Al-Nassr" tvg-logo="" group-title="Sports",Al-Fayha vs Al-Nassr
+#EXTINF:-1 tvg-id="tapmad-20680" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797231196540x302.jpg" group-title="Football",Al-Fayha vs Al-Nassr - MATCHDAY 16 - Saudi Pro League 2026/27
 https://t-prod-bd.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
