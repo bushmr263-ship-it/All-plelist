@@ -3,9 +3,9 @@
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
 # Last Updated: 
-2026-12-20 01:12:36 (BD Time)
+2026-12-20 04:24:48 (BD Time)
 # ==========================================
-# Channels Count: 110
+# Channels Count: 111
 
 #EXTINF:-1 tvg-id="1090556990_ENG" tvg-name="2nd Test - Day 2 - 28 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 2 - 28 Nov 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795877319~acl=/*~id=15997512402601762959803083441372~hmac=8680fce4402c550be148296b73a64348346f30483e1090b3f62f968363c9c9ed
@@ -236,3 +236,5 @@ https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh
 https://sonyeventsglobal.akamaized.net/hls/live/2105080/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797620211~acl=/*~id=09551378368284195425421020862864~hmac=4bf0e46bc3eed2c3a194047b54b88b16f15d48157e6f91e4faf457295b657309
 #EXTINF:-1 tvg-id="tapmad_20717" tvg-name="India vs Sri Lanka" tvg-logo="" group-title="Sports",India vs Sri Lanka
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+#EXTINF:-1 tvg-id="tapmad_20762" tvg-name="Barcelona vs Real Sociedad" tvg-logo="" group-title="Sports",Barcelona vs Real Sociedad
+https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
