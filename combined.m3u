@@ -3,7 +3,7 @@
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
 # Last Updated: 
-2026-12-19 21:06:54 (BD Time)
+2026-12-20 01:12:36 (BD Time)
 # ==========================================
 # Channels Count: 110
 
@@ -49,7 +49,7 @@ https://toffee.sm-monirul-islam-rs.workers.dev/zee_bollywood/index.m3u8
 https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 #EXTINF:-1 tvg-name="Sony Television HD" tvg-logo="https://i.postimg.cc/0yDQ0JGC/20250529-131726.png" group-title="Indian Hindi",Sony Television HD
 #EXTVLCOPT:http-referrer=https://techandeat.online
-https://toffee.sm-monirul-islam-rs.workers.dev/sony_entertainment_television/index.m3u8
+https://toffee.sm-monirul-islam-rs.workers.dev/sony_entertainment_television_hd/index.m3u8
 #EXTINF:-1 tvg-name="Sony Max" tvg-logo="https://i.postimg.cc/zX9vhkhB/20250529-131834.png" group-title="Indian Hindi",Sony Max
 #EXTVLCOPT:http-referrer=https://techandeat.online
 https://toffee.sm-monirul-islam-rs.workers.dev/sony_max/index.m3u8
@@ -150,7 +150,7 @@ https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh
 https://fancode.sm-monirul-islam-rs.workers.dev/4251061/index.m3u8
 #EXTINF:-1 tvg-id="tapmad-21174" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797287922540x302.jpg" group-title="Racing",Qualifying - Sharjah - Qualification Race - UIM F1H2O World Championship 2026
 https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
-#EXTINF:-1 tvg-id="tapmad-21091" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796641922540x302.jpg" group-title="Mma",Zouad vs Diani - PFL MENA - PFL 2026
+#EXTINF:-1 tvg-id="tapmad-21163" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797289635540x302.jpg" group-title="Mma",Lapilus vs Mckee - Final - PFL 2026
 https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
 #EXTINF:-1 tvg-id="fancode_4249677" tvg-name="New South Wales Vs Western Australia" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249677_53087_NSW_WAU_FC-WEB.jpg" group-title="Cricket",New South Wales Vs Western Australia
 https://fancode.sm-monirul-islam-rs.workers.dev/4249677/index.m3u8
@@ -210,7 +210,7 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh
 https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194857~acl=/*~id=53159670468875372175924118567703~hmac=d0b2c5fce6f476317988d04a024fefd27fcf7bcc39dde040f2840510a32d9d3f
 #EXTINF:-1 tvg-id="1090559204_ENG" tvg-name="AfrAsia Bank Mauritius Open - Day 4 - 13 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg" group-title="Golf",AfrAsia Bank Mauritius Open - Day 4 - 13 Dec 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194857~acl=/*~id=53159670468875372175924118567703~hmac=d0b2c5fce6f476317988d04a024fefd27fcf7bcc39dde040f2840510a32d9d3f
-#EXTINF:-1 tvg-id="tapmad-20770" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797412019540x302.jpg" group-title="Football",Sevilla vs Racing Santander - MATCHDAY 17 - LaLiga 2026/27
+#EXTINF:-1 tvg-id="tapmad-20768" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797412350540x302.jpg" group-title="Football",Osasuna vs Villarreal - MATCHDAY 17 - LaLiga 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 #EXTINF:-1 tvg-id="1090559490_ENG" tvg-name="Bangladesh vs UAE - 16 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031034/1797141624427820_AWCU19_15Dec_Bangladesh_vs_UAE_live_landscape_thumb.jpg" group-title="Cricket",Bangladesh vs UAE - 16 Dec 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797443803~acl=/*~id=56074141820480064525980955707528~hmac=6be842941041d6bfb90fe2e04247daaeba5032ceff2bd1afb5e123df5d816847
