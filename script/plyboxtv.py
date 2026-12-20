@@ -6,7 +6,12 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 import requests
 
-BASE_URL = "https://playboxtv.in/livetv"
+CANDIDATE_URLS = [
+    "https://playboxtv.in/livetv",
+    "https://playboxtv.in/live-tv",
+    "https://playboxtv.in/",
+]
+BASE_URL = CANDIDATE_URLS[0]
 OUTPUT_M3U = "playbox_channels.m3u"
 OUTPUT_JSON = "playbox_channels.json"
 CACHE_HTML = ".playbox_source_cache.html"
@@ -20,13 +25,13 @@ headers = {
 }
 
 
-def resolve_logo_url(logo_src: str) -> str:
+def resolve_logo_url(logo_src: str, base: str = BASE_URL) -> str:
     s = (logo_src or "").strip()
     if not s:
         return ""
     if s.startswith("http://") or s.startswith("https://"):
         return s
-    return urljoin(BASE_URL, s.lstrip("/"))
+    return urljoin(base, s.lstrip("/"))
 
 
 def detect_category(name: str, fallback: str = "Playbox Live") -> str:
@@ -123,40 +128,46 @@ def fetch_source_html_playwright() -> str:
     except ImportError:
         return ""
 
-    try:
-        with sync_playwright() as p:
-            browser = p.chromium.launch(headless=True)
-            page = browser.new_page(user_agent=headers["User-Agent"])
-            page.goto(BASE_URL, wait_until="networkidle", timeout=30000)
-            page.wait_for_timeout(3000)
-            html = page.content()
-            browser.close()
-            return html
-    except Exception as e:
-        print(f"Playwright fetch failed: {e}")
-        return ""
+    for target_url in CANDIDATE_URLS:
+        try:
+            with sync_playwright() as p:
+                browser = p.chromium.launch(headless=True)
+                page = browser.new_page(user_agent=headers["User-Agent"])
+                page.goto(target_url, wait_until="domcontentloaded", timeout=30000)
+                page.wait_for_timeout(3000)
+                html = page.content()
+                browser.close()
+                if html and ("<img" in html or "__NEXT_DATA__" in html):
+                    print(f"Playwright fetched HTML from {target_url}")
+                    return html
+        except Exception as e:
+            print(f"Playwright fetch failed for {target_url}: {e}")
+
+    return ""
 
 
 def fetch_source_html() -> str:
     session = requests.Session()
-    max_attempts = 3
+    max_attempts = 2
 
-    for attempt in range(1, max_attempts + 1):
-        try:
-            res = session.get(BASE_URL, headers=headers, timeout=25)
-            res.raise_for_status()
-            html = res.text or ""
-            if "<img" in html or "__NEXT_DATA__" in html:
-                try:
-                    with open(CACHE_HTML, "w", encoding="utf-8") as cf:
-                        cf.write(html)
-                except Exception:
-                    pass
-                return html
-        except Exception as e:
-            print(f"Fetch attempt {attempt}/{max_attempts} failed: {e}")
-            if attempt < max_attempts:
-                time.sleep(2)
+    for target_url in CANDIDATE_URLS:
+        for attempt in range(1, max_attempts + 1):
+            try:
+                res = session.get(target_url, headers=headers, timeout=25)
+                res.raise_for_status()
+                html = res.text or ""
+                if "<img" in html or "__NEXT_DATA__" in html:
+                    try:
+                        with open(CACHE_HTML, "w", encoding="utf-8") as cf:
+                            cf.write(html)
+                    except Exception:
+                        pass
+                    print(f"Fetched HTML from {target_url}")
+                    return html
+            except Exception as e:
+                print(f"Fetch attempt {attempt}/{max_attempts} failed for {target_url}: {e}")
+                if attempt < max_attempts:
+                    time.sleep(1.5)
 
     pw_html = fetch_source_html_playwright()
     if pw_html:
@@ -189,11 +200,9 @@ def parse_html_to_entries(html: str) -> list:
     entries = []
     seen_names = set()
 
-    # 1) সরাসরি লিংক বা data-stream থাকলে ধরা
     m3u8_list = extract_m3u8_candidates(html)
-
-    # 2) সেকশন হেডিং অনুযায়ী চ্যানেল কার্ড/লোগো পার্স করা
     current_section = "Playbox Live"
+
     for el in soup.find_all(["h1", "h2", "h3", "h4", "a", "div", "article"]):
         if el.name in ("h1", "h2", "h3", "h4"):
             txt = el.get_text(" ", strip=True)
