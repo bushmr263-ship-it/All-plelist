@@ -35,7 +35,7 @@ jobs:
       - name: Run Playbox scraper
         env:
           PYTHONUTF8: '1'
-        run: python script/update_playbox.py
+        run: python script/plyboxtv.py
 
       - name: Commit and push if changed
         run: |
