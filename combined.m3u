@@ -3,9 +3,9 @@
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
 # Last Updated: 
-2026-12-22 09:25:12 (BD Time)
+2026-12-22 23:47:03 (BD Time)
 # ==========================================
-# Channels Count: 118
+# Channels Count: 120
 
 #EXTINF:-1 tvg-id="1090556990_ENG" tvg-name="2nd Test - Day 2 - 28 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 2 - 28 Nov 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795877319~acl=/*~id=15997512402601762959803083441372~hmac=8680fce4402c550be148296b73a64348346f30483e1090b3f62f968363c9c9ed
@@ -202,7 +202,7 @@ https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1012/MAL/std_lrh
 https://sonyeventsglobal.akamaized.net/hls/live/2120302/Golf_Afr1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796950535~acl=/*~id=23796964727145645812792558213909~hmac=ec3284c51760cf6c92ea732409feba4286193f7661914dedd71865be4772dd56
 #EXTINF:-1 tvg-id="1090559025_ENG" tvg-name="AfrAsia Bank Mauritius Open - Day 2 - 11 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117675123904_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day2_landscape_thumb.jpg" group-title="Golf",AfrAsia Bank Mauritius Open - Day 2 - 11 Dec 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2094587/Golf_Afr1112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797036573~acl=/*~id=29746340808235430314698242625037~hmac=a4167ed12b4cdc8a0f0909ef65344c0d14684557a8c6d791f1e95d795781f1a9
-#EXTINF:-1 tvg-id="tapmad-20712" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028814540x302.jpg" group-title="Cricket",Australia vs New Zealand - 2nd Test - New Zealand Tour of Australia 2026/27
+#EXTINF:-1 tvg-id="tapmad-20823" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797564625540x302.jpg" group-title="Cricket",Sydney Sixers vs Melbourne Renegades - Group Stage - Big Bash League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="1090559051_ENG" tvg-name="AfrAsia Bank Mauritius Open - Day 3 - 12 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117684421905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day3_landscape_thumb.jpg" group-title="Golf",AfrAsia Bank Mauritius Open - Day 3 - 12 Dec 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797123336~acl=/*~id=13849126909443086210724841938748~hmac=cced67fde0e333d598a0ee3539762d0206b87100b540c06ac8070207ed4417b2
@@ -216,7 +216,7 @@ https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115f
 https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797443803~acl=/*~id=56074141820480064525980955707528~hmac=6be842941041d6bfb90fe2e04247daaeba5032ceff2bd1afb5e123df5d816847
 #EXTINF:-1 tvg-id="tapmad-20680" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797231196540x302.jpg" group-title="Football",Al-Fayha vs Al-Nassr - MATCHDAY 16 - Saudi Pro League 2026/27
 https://t-prod-bd.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
-#EXTINF:-1 tvg-id="tapmad_20712" tvg-name="Australia vs New Zealand" tvg-logo="" group-title="Sports",Australia vs New Zealand
+#EXTINF:-1 tvg-id="tapmad-20823" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797564625540x302.jpg" group-title="Cricket",Sydney Sixers vs Melbourne Renegades - Group Stage - Big Bash League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 #EXTINF:-1 tvg-id="1090559617_ENG" tvg-name="Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg" group-title="Football",Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1712/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797548075~acl=/*~id=72634393123732254680954814040620~hmac=79fbf1f723ab54cf96a8124c6093af2ac2b9ec1540cb04e1c9a1a626f00e14c0
@@ -252,3 +252,7 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh
 https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797907888~acl=/*~id=29711471654547773132612773972233~hmac=69d5b9ac9281f1423a13959ec68d9494c2151a20d5fcd3557378284260c60cfb
 #EXTINF:-1 tvg-id="tapmad-17099" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1792147708540x302.jpg" group-title="Football",Al-Riyadh vs Al-Hilal - MATCHDAY 9 - Saudi Pro League 2026/27
 https://t-prod-bd.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+#EXTINF:-1 tvg-id="1090560295_ENG" tvg-name="Bengaluru FC vs Punjab FC - 22 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="Football",Bengaluru FC vs Punjab FC - 22 Dec 2026 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/footlive2212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797979934~acl=/*~id=69639884816053535835976056246812~hmac=19a6d38531e5d6c1e3fa5f955d37b04f26fda8f987b549c2fdec40e409085706
+#EXTINF:-1 tvg-id="1090560295_HIN" tvg-name="Bengaluru FC vs Punjab FC - 22 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796318603351168_ISL26_BengaluruFC_vs_punjabFC_landscape_thumb.jpg" group-title="Football",Bengaluru FC vs Punjab FC - 22 Dec 2026 [HIN]
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive2212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797979934~acl=/*~id=69639884816053535835976056246812~hmac=19a6d38531e5d6c1e3fa5f955d37b04f26fda8f987b549c2fdec40e409085706
