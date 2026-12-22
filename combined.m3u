@@ -3,7 +3,7 @@
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
 # Last Updated: 
-2026-12-22 04:11:14 (BD Time)
+2026-12-22 09:25:12 (BD Time)
 # ==========================================
 # Channels Count: 118
 
@@ -250,5 +250,5 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2012/ENG/std_lrh
 https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797907888~acl=/*~id=29711471654547773132612773972233~hmac=69d5b9ac9281f1423a13959ec68d9494c2151a20d5fcd3557378284260c60cfb
 #EXTINF:-1 tvg-id="1090560172_HIN" tvg-name="Mumbai City FC vs Inter Kashi - 21 Dec 2026 [HIN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg" group-title="Football",Mumbai City FC vs Inter Kashi - 21 Dec 2026 [HIN]
 https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797907888~acl=/*~id=29711471654547773132612773972233~hmac=69d5b9ac9281f1423a13959ec68d9494c2151a20d5fcd3557378284260c60cfb
-#EXTINF:-1 tvg-id="tapmad_17099" tvg-name="Al-Riyadh vs Al-Hilal" tvg-logo="" group-title="Sports",Al-Riyadh vs Al-Hilal
+#EXTINF:-1 tvg-id="tapmad-17099" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1792147708540x302.jpg" group-title="Football",Al-Riyadh vs Al-Hilal - MATCHDAY 9 - Saudi Pro League 2026/27
 https://t-prod-bd.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
