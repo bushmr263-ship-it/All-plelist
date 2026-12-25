@@ -1,7 +1,0 @@
-#EXTM3U
-#EXTINF:-1 tvg-logo="https://playboxtv.in/images/playstore.png" group-title="Menu",Google Play
-https://play.google.com/store/apps/details?id=playboxtv.mobile.app.in&hl=en_IN&pli=1
-#EXTINF:-1 tvg-logo="https://playboxtv.in/images/apple.png" group-title="Menu",App Store
-https://apps.apple.com/in/app/playboxtv-ott-tv-microdrama/id1622405621
-#EXTINF:-1 tvg-logo="https://playboxtv.in/images/android.png" group-title="Menu",Android TV
-https://play.google.com/store/apps/details?id=playboxtv.tv.android.in
