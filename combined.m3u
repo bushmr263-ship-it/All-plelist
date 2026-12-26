@@ -3,7 +3,7 @@
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
 # Last Updated: 
-2026-12-25 22:07:51 (BD Time)
+2026-12-26 13:35:33 (BD Time)
 # ==========================================
 # Channels Count: 121
 
@@ -23,7 +23,7 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120303/Golf_BMW2711/ENG/std_lrh
 https://fancode.sm-monirul-islam-rs.workers.dev/4250970/index.m3u8
 #EXTINF:-1 tvg-logo="https://images.fancode.com/aig/match/v1795678540541/4251117_CASACARDS_SPORTY_APP.png" group-title="Football",Leganes Vs Ce Sabadell
 https://fancode.sm-monirul-islam-rs.workers.dev/4251117/index.m3u8
-#EXTINF:-1 tvg-id="tapmad_20705" tvg-name="South Africa vs England" tvg-logo="" group-title="Sports",South Africa vs England
+#EXTINF:-1 tvg-id="tapmad_20714" tvg-name="Australia vs New Zealand" tvg-logo="" group-title="Sports",Australia vs New Zealand
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-21192" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797376003540x302.jpg" group-title="Racing",Race - Grand Prix of Sharjah - Main Race - UIM F1H2O World Championship 2026
 https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
@@ -224,7 +224,7 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1712/ENG/std_lrh
 https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797548075~acl=/*~id=72634393123732254680954814040620~hmac=79fbf1f723ab54cf96a8124c6093af2ac2b9ec1540cb04e1c9a1a626f00e14c0
 #EXTINF:-1 tvg-id="1090559617_BEN" tvg-name="Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [BEN]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg" group-title="Football",Mumbai City FC vs Mohun Bagan Super Giant - 17 Dec 2026 [BEN]
 https://sonyeventsglobal.akamaized.net/hls/live/2120308/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797548075~acl=/*~id=72634393123732254680954814040620~hmac=79fbf1f723ab54cf96a8124c6093af2ac2b9ec1540cb04e1c9a1a626f00e14c0
-#EXTINF:-1 tvg-id="tapmad_20705" tvg-name="South Africa vs England" tvg-logo="" group-title="Sports",South Africa vs England
+#EXTINF:-1 tvg-id="tapmad_20714" tvg-name="Australia vs New Zealand" tvg-logo="" group-title="Sports",Australia vs New Zealand
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-id="tapmad-20404" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798009955540x302.jpg" group-title="Football",Dhaka Wanderers Club vs Bangladesh Police FC - Round 10 - Bangladesh Football League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
@@ -236,7 +236,7 @@ https://sonyeventsglobal.akamaized.net/hls/live/2037143/Criclive1712/ENG/std_lrh
 https://sonyeventsglobal.akamaized.net/hls/live/2105080/criclive1812/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797620211~acl=/*~id=09551378368284195425421020862864~hmac=4bf0e46bc3eed2c3a194047b54b88b16f15d48157e6f91e4faf457295b657309
 #EXTINF:-1 tvg-id="tapmad-20821" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796892056540x302.jpg" group-title="Cricket",Perth Scorchers vs Hobart Hurricanes - Group Stage - Big Bash League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
-#EXTINF:-1 tvg-id="tapmad_20706" tvg-name="South Africa vs England" tvg-logo="" group-title="Sports",South Africa vs England
+#EXTINF:-1 tvg-id="tapmad_20714" tvg-name="Australia vs New Zealand" tvg-logo="" group-title="Sports",Australia vs New Zealand
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 #EXTINF:-1 tvg-id="1090560124_ENG" tvg-name="Sri Lanka vs India - Final - 20 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031292/1797664549938972_AC26_womens_U19_final_SL_vs_INDIA_live_landscape_thumb.jpg" group-title="Cricket",Sri Lanka vs India - Final - 20 Dec 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797807334~acl=/*~id=09659953781603011684373086564681~hmac=3ce60cd6d67ddddeb856eae0242953a97967c8a9c2d2e0ff297d5ad767253ccf
