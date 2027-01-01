@@ -3,9 +3,9 @@
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
 # Last Updated: 
-2026-12-31 00:37:03 (BD Time)
+2027-01-01 23:38:22 (BD Time)
 # ==========================================
-# Channels Count: 125
+# Channels Count: 126
 
 #EXTINF:-1 tvg-id="1090556990_ENG" tvg-name="2nd Test - Day 2 - 28 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 2 - 28 Nov 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795877319~acl=/*~id=15997512402601762959803083441372~hmac=8680fce4402c550be148296b73a64348346f30483e1090b3f62f968363c9c9ed
@@ -266,3 +266,5 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive2712/ENG/std_lrh
 https://sonyeventsglobal.akamaized.net/hls/live/2120299/Criclive2912/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798635194~acl=/*~id=34695706608247971436296070482694~hmac=ed8b2383b58c8121a0a813f52d62ab6db9001689aaac12830b325bc3471a3dc5
 #EXTINF:-1 tvg-id="1090560781_ENG" tvg-name="Northern Brave vs Central Stags - 30 Dec 2026  [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031487/1798284854700155_SuperSmash_mens_Northern_Brave_vs_Central_Stags_landscape_thumb.jpg" group-title="Cricket",Northern Brave vs Central Stags - 30 Dec 2026  [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798660643~acl=/*~id=64985321790534956419975699839757~hmac=ddc8d4d7575ad8324eb2e449196c3931a0a5c092ff22d5317532389f67dcd416
+#EXTINF:-1 tvg-id="1090561235_ENG" tvg-name="Day 1 - 1 Jan 2027 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" group-title="Tennis",Day 1 - 1 Jan 2027 [ENG]
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798836797~acl=/*~id=99961161633549973848143284962511~hmac=1ac1338f529206e8022af7359c0a33e6bd9483ff2fa2e29816e8436b737b7386
