@@ -3,9 +3,9 @@
 # Developed by: Shawon
 # Telegram: https://t.me/+VqDOF_-beaQyMWY1
 # Last Updated: 
-2027-01-02 23:16:20 (BD Time)
+2027-01-03 03:45:56 (BD Time)
 # ==========================================
-# Channels Count: 127
+# Channels Count: 128
 
 #EXTINF:-1 tvg-id="1090556990_ENG" tvg-name="2nd Test - Day 2 - 28 Nov 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029844/1795521587084816_NZ_vs_IND_2nd_Test_Day2_landscape_thumb.jpg" group-title="Cricket",2nd Test - Day 2 - 28 Nov 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2711/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795877319~acl=/*~id=15997512402601762959803083441372~hmac=8680fce4402c550be148296b73a64348346f30483e1090b3f62f968363c9c9ed
@@ -210,7 +210,7 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_Afr1212/ENG/std_lrh
 https://sonyeventsglobal.akamaized.net/hls/live/2005444/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194857~acl=/*~id=53159670468875372175924118567703~hmac=d0b2c5fce6f476317988d04a024fefd27fcf7bcc39dde040f2840510a32d9d3f
 #EXTINF:-1 tvg-id="1090559204_ENG" tvg-name="AfrAsia Bank Mauritius Open - Day 4 - 13 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030438/1796117693695905_DP-World_27_AfrAsia-Bank-Mauritius-Open_Day4_landscape_thumb.jpg" group-title="Golf",AfrAsia Bank Mauritius Open - Day 4 - 13 Dec 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Afr1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797194857~acl=/*~id=53159670468875372175924118567703~hmac=d0b2c5fce6f476317988d04a024fefd27fcf7bcc39dde040f2840510a32d9d3f
-#EXTINF:-1 tvg-id="tapmad-20405" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798010196540x302.jpg" group-title="Football",City Club vs Abahani Ltd. Dhaka - Round 10 - Bangladesh Football League 2026/27
+#EXTINF:-1 tvg-id="tapmad-21271" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798527836540x302.jpg" group-title="Football",Brest vs Marseille - MATCHDAY 15 - French Ligue 1 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 #EXTINF:-1 tvg-id="1090559490_ENG" tvg-name="Bangladesh vs UAE - 16 Dec 2026 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031034/1797141624427820_AWCU19_15Dec_Bangladesh_vs_UAE_live_landscape_thumb.jpg" group-title="Cricket",Bangladesh vs UAE - 16 Dec 2026 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2120299/criclive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797443803~acl=/*~id=56074141820480064525980955707528~hmac=6be842941041d6bfb90fe2e04247daaeba5032ceff2bd1afb5e123df5d816847
@@ -270,3 +270,5 @@ https://sonyeventsglobal.akamaized.net/hls/live/2120300/Criclive3012/ENG/std_lrh
 https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798836797~acl=/*~id=99961161633549973848143284962511~hmac=1ac1338f529206e8022af7359c0a33e6bd9483ff2fa2e29816e8436b737b7386
 #EXTINF:-1 tvg-id="1090561236_ENG" tvg-name="Day 2 - 2 Jan 2027 [ENG]" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031654/1798708831331811_United_Cup_2027_day2_live_landscape_thumb.jpg" group-title="Tennis",Day 2 - 2 Jan 2027 [ENG]
 https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798937368~acl=/*~id=65335736045641854804073871647310~hmac=aba970a92696f2e4279af16b826091b96ba5e603cab490e23c6bdc084e0fd743
+#EXTINF:-1 tvg-id="tapmad_21370" tvg-name="Levante vs Valencia" tvg-logo="" group-title="Sports",Levante vs Valencia
+https://t-prod-bd.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
